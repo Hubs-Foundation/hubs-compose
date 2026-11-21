@@ -11,25 +11,32 @@
 {"imports":{"three":"../../assets/data_center_v3/preview/node_modules/three/build/three.module.js","three/addons/":"../../assets/data_center_v3/preview/node_modules/three/examples/jsm/"}}
 </script>
 <form>
-  <label>Variante <select id="variant"><option>A</option><option>B</option><option>C</option></select></label>
-  <label>Cor da parede <input id="wall" type="color" value="#e2dbcd"></label>
-  <label>Luz <input id="light" type="range" min="0" max="60" value="22"></label>
-  <button type="button" id="measure">Medir 120 quadros</button>
+  <label>Variante <select id="variant" disabled><option>A</option><option>B</option><option>C</option></select></label>
+  <label>Cor da parede <input id="wall" type="color" value="#e2dbcd" disabled></label>
+  <label>Luz <input id="light" type="range" min="0" max="60" value="22" disabled></label>
+  <button type="button" id="measure" disabled>Medir 120 quadros</button>
   <output id="status">Carregando a Cidade X…</output>
 </form>
+<p id="local-help" hidden>
+  <a style="color: lightblue" href="http://127.0.0.1:8764/ambientes/hubs/docs/abyssal-garden-preview.html">Abrir visualizador interativo</a>
+  · <a style="color: lightblue" href="abyssal-garden-capturas/C.png">Ver captura da galeria</a>
+</p>
 <script type="module">
-import * as THREE from 'three';
-import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
-
 const variant = document.querySelector('#variant');
 const wall = document.querySelector('#wall');
 const light = document.querySelector('#light');
 const measure = document.querySelector('#measure');
 const status = document.querySelector('#status');
-measure.disabled = true;
 const started = performance.now();
 
 try {
+  if (location.protocol === 'file:') {
+    document.querySelector('#local-help').hidden = false;
+    throw new Error('Abra pelo servidor local para carregar o modelo 3D.');
+  }
+  const [THREE, { GLTFLoader }] = await Promise.all([
+    import('three'), import('three/addons/loaders/GLTFLoader.js')
+  ]);
   const renderer = new THREE.WebGLRenderer({ antialias: true });
   renderer.setSize(960, 540);
   renderer.setClearColor(0x7d8692);
@@ -38,7 +45,11 @@ try {
   camera.position.set(-22, 4.1, 17);
   camera.lookAt(-30, 3.9, 17);
   const scene = new THREE.Scene();
-  const { scene: city } = await new GLTFLoader().loadAsync('../../assets/hubs_v12/cena_publicada_v12.glb');
+  const { scene: city } = await new GLTFLoader().loadAsync('../../assets/hubs_v12/cena_publicada_v12.glb', event => {
+    if (event.lengthComputable) {
+      status.value = `Carregando a Cidade X… ${Math.round(100 * event.loaded / event.total)}%`;
+    }
+  });
   scene.add(city);
   // The Hubs lighting components are not applied by the standalone GLTFLoader.
   scene.add(new THREE.HemisphereLight(0xffffff, 0x73675b, 2));
@@ -95,7 +106,7 @@ try {
   const loadMs = Math.round(performance.now() - started);
   status.value = `${surfaces.length} malhas de parede • ${loadMs} ms até o primeiro quadro`;
   let sample;
-  measure.disabled = false;
+  variant.disabled = measure.disabled = false;
   measure.onclick = () => {
     sample = { times: [], warmup: 20 };
     variant.disabled = wall.disabled = light.disabled = measure.disabled = true;
@@ -120,7 +131,7 @@ try {
   }
 } catch (error) {
   status.value = error.message;
-  throw error;
+  if (location.protocol !== 'file:') console.error(error);
 }
 </script>
 </html>

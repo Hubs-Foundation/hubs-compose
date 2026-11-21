@@ -22,6 +22,8 @@ O [visualizador AB/C](abyssal-garden-preview.html) carrega `ambientes/assets/hub
 
 Na raiz `xepa`, execute `python -m http.server 8764 --bind 127.0.0.1` e acesse `http://127.0.0.1:8764/ambientes/hubs/docs/abyssal-garden-preview.html`. Para cada variante, selecione A, B ou C e clique em **Medir 120 quadros**. A medição usa resolução de 960 × 540 e 20 quadros de aquecimento. Cada amostra mede a renderização até o retorno de `gl.finish()`. Essa sincronização inclui a espera pelos comandos WebGL e altera o ritmo normal de apresentação, por isso o tempo medido não equivale ao FPS da sala. O tempo até o primeiro quadro corresponde à abertura do visualizador compartilhado pelas três variantes.
 
+Ao abrir o HTML diretamente pelo Explorador, a página exibe um link para o servidor local e outro para uma captura. O visualizador interativo precisa do endereço HTTP para carregar os módulos e o GLB. O fluxo do arquivo local para HTTP foi verificado no Edge com as três variantes e os controles de parede e luz.
+
 O visualizador usa `GLTFLoader` e iluminação própria. A equivalência visual com a sala Hubs, o percurso com avatar, as colisões, permissões, sincronização e persistência ainda precisam de validação em uma sala experimental. O cliente Hubs estava no commit `0a77a79f8` durante a inspeção.
 
 ### Resultados da primeira execução
