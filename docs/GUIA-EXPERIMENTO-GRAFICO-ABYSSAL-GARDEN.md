@@ -15,3 +15,21 @@ Vincular os controles de parede e luz a identificadores estáveis da cena. Verif
 ## Validação
 
 Usar o mesmo GLB de origem, percurso, dispositivo, resolução e navegador para as três variantes. Registrar capturas equivalentes, tempo de carregamento, tempo de quadro mediano e p95 e draw calls. Testar também colisões na galeria e o comportamento dos controles com dois usuários. Registrar as versões e os resultados junto com a configuração de cada variante.
+
+## Primeira execução local
+
+O [visualizador AB/C](abyssal-garden-preview.html) carrega `ambientes/assets/hubs_v12/cena_publicada_v12.glb` com o Three.js 0.180.0 já usado no preview do data center. A câmera fica fixa na entrada da galeria Paste In Place. A mantém os materiais importados e usa uma luz ambiente de referência. B aplica material PBR às paredes e adiciona uma luminária ajustável. C acrescenta a variação procedural à superfície das paredes. Os controles de cor e intensidade atuam no cliente local.
+
+Na raiz `xepa`, execute `python -m http.server 8764 --bind 127.0.0.1` e acesse `http://127.0.0.1:8764/ambientes/hubs/docs/abyssal-garden-preview.html`. Para cada variante, selecione A, B ou C e clique em **Medir 120 quadros**. A medição usa resolução de 960 × 540 e 20 quadros de aquecimento. Cada amostra mede a renderização até o retorno de `gl.finish()`. Essa sincronização inclui a espera pelos comandos WebGL e altera o ritmo normal de apresentação, por isso o tempo medido não equivale ao FPS da sala. O tempo até o primeiro quadro corresponde à abertura do visualizador compartilhado pelas três variantes.
+
+O visualizador usa `GLTFLoader` e iluminação própria. A equivalência visual com a sala Hubs, o percurso com avatar, as colisões, permissões, sincronização e persistência ainda precisam de validação em uma sala experimental. O cliente Hubs estava no commit `0a77a79f8` durante a inspeção.
+
+### Resultados da primeira execução
+
+No Edge headless com SwiftShader, via Playwright, o visualizador abriu o GLB local em 4.347 ms até o primeiro quadro. O carregamento via HTTP local apresentou resets intermitentes, por isso a rodada comparativa usou acesso ao arquivo local pelo navegador de teste.
+
+- [A — Referência](abyssal-garden-capturas/A.png) apresentou mediana de 1,8 ms, p95 de 5,2 ms e 58 draw calls.
+- [B — Materiais e iluminação](abyssal-garden-capturas/B.png) apresentou mediana de 1,6 ms, p95 de 7,9 ms e 58 draw calls.
+- [C — Shader procedural](abyssal-garden-capturas/C.png) apresentou mediana de 1,3 ms, p95 de 6,7 ms e 58 draw calls.
+
+As três variantes mantiveram o mesmo número de draw calls. Uma rodada com renderização por software é insuficiente para atribuir as diferenças de tempo aos efeitos. O Playwright também alterou a cor de parede para `#ff0000` e a intensidade da luminária para `0` na variante C.

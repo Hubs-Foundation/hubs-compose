@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Experimento gráfico da Cidade X</title>
+<style>
+  body { margin: 0; background: #202326; color: #fff; font: 15px system-ui; }
+  form { padding: 12px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+  canvas { display: block; }
+</style>
+<script type="importmap">
+{"imports":{"three":"../../assets/data_center_v3/preview/node_modules/three/build/three.module.js","three/addons/":"../../assets/data_center_v3/preview/node_modules/three/examples/jsm/"}}
+</script>
+<form>
+  <label>Variante <select id="variant"><option>A</option><option>B</option><option>C</option></select></label>
+  <label>Cor da parede <input id="wall" type="color" value="#e2dbcd"></label>
+  <label>Luz <input id="light" type="range" min="0" max="60" value="22"></label>
+  <button type="button" id="measure">Medir 120 quadros</button>
+  <output id="status">Carregando a Cidade X…</output>
+</form>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+
+const variant = document.querySelector('#variant');
+const wall = document.querySelector('#wall');
+const light = document.querySelector('#light');
+const measure = document.querySelector('#measure');
+const status = document.querySelector('#status');
+measure.disabled = true;
+const started = performance.now();
+
+try {
+  const renderer = new THREE.WebGLRenderer({ antialias: true });
+  renderer.setSize(960, 540);
+  renderer.setClearColor(0x7d8692);
+  document.body.append(renderer.domElement);
+  const camera = new THREE.PerspectiveCamera(65, 960 / 540, 0.1, 400);
+  camera.position.set(-22, 4.1, 17);
+  camera.lookAt(-30, 3.9, 17);
+  const scene = new THREE.Scene();
+  const { scene: city } = await new GLTFLoader().loadAsync('../../assets/hubs_v12/cena_publicada_v12.glb');
+  scene.add(city);
+  // The Hubs lighting components are not applied by the standalone GLTFLoader.
+  scene.add(new THREE.HemisphereLight(0xffffff, 0x73675b, 2));
+  const spot = new THREE.PointLight(0xffd8af, 22, 12);
+  spot.position.set(-26, 5, 17);
+  scene.add(spot);
+
+  const surfaces = [];
+  city.traverse(node => {
+    if (!node.isMesh) return;
+    const originals = Array.isArray(node.material) ? node.material : [node.material];
+    if (!originals.some(material => /^concreto parede(?:\.001)?$/i.test(material.name))) return;
+    const improved = originals.map(material => {
+      if (!/^concreto parede(?:\.001)?$/i.test(material.name)) return material;
+      return new THREE.MeshStandardMaterial({ map: material.map, roughness: 0.82, side: material.side });
+    });
+    const procedural = improved.map((material, index) => {
+      if (material === originals[index]) return material;
+      const shaded = material.clone();
+      shaded.onBeforeCompile = shader => {
+        shader.vertexShader = 'varying vec3 surfacePosition;\n' + shader.vertexShader.replace(
+          '#include <begin_vertex>', '#include <begin_vertex>\nsurfacePosition = position;');
+        shader.fragmentShader = 'varying vec3 surfacePosition;\n' + shader.fragmentShader.replace(
+          '#include <color_fragment>', '#include <color_fragment>\n' +
+          'diffuseColor.rgb *= 0.92 + 0.08 * sin(surfacePosition.x * 16.0 + sin(surfacePosition.y * 23.0) + surfacePosition.z * 13.0);');
+      };
+      return shaded;
+    });
+    surfaces.push({ node, originals, improved, procedural, multi: Array.isArray(node.material) });
+  });
+  if (!surfaces.length) throw new Error('Materiais de parede não encontrados no GLB.');
+
+  function applyVariant() {
+    for (const { node, originals, improved, procedural, multi } of surfaces) {
+      const materials = { A: originals, B: improved, C: procedural }[variant.value];
+      materials.forEach((material, index) => {
+        if (material !== originals[index]) material.color.set(wall.value);
+      });
+      node.material = multi ? materials : materials[0];
+    }
+    spot.visible = variant.value !== 'A';
+    spot.intensity = Number(light.value);
+    wall.disabled = light.disabled = variant.value === 'A';
+  }
+
+  const parameters = new URLSearchParams(location.search);
+  if (['A', 'B', 'C'].includes(parameters.get('variant'))) variant.value = parameters.get('variant');
+  for (const control of [variant, wall, light]) control.addEventListener('input', () => {
+    applyVariant();
+    renderer.render(scene, camera);
+  });
+  applyVariant();
+  renderer.render(scene, camera);
+  const loadMs = Math.round(performance.now() - started);
+  status.value = `${surfaces.length} malhas de parede • ${loadMs} ms até o primeiro quadro`;
+  let sample;
+  measure.disabled = false;
+  measure.onclick = () => {
+    sample = { times: [], warmup: 20 };
+    variant.disabled = wall.disabled = light.disabled = measure.disabled = true;
+    status.value = 'Medindo…';
+    renderer.setAnimationLoop(recordFrame);
+  };
+  function recordFrame() {
+    const frameStarted = performance.now();
+    renderer.render(scene, camera);
+    renderer.getContext().finish();
+    if (sample.warmup > 0) sample.warmup--;
+    else sample.times.push(performance.now() - frameStarted);
+    if (sample.times.length < 120) return;
+    sample.times.sort((a, b) => a - b);
+    const metrics = { variant: variant.value, loadMs, medianMs: sample.times[59],
+      p95Ms: sample.times[113], drawCalls: renderer.info.render.calls, walls: surfaces.length };
+    status.dataset.metrics = JSON.stringify(metrics);
+    status.value = `Mediana ${metrics.medianMs.toFixed(1)} ms • p95 ${metrics.p95Ms.toFixed(1)} ms • ${metrics.drawCalls} draw calls`;
+    renderer.setAnimationLoop(null);
+    variant.disabled = measure.disabled = false;
+    applyVariant();
+  }
+} catch (error) {
+  status.value = error.message;
+  throw error;
+}
+</script>
+</html>
