@@ -41,3 +41,11 @@ As três variantes mantiveram o mesmo número de draw calls. Uma rodada com rend
 O commit `12406884e` do cliente adiciona um painel ao abrir uma sala com `?abyssal-garden=1` e encontrar a malha `ORIG__CombinedMesh021` com o material `concreto parede`. A aplica o material original, B habilita material PBR e luz, e C acrescenta a variação procedural. Os controles alteram apenas a renderização da sessão. Ao trocar de cena, o cliente restaura o material e remove a luz e o painel.
 
 O Playwright verificou A/B/C, cor, intensidade, inserção do shader e limpeza em uma cena de teste com Three.js. Também verificou os dois formatos do evento de carregamento do Hubs. O parser Babel do contêiner validou a sintaxe do ponto de integração. Na tentativa de abrir a sala local `jppNfDz`, o cliente exibiu uma falha de conexão e registrou `jwt expired` antes de carregar a cena. Os relógios do host e dos serviços estavam alinhados. A validação com avatar requer uma sala acessível servida pela build experimental. Sincronização e persistência requerem estado compartilhado com autorização no servidor.
+
+### Validação após reiniciar o Hubs
+
+Após o reinício, a sala voltou a carregar. O Mutagen continuava desconectado do volume Docker, então a versão servida ainda era a anterior. Conferimos que o `hub.js` no volume coincidia com a base da branch, carregamos apenas os dois arquivos do commit experimental e confirmamos a recompilação do Webpack sem erros.
+
+Na [sala Teste cidade com o experimento ativo](https://hubs.local:4000/jppNfDz/teste-cidade?abyssal-garden=1), o Playwright encontrou o painel e a parede `ORIG__CombinedMesh021` na cena publicada. A variante B aplicou o material PBR e intensidade 22. A variante C aplicou o gancho do shader. Os controles mudaram o material para vermelho e a intensidade para zero. Ao voltar para A, o cliente restaurou o material original e ocultou a luz experimental.
+
+Também entramos com um avatar temporário. A zona de navegação `character` permaneceu carregada e a referência à malha de navegação foi preservada ao alternar A/B/C. A primeira posição foi coletada durante a inicialização do avatar, então essa rodada não permite separar o deslocamento causado pelo spawn do movimento por teclado. Falta testar a travessia da porta e o bloqueio nas paredes com o avatar já posicionado na galeria.
