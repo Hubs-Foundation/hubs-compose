@@ -5,3 +5,6 @@
 !files/dev-reticulum.conf
 !services/reticulum/priv/dev-ssl.cert
 !services/reticulum/priv/dev-ssl.key
+!files/host-network-root.crt
+
+!files/xepa-local.cert.pem

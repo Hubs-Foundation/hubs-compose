@@ -10,7 +10,7 @@ services:
     volumes:
       - pgdata:/var/lib/postgresql/data
     ports:
-      - "5432:5432"
+      - "127.0.0.1:5432:5432"
   dialog:
     build:
       context: .
@@ -24,14 +24,16 @@ services:
       MEDIASOUP_MAX_PORT: 40050
       MEDIASOUP_ANNOUNCED_IP: ${PRIVATE_NETWORK_IP}
     ports:
-      - "4443:4443"
+      - "127.0.0.1:4443:4443"
       # This should be the same as MEDIASOUP_MIN_PORT and MEDIASOUP_MAX_PORT
       # You might neeed to increase this number depending on how many clients you are connecting.
       # (Keep the ports range small to improve container startup time)
-      - "40000-40050:40000-40050"
-      - "40000-40050:40000-40050/udp"
+      - "127.0.0.1:40000-40050:40000-40050"
+      - "127.0.0.1:40000-40050:40000-40050/udp"
     volumes:
       - dialog:/code
+      - ./files/xepa-local.cert.pem:/etc/ssl/fullchain.pem:ro
+      - ./files/xepa-local.key.pem:/etc/ssl/privkey.pem:ro
     working_dir: /code
   hubs-admin:
     build:
@@ -44,9 +46,11 @@ services:
       test: ["CMD", "curl", "-fk", "https://localhost:8989/admin.html"]
     platform: linux/amd64
     ports:
-      - "8989:8989"
+      - "127.0.0.1:8989:8989"
     volumes:
       - hubs:/code
+      - ./files/xepa-local.cert.pem:/code/admin/certs/cert.pem:ro
+      - ./files/xepa-local.key.pem:/code/admin/certs/key.pem:ro
     working_dir: /code/admin
   hubs-client:
     build:
@@ -55,16 +59,21 @@ services:
     command: npm run local
     environment:
       INTERNAL_HOSTNAME: hubs-client
+      XEPA_DATA_CENTER_DIR: /xepa/data_center
     healthcheck:
       start_period: 3m30s
       test: ["CMD", "curl", "-fk", "https://localhost:8080"]
     platform: linux/amd64
     ports:
-      - "8080:8080"
+      - "127.0.0.1:8080:8080"
     volumes:
       - hubs:/code
+      - ../assets/data_center:/xepa/data_center:ro
+      - ./files/xepa-local.cert.pem:/code/certs/cert.pem:ro
+      - ./files/xepa-local.key.pem:/code/certs/key.pem:ro
     working_dir: /code
   hubs-storybook:
+    profiles: [ui-tools]
     build:
       context: .
       dockerfile: dockerfiles/hubs.Dockerfile
@@ -73,9 +82,11 @@ services:
       test: ["CMD", "curl", "-fk", "http://hubs.local:6006"]
     platform: linux/amd64
     ports:
-      - "6006:6006"
+      - "127.0.0.1:6006:6006"
     volumes:
       - hubs:/code
+      - ./files/xepa-local.cert.pem:/code/certs/cert.pem:ro
+      - ./files/xepa-local.key.pem:/code/certs/key.pem:ro
     working_dir: /code
   postgrest:
     build:
@@ -89,6 +100,7 @@ services:
     depends_on:
       - db
     environment:
+      HEX_CACERTS_PATH: /etc/ssl/certs/ca-certificates.crt
       DB_CREDENTIALS: postgres
       DB_HOST: db
       DIALOG_HOSTNAME: "hubs.local"
@@ -98,9 +110,11 @@ services:
       POSTGREST_INTERNAL_HOSTNAME: postgrest
       SPOKE_INTERNAL_HOSTNAME: spoke
     ports:
-      - "4000:4000"
+      - "127.0.0.1:4000:4000"
     volumes:
       - reticulum:/code
+      - ./files/xepa-local.cert.pem:/code/priv/dev-ssl.cert:ro
+      - ./files/xepa-local.key.pem:/code/priv/dev-ssl.key:ro
       - retstorage:/code/storage/dev
   spoke:
     build:
@@ -111,12 +125,14 @@ services:
       INTERNAL_HOSTNAME: spoke
     platform: linux/amd64
     ports:
-      - "9090:9090"
+      - "127.0.0.1:9090:9090"
     volumes:
       - spoke:/code
+      - ./files/xepa-local.cert.pem:/code/certs/cert.pem:ro
+      - ./files/xepa-local.key.pem:/code/certs/key.pem:ro
 networks:
   default:
-    name: mozilla-hubs
+    name: xepa-hubs
 volumes:
   dialog:
   hubs:

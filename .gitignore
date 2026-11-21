@@ -1,1 +1,12 @@
 /services/
+
+/files/xepa-local.key.pem
+
+/files/xepa-local.cert.pem
+
+/files/host-network-root.crt
+
+*.blend
+*.blend1
+tmp-*
+tmp-tex-dump/
