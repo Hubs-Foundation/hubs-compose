@@ -1,6 +1,6 @@
 # Experimento gráfico inspirado no Abyssal Garden
 
-A base do ambiente é o commit `aa852c6` do repositório de composição, registrado localmente em `xepa/main`. A branch do experimento é `experiment/graphics-hybrid-rendering`. O cliente em `services/hubs` tem Git próprio e está na branch `xepa/zonas-sob-demanda`. Registrar o SHA do cliente e criar uma branch nesse repositório antes de editar o renderer.
+A base do ambiente é o commit `aa852c6` do repositório de composição, registrado localmente em `xepa/main`. A branch do experimento é `experiment/graphics-hybrid-rendering`. O cliente em `services/hubs` tem Git próprio e usa uma branch experimental de mesmo nome, criada a partir de `0a77a79f8`.
 
 ## Comparação
 
@@ -35,3 +35,9 @@ No Edge headless com SwiftShader, via Playwright, o visualizador abriu o GLB loc
 - [C — Shader procedural](abyssal-garden-capturas/C.png) apresentou mediana de 1,3 ms, p95 de 6,7 ms e 58 draw calls.
 
 As três variantes mantiveram o mesmo número de draw calls. Uma rodada com renderização por software é insuficiente para atribuir as diferenças de tempo aos efeitos. O Playwright também alterou a cor de parede para `#ff0000` e a intensidade da luminária para `0` na variante C.
+
+## Integração experimental no cliente Hubs
+
+O commit `12406884e` do cliente adiciona um painel ao abrir uma sala com `?abyssal-garden=1` e encontrar a malha `ORIG__CombinedMesh021` com o material `concreto parede`. A aplica o material original, B habilita material PBR e luz, e C acrescenta a variação procedural. Os controles alteram apenas a renderização da sessão. Ao trocar de cena, o cliente restaura o material e remove a luz e o painel.
+
+O Playwright verificou A/B/C, cor, intensidade, inserção do shader e limpeza em uma cena de teste com Three.js. Também verificou os dois formatos do evento de carregamento do Hubs. O parser Babel do contêiner validou a sintaxe do ponto de integração. Na tentativa de abrir a sala local `jppNfDz`, o cliente exibiu uma falha de conexão e registrou `jwt expired` antes de carregar a cena. Os relógios do host e dos serviços estavam alinhados. A validação com avatar requer uma sala acessível servida pela build experimental. Sincronização e persistência requerem estado compartilhado com autorização no servidor.
