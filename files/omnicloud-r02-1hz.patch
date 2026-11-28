@@ -1,0 +1,32 @@
+--- a/data_center/hubs/runtime-pilot.mjs
++++ b/data_center/hubs/runtime-pilot.mjs
+@@ -1,5 +1,6 @@
+ // Draws the project R02 monitor. Uses the host's THREE; never loads a second renderer.
+ import {validateLogical,costs,costClock,logicalSelection,physicalSummary} from '../preview/logical-model.mjs';
++const AUTO_PAINT_INTERVAL_SECONDS = 1;
+ export function attachRuntimePilot({THREE,root,physical,logical,network,coreLabel='',createCanvas=()=>document.createElement('canvas')}){
+  validateLogical(logical,physical);
+  const screens=[];root.traverse(o=>{if(o.userData?.rack_monitor_screen==='R02')screens.push(o);});
+@@ -18,7 +19,7 @@
+   frame.position.set(p[0]-.53,p[2],-(p[1]+.025));frame.updateMatrix();frame.matrixNeedsUpdate=true;frame.visible=false;overlays.add(frame);return {id:h.physicalRef,frame};
+  });
+  const dollar=v=>new Intl.NumberFormat('pt-BR',{style:'currency',currency:'USD'}).format(v);
+- let disposed=false,elapsed=0,lastPaint=-Infinity,opened=false,selected=null;
++ let disposed=false,elapsed=0,lastAutoPaint=0,wasVisible=screen.visible,opened=false,selected=null;
+  const labels=logical.hosts.map(h=>{
+   const cv=createCanvas();cv.width=512;cv.height=128;const map=new THREE.CanvasTexture(cv);map.encoding=THREE.sRGBEncoding;
+   const sprite=new THREE.Sprite(new THREE.SpriteMaterial({map,transparent:true,depthTest:true}));
+@@ -65,7 +66,12 @@
+    if(disposed)return;
+    elapsed=Math.max(0,realElapsedSeconds);
+    overlays.visible=screen.visible;
+-   if(screen.visible&&elapsed-lastPaint>=.2){lastPaint=elapsed;paint();}
++   const visible=screen.visible;
++   if(visible&&(!wasVisible||elapsed<lastAutoPaint||elapsed-lastAutoPaint>=AUTO_PAINT_INTERVAL_SECONDS)){
++    lastAutoPaint=elapsed;
++    paint();
++   }
++   wasVisible=visible;
+   },
+   hit(uv){
+    if(disposed||!uv)return false;
