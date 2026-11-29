@@ -1,0 +1,7680 @@
+{
+  "reports": [
+    {
+      "path": "docs/insumos/xepa-objectos-pista-revisada.glb",
+      "bytes": 162733300,
+      "binBytes": 161276168,
+      "meshes": 1089,
+      "primitives": 1257,
+      "triangles": 923626,
+      "skippedModes": 0,
+      "materials": 320,
+      "images": [
+        {
+          "index": 0,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 610864
+        },
+        {
+          "index": 1,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 620536
+        },
+        {
+          "index": 2,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 592658
+        },
+        {
+          "index": 3,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 655027
+        },
+        {
+          "index": 4,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 629982
+        },
+        {
+          "index": 5,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 634397
+        },
+        {
+          "index": 6,
+          "name": "Atlas_c.007",
+          "mime": "image/png",
+          "bytes": 336671
+        },
+        {
+          "index": 7,
+          "name": "V10_Atlas_Objectos_legendas",
+          "mime": "image/png",
+          "bytes": 1360502
+        },
+        {
+          "index": 8,
+          "name": "piso_grafite_neutro",
+          "mime": "image/png",
+          "bytes": 866777
+        },
+        {
+          "index": 9,
+          "name": "neon rosa",
+          "mime": "image/jpeg",
+          "bytes": 52316
+        },
+        {
+          "index": 10,
+          "name": "neon ciano",
+          "mime": "image/jpeg",
+          "bytes": 132392
+        },
+        {
+          "index": 11,
+          "name": "ConcreteSmooth_Normal_low",
+          "mime": "image/jpeg",
+          "bytes": 277680
+        },
+        {
+          "index": 12,
+          "name": "ConcreteSmooth_BaseColor_low",
+          "mime": "image/jpeg",
+          "bytes": 105400
+        },
+        {
+          "index": 13,
+          "name": "arroway",
+          "mime": "image/jpeg",
+          "bytes": 42939
+        },
+        {
+          "index": 14,
+          "name": "concreto escuro",
+          "mime": "image/jpeg",
+          "bytes": 222576
+        },
+        {
+          "index": 15,
+          "name": "concreto escuro",
+          "mime": "image/png",
+          "bytes": 447027
+        },
+        {
+          "index": 16,
+          "name": "banner-fome-de-criar4",
+          "mime": "image/png",
+          "bytes": 169140
+        },
+        {
+          "index": 17,
+          "name": "glass_normal_inverted",
+          "mime": "image/jpeg",
+          "bytes": 34060
+        },
+        {
+          "index": 18,
+          "name": "glass1",
+          "mime": "image/png",
+          "bytes": 561480
+        },
+        {
+          "index": 19,
+          "name": "concrete+normal+V2",
+          "mime": "image/jpeg",
+          "bytes": 308188
+        },
+        {
+          "index": 20,
+          "name": "arroway",
+          "mime": "image/jpeg",
+          "bytes": 330688
+        },
+        {
+          "index": 21,
+          "name": "Plane_t",
+          "mime": "image/jpeg",
+          "bytes": 556200
+        },
+        {
+          "index": 22,
+          "name": "Floor_neon_1",
+          "mime": "image/jpeg",
+          "bytes": 1913538
+        },
+        {
+          "index": 23,
+          "name": "9dbd46abbcc932c413d661451942c369",
+          "mime": "image/jpeg",
+          "bytes": 5126
+        },
+        {
+          "index": 24,
+          "name": "Metal_Bump.jpg",
+          "mime": "image/jpeg",
+          "bytes": 2120468
+        },
+        {
+          "index": 25,
+          "name": "CAMINHOS_cianorte_stories",
+          "mime": "image/jpeg",
+          "bytes": 348886
+        },
+        {
+          "index": 26,
+          "name": "Gemini_Generated_Image_1y7dhl1y7dhl1y7d",
+          "mime": "image/jpeg",
+          "bytes": 453372
+        },
+        {
+          "index": 27,
+          "name": "Gemini_Generated_Image_4on7py4on7py4on7",
+          "mime": "image/jpeg",
+          "bytes": 434611
+        },
+        {
+          "index": 28,
+          "name": "Gemini_Generated_Image_7b11h07b11h07b11",
+          "mime": "image/jpeg",
+          "bytes": 285902
+        },
+        {
+          "index": 29,
+          "name": "Gemini_Generated_Image_9yecr59yecr59yec",
+          "mime": "image/jpeg",
+          "bytes": 623068
+        },
+        {
+          "index": 30,
+          "name": "Gemini_Generated_Image_7434vq7434vq7434",
+          "mime": "image/jpeg",
+          "bytes": 716508
+        },
+        {
+          "index": 31,
+          "name": "Gemini_Generated_Image_7832qz7832qz7832",
+          "mime": "image/jpeg",
+          "bytes": 411309
+        },
+        {
+          "index": 32,
+          "name": "Gemini_Generated_Image_anf3kxanf3kxanf3",
+          "mime": "image/jpeg",
+          "bytes": 449273
+        },
+        {
+          "index": 33,
+          "name": "Gemini_Generated_Image_cpny6scpny6scpny",
+          "mime": "image/jpeg",
+          "bytes": 358962
+        },
+        {
+          "index": 34,
+          "name": "Gemini_Generated_Image_doaxx4doaxx4doax",
+          "mime": "image/jpeg",
+          "bytes": 717851
+        },
+        {
+          "index": 35,
+          "name": "Gemini_Generated_Image_e4erkse4erkse4er",
+          "mime": "image/jpeg",
+          "bytes": 335007
+        },
+        {
+          "index": 36,
+          "name": "Gemini_Generated_Image_f2x56vf2x56vf2x5",
+          "mime": "image/jpeg",
+          "bytes": 235616
+        },
+        {
+          "index": 37,
+          "name": "Gemini_Generated_Image_ju6z8rju6z8rju6z",
+          "mime": "image/jpeg",
+          "bytes": 390818
+        },
+        {
+          "index": 38,
+          "name": "Gemini_Generated_Image_mgmox2mgmox2mgmo",
+          "mime": "image/jpeg",
+          "bytes": 414611
+        },
+        {
+          "index": 39,
+          "name": "Gemini_Generated_Image_w2o97lw2o97lw2o9",
+          "mime": "image/jpeg",
+          "bytes": 281105
+        },
+        {
+          "index": 40,
+          "name": "Gemini_Generated_Image_1vkpmm1vkpmm1vkp",
+          "mime": "image/jpeg",
+          "bytes": 601365
+        },
+        {
+          "index": 41,
+          "name": "Gemini_Generated_Image_2u1fwi2u1fwi2u1f",
+          "mime": "image/jpeg",
+          "bytes": 317769
+        },
+        {
+          "index": 42,
+          "name": "Gemini_Generated_Image_3qfalc3qfalc3qfa",
+          "mime": "image/jpeg",
+          "bytes": 793291
+        },
+        {
+          "index": 43,
+          "name": "Gemini_Generated_Image_7ecvcx7ecvcx7ecv",
+          "mime": "image/jpeg",
+          "bytes": 461951
+        },
+        {
+          "index": 44,
+          "name": "Gemini_Generated_Image_aav0tqaav0tqaav0",
+          "mime": "image/jpeg",
+          "bytes": 275061
+        },
+        {
+          "index": 45,
+          "name": "Gemini_Generated_Image_ckgyhnckgyhnckgy",
+          "mime": "image/jpeg",
+          "bytes": 898460
+        },
+        {
+          "index": 46,
+          "name": "Gemini_Generated_Image_dz9pxudz9pxudz9p",
+          "mime": "image/jpeg",
+          "bytes": 540566
+        },
+        {
+          "index": 47,
+          "name": "Gemini_Generated_Image_elaxuaelaxuaelax",
+          "mime": "image/jpeg",
+          "bytes": 604240
+        },
+        {
+          "index": 48,
+          "name": "Gemini_Generated_Image_ggegpnggegpnggeg",
+          "mime": "image/jpeg",
+          "bytes": 540879
+        },
+        {
+          "index": 49,
+          "name": "Gemini_Generated_Image_hbo871hbo871hbo8",
+          "mime": "image/jpeg",
+          "bytes": 454306
+        },
+        {
+          "index": 50,
+          "name": "Gemini_Generated_Image_i32kcmi32kcmi32k",
+          "mime": "image/jpeg",
+          "bytes": 777996
+        },
+        {
+          "index": 51,
+          "name": "Gemini_Generated_Image_ionn97ionn97ionn",
+          "mime": "image/jpeg",
+          "bytes": 681167
+        },
+        {
+          "index": 52,
+          "name": "Gemini_Generated_Image_jmmxkojmmxkojmmx",
+          "mime": "image/jpeg",
+          "bytes": 549672
+        },
+        {
+          "index": 53,
+          "name": "Gemini_Generated_Image_jyk8hijyk8hijyk8",
+          "mime": "image/jpeg",
+          "bytes": 702190
+        },
+        {
+          "index": 54,
+          "name": "Gemini_Generated_Image_m1hhpem1hhpem1hh",
+          "mime": "image/jpeg",
+          "bytes": 427888
+        },
+        {
+          "index": 55,
+          "name": "Gemini_Generated_Image_qc2ztzqc2ztzqc2z",
+          "mime": "image/jpeg",
+          "bytes": 721084
+        },
+        {
+          "index": 56,
+          "name": "Gemini_Generated_Image_siqqjpsiqqjpsiqq",
+          "mime": "image/jpeg",
+          "bytes": 441525
+        },
+        {
+          "index": 57,
+          "name": "Gemini_Generated_Image_v80ydev80ydev80y",
+          "mime": "image/jpeg",
+          "bytes": 566271
+        },
+        {
+          "index": 58,
+          "name": "Gemini_Generated_Image_x82vsox82vsox82v",
+          "mime": "image/jpeg",
+          "bytes": 577976
+        },
+        {
+          "index": 59,
+          "name": "openart-8a1fa2197cea4a2b9fc0f53fb91b8d6e_raw",
+          "mime": "image/jpeg",
+          "bytes": 280721
+        },
+        {
+          "index": 60,
+          "name": "openart-163ba94746894ad6ac2a0772cadd49d5_raw",
+          "mime": "image/jpeg",
+          "bytes": 362186
+        },
+        {
+          "index": 61,
+          "name": "openart-194f45fa3cc141f4a0a7c97c70b2cfba_raw",
+          "mime": "image/jpeg",
+          "bytes": 106919
+        },
+        {
+          "index": 62,
+          "name": "openart-0911abbc332748f78392c47fdf3c78e1_raw",
+          "mime": "image/jpeg",
+          "bytes": 192557
+        },
+        {
+          "index": 63,
+          "name": "openart-7281be240afd4e08a4f265519bf6e659_raw",
+          "mime": "image/jpeg",
+          "bytes": 327483
+        },
+        {
+          "index": 64,
+          "name": "openart-7800c681ec3f4f619d3d0ff155ab37d0_raw",
+          "mime": "image/jpeg",
+          "bytes": 176104
+        },
+        {
+          "index": 65,
+          "name": "openart-aafd2571297a4cf6a0a7912bdd5b9b2e_raw",
+          "mime": "image/jpeg",
+          "bytes": 275976
+        },
+        {
+          "index": 66,
+          "name": "openart-d27ae2404acb42e2984112ce020fb26d_raw",
+          "mime": "image/jpeg",
+          "bytes": 201480
+        },
+        {
+          "index": 67,
+          "name": "openart-de7b896ebe404a71b31b811fdfeea923_raw",
+          "mime": "image/jpeg",
+          "bytes": 181122
+        },
+        {
+          "index": 68,
+          "name": "openart-e0a3fbc210494c8389b40ace2afc7304_raw",
+          "mime": "image/jpeg",
+          "bytes": 171503
+        },
+        {
+          "index": 69,
+          "name": "openart-e29eee49b8f4478497b04da0e7cd5349_raw",
+          "mime": "image/jpeg",
+          "bytes": 333458
+        },
+        {
+          "index": 70,
+          "name": "openart-image_94k2AHNV_1720407832350_raw",
+          "mime": "image/jpeg",
+          "bytes": 162718
+        },
+        {
+          "index": 71,
+          "name": "openart-image_BO_Wb4eV_1720406804905_raw",
+          "mime": "image/jpeg",
+          "bytes": 173181
+        },
+        {
+          "index": 72,
+          "name": "openart-image_etQaHXvB_1720407570378_raw",
+          "mime": "image/jpeg",
+          "bytes": 204707
+        },
+        {
+          "index": 73,
+          "name": "openart-image_FwX3W8mY_1720407381602_raw",
+          "mime": "image/jpeg",
+          "bytes": 299801
+        },
+        {
+          "index": 74,
+          "name": "openart-image_m4E81UYu_1720408534976_raw",
+          "mime": "image/jpeg",
+          "bytes": 110275
+        },
+        {
+          "index": 75,
+          "name": "openart-image_MKgYgQWA_1720407430225_raw",
+          "mime": "image/jpeg",
+          "bytes": 289641
+        },
+        {
+          "index": 76,
+          "name": "openart-image_mxsGrgWc_1720409135026_raw",
+          "mime": "image/jpeg",
+          "bytes": 227329
+        },
+        {
+          "index": 77,
+          "name": "openart-image_WsK2u5_k_1720407269352_raw",
+          "mime": "image/jpeg",
+          "bytes": 155895
+        },
+        {
+          "index": 78,
+          "name": "openart-image_y0z4w6mF_1720407510777_raw",
+          "mime": "image/jpeg",
+          "bytes": 195871
+        },
+        {
+          "index": 79,
+          "name": "Atlas_c.005",
+          "mime": "image/png",
+          "bytes": 155106
+        },
+        {
+          "index": 80,
+          "name": "Color",
+          "mime": "image/jpeg",
+          "bytes": 16449
+        },
+        {
+          "index": 81,
+          "name": "Trees",
+          "mime": "image/png",
+          "bytes": 16806642
+        },
+        {
+          "index": 82,
+          "name": "cia_festival",
+          "mime": "image/jpeg",
+          "bytes": 110596
+        },
+        {
+          "index": 83,
+          "name": "02",
+          "mime": "image/jpeg",
+          "bytes": 451689
+        },
+        {
+          "index": 84,
+          "name": "frames3",
+          "mime": "image/jpeg",
+          "bytes": 437883
+        },
+        {
+          "index": 85,
+          "name": "04",
+          "mime": "image/jpeg",
+          "bytes": 626006
+        },
+        {
+          "index": 86,
+          "name": "01",
+          "mime": "image/jpeg",
+          "bytes": 430461
+        },
+        {
+          "index": 87,
+          "name": "cia_festival_l",
+          "mime": "image/jpeg",
+          "bytes": 32025
+        },
+        {
+          "index": 88,
+          "name": "cia_festival_R",
+          "mime": "image/jpeg",
+          "bytes": 20519
+        },
+        {
+          "index": 89,
+          "name": "Rock",
+          "mime": "image/png",
+          "bytes": 1824919
+        },
+        {
+          "index": 90,
+          "name": "referencia_logo_xepa",
+          "mime": "image/png",
+          "bytes": 3526
+        },
+        {
+          "index": 91,
+          "name": "tijolo_preto_base",
+          "mime": "image/png",
+          "bytes": 3771605
+        },
+        {
+          "index": 92,
+          "name": "cube0liso",
+          "mime": "image/png",
+          "bytes": 2664
+        },
+        {
+          "index": 93,
+          "name": "cube1X",
+          "mime": "image/png",
+          "bytes": 3564
+        },
+        {
+          "index": 94,
+          "name": "cube2E",
+          "mime": "image/png",
+          "bytes": 5980
+        },
+        {
+          "index": 95,
+          "name": "cube3P",
+          "mime": "image/png",
+          "bytes": 4124
+        },
+        {
+          "index": 96,
+          "name": "cube4A",
+          "mime": "image/png",
+          "bytes": 8932
+        },
+        {
+          "index": 97,
+          "name": "Susano",
+          "mime": "image/jpeg",
+          "bytes": 31870
+        },
+        {
+          "index": 98,
+          "name": "itl",
+          "mime": "image/jpeg",
+          "bytes": 40947
+        },
+        {
+          "index": 99,
+          "name": "pedroFaces_A-UV",
+          "mime": "image/png",
+          "bytes": 307264
+        },
+        {
+          "index": 100,
+          "name": "pedroFaces_B-UV",
+          "mime": "image/png",
+          "bytes": 290088
+        },
+        {
+          "index": 101,
+          "name": "pedroFaces_C-UV",
+          "mime": "image/png",
+          "bytes": 304528
+        },
+        {
+          "index": 102,
+          "name": "pedroFaces_D-UV",
+          "mime": "image/png",
+          "bytes": 320404
+        },
+        {
+          "index": 103,
+          "name": "V6_Atlas_BAKED.004",
+          "mime": "image/png",
+          "bytes": 5671406
+        },
+        {
+          "index": 104,
+          "name": "V6_Atlas_BAKED.006",
+          "mime": "image/png",
+          "bytes": 5812884
+        },
+        {
+          "index": 105,
+          "name": "V6_Atlas_BAKED.008",
+          "mime": "image/png",
+          "bytes": 6425495
+        },
+        {
+          "index": 106,
+          "name": "porta-amanda-illustrash",
+          "mime": "image/png",
+          "bytes": 39516
+        },
+        {
+          "index": 107,
+          "name": "porta-leobons-2",
+          "mime": "image/png",
+          "bytes": 41392
+        },
+        {
+          "index": 108,
+          "name": "porta-bea-v2",
+          "mime": "image/png",
+          "bytes": 207620
+        },
+        {
+          "index": 109,
+          "name": "porta-vivi-v2",
+          "mime": "image/png",
+          "bytes": 53532
+        },
+        {
+          "index": 110,
+          "name": "porta-cechk",
+          "mime": "image/png",
+          "bytes": 114960
+        },
+        {
+          "index": 111,
+          "name": "porta-will-objectos",
+          "mime": "image/png",
+          "bytes": 49780
+        },
+        {
+          "index": 112,
+          "name": "porta-raaf",
+          "mime": "image/png",
+          "bytes": 38648
+        },
+        {
+          "index": 113,
+          "name": "porta-lumanzin",
+          "mime": "image/png",
+          "bytes": 136372
+        },
+        {
+          "index": 114,
+          "name": "porta-paste-in-place-b",
+          "mime": "image/png",
+          "bytes": 46892
+        },
+        {
+          "index": 115,
+          "name": "porta-rafaSpif",
+          "mime": "image/png",
+          "bytes": 156728
+        },
+        {
+          "index": 116,
+          "name": "Atlas_t",
+          "mime": "image/jpeg",
+          "bytes": 109638
+        },
+        {
+          "index": 117,
+          "name": "tela_controle",
+          "mime": "image/png",
+          "bytes": 14659
+        },
+        {
+          "index": 118,
+          "name": "piso_omnicloud_v327",
+          "mime": "image/png",
+          "bytes": 80520
+        },
+        {
+          "index": 119,
+          "name": "tela_rack_r02",
+          "mime": "image/png",
+          "bytes": 6520
+        },
+        {
+          "index": 120,
+          "name": "only-starz-v1",
+          "mime": "image/jpeg",
+          "bytes": 39636
+        },
+        {
+          "index": 121,
+          "name": "skyline_fornecido",
+          "mime": "image/jpeg",
+          "bytes": 91914
+        },
+        {
+          "index": 122,
+          "name": "XEPA_Fest_Tron_Grid",
+          "mime": "image/png",
+          "bytes": 1243
+        },
+        {
+          "index": 123,
+          "name": "XEPA_Fest_Lane_Cyan",
+          "mime": "image/png",
+          "bytes": 832
+        },
+        {
+          "index": 124,
+          "name": "XEPA_Fest_Lane_Orange",
+          "mime": "image/png",
+          "bytes": 831
+        },
+        {
+          "index": 125,
+          "name": "XEPA_Fest_SoftGrid",
+          "mime": "image/png",
+          "bytes": 1244
+        },
+        {
+          "index": 126,
+          "name": "XEPA_Fest_PlatformDeck",
+          "mime": "image/png",
+          "bytes": 1322
+        },
+        {
+          "index": 127,
+          "name": "XEPA_Fest_Lane_Cyan2",
+          "mime": "image/png",
+          "bytes": 831
+        },
+        {
+          "index": 128,
+          "name": "XEPA_Fest_Lane_Orange2",
+          "mime": "image/png",
+          "bytes": 831
+        },
+        {
+          "index": 129,
+          "name": "XEPA_Fest_DarkGrid2",
+          "mime": "image/png",
+          "bytes": 1261
+        },
+        {
+          "index": 130,
+          "name": "XEPA_Fest_LaneC2",
+          "mime": "image/png",
+          "bytes": 835
+        },
+        {
+          "index": 131,
+          "name": "XEPA_Fest_LaneO2",
+          "mime": "image/png",
+          "bytes": 836
+        },
+        {
+          "index": 132,
+          "name": "XEPA_Fest_GridDark",
+          "mime": "image/png",
+          "bytes": 997
+        },
+        {
+          "index": 133,
+          "name": "XEPA_Fest_LaneCyan2",
+          "mime": "image/png",
+          "bytes": 609
+        },
+        {
+          "index": 134,
+          "name": "XEPA_Fest_LaneOrange2",
+          "mime": "image/png",
+          "bytes": 610
+        },
+        {
+          "index": 135,
+          "name": "arroway.de_concrete+01_d100",
+          "mime": "image/jpeg",
+          "bytes": 330688
+        },
+        {
+          "index": 136,
+          "name": "glass_dark",
+          "mime": "image/png",
+          "bytes": 87832
+        },
+        {
+          "index": 137,
+          "name": "glass1",
+          "mime": "image/png",
+          "bytes": 561480
+        },
+        {
+          "index": 138,
+          "name": "neon rosa",
+          "mime": "image/jpeg",
+          "bytes": 52316
+        },
+        {
+          "index": 139,
+          "name": "Croquis 01\u201313 de Cianorte",
+          "mime": "image/jpeg",
+          "bytes": 418437
+        }
+      ],
+      "imageBytes": 82015053,
+      "unusedImages": [],
+      "animations": [
+        {
+          "name": "Dados_em_movimento_v3",
+          "samplers": 672
+        },
+        {
+          "name": "Xepa Gallery | Cubo XEPA",
+          "samplers": 1
+        },
+        {
+          "name": "Xepa Gallery | Escultura Baytola",
+          "samplers": 1
+        }
+      ],
+      "extensions": [
+        "KHR_materials_transmission",
+        "KHR_materials_emissive_strength",
+        "KHR_materials_specular",
+        "KHR_materials_ior",
+        "KHR_materials_unlit",
+        "KHR_texture_transform",
+        "MOZ_hubs_components"
+      ],
+      "skins": 0
+    },
+    {
+      "path": "docs/insumos/xepa-passarela-festival-unificada.glb",
+      "bytes": 162661508,
+      "binBytes": 161209084,
+      "meshes": 1085,
+      "primitives": 1253,
+      "triangles": 922033,
+      "skippedModes": 0,
+      "materials": 316,
+      "images": [
+        {
+          "index": 0,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 610864
+        },
+        {
+          "index": 1,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 620536
+        },
+        {
+          "index": 2,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 592658
+        },
+        {
+          "index": 3,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 655027
+        },
+        {
+          "index": 4,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 629982
+        },
+        {
+          "index": 5,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 634397
+        },
+        {
+          "index": 6,
+          "name": "Atlas_c.007",
+          "mime": "image/png",
+          "bytes": 336671
+        },
+        {
+          "index": 7,
+          "name": "V10_Atlas_Objectos_legendas",
+          "mime": "image/png",
+          "bytes": 1360502
+        },
+        {
+          "index": 8,
+          "name": "piso_grafite_neutro",
+          "mime": "image/png",
+          "bytes": 866777
+        },
+        {
+          "index": 9,
+          "name": "neon rosa",
+          "mime": "image/jpeg",
+          "bytes": 52316
+        },
+        {
+          "index": 10,
+          "name": "neon ciano",
+          "mime": "image/jpeg",
+          "bytes": 132392
+        },
+        {
+          "index": 11,
+          "name": "ConcreteSmooth_Normal_low",
+          "mime": "image/jpeg",
+          "bytes": 277680
+        },
+        {
+          "index": 12,
+          "name": "ConcreteSmooth_BaseColor_low",
+          "mime": "image/jpeg",
+          "bytes": 105400
+        },
+        {
+          "index": 13,
+          "name": "arroway",
+          "mime": "image/jpeg",
+          "bytes": 42939
+        },
+        {
+          "index": 14,
+          "name": "concreto escuro",
+          "mime": "image/jpeg",
+          "bytes": 222576
+        },
+        {
+          "index": 15,
+          "name": "concreto escuro",
+          "mime": "image/png",
+          "bytes": 447027
+        },
+        {
+          "index": 16,
+          "name": "banner-fome-de-criar4",
+          "mime": "image/png",
+          "bytes": 169140
+        },
+        {
+          "index": 17,
+          "name": "glass_normal_inverted",
+          "mime": "image/jpeg",
+          "bytes": 34060
+        },
+        {
+          "index": 18,
+          "name": "glass1",
+          "mime": "image/png",
+          "bytes": 561480
+        },
+        {
+          "index": 19,
+          "name": "concrete+normal+V2",
+          "mime": "image/jpeg",
+          "bytes": 308188
+        },
+        {
+          "index": 20,
+          "name": "arroway",
+          "mime": "image/jpeg",
+          "bytes": 330688
+        },
+        {
+          "index": 21,
+          "name": "Plane_t",
+          "mime": "image/jpeg",
+          "bytes": 556200
+        },
+        {
+          "index": 22,
+          "name": "Floor_neon_1",
+          "mime": "image/jpeg",
+          "bytes": 1913538
+        },
+        {
+          "index": 23,
+          "name": "9dbd46abbcc932c413d661451942c369",
+          "mime": "image/jpeg",
+          "bytes": 5126
+        },
+        {
+          "index": 24,
+          "name": "Metal_Bump.jpg",
+          "mime": "image/jpeg",
+          "bytes": 2120468
+        },
+        {
+          "index": 25,
+          "name": "CAMINHOS_cianorte_stories",
+          "mime": "image/jpeg",
+          "bytes": 348886
+        },
+        {
+          "index": 26,
+          "name": "Gemini_Generated_Image_1y7dhl1y7dhl1y7d",
+          "mime": "image/jpeg",
+          "bytes": 453372
+        },
+        {
+          "index": 27,
+          "name": "Gemini_Generated_Image_4on7py4on7py4on7",
+          "mime": "image/jpeg",
+          "bytes": 434611
+        },
+        {
+          "index": 28,
+          "name": "Gemini_Generated_Image_7b11h07b11h07b11",
+          "mime": "image/jpeg",
+          "bytes": 285902
+        },
+        {
+          "index": 29,
+          "name": "Gemini_Generated_Image_9yecr59yecr59yec",
+          "mime": "image/jpeg",
+          "bytes": 623068
+        },
+        {
+          "index": 30,
+          "name": "Gemini_Generated_Image_7434vq7434vq7434",
+          "mime": "image/jpeg",
+          "bytes": 716508
+        },
+        {
+          "index": 31,
+          "name": "Gemini_Generated_Image_7832qz7832qz7832",
+          "mime": "image/jpeg",
+          "bytes": 411309
+        },
+        {
+          "index": 32,
+          "name": "Gemini_Generated_Image_anf3kxanf3kxanf3",
+          "mime": "image/jpeg",
+          "bytes": 449273
+        },
+        {
+          "index": 33,
+          "name": "Gemini_Generated_Image_cpny6scpny6scpny",
+          "mime": "image/jpeg",
+          "bytes": 358962
+        },
+        {
+          "index": 34,
+          "name": "Gemini_Generated_Image_doaxx4doaxx4doax",
+          "mime": "image/jpeg",
+          "bytes": 717851
+        },
+        {
+          "index": 35,
+          "name": "Gemini_Generated_Image_e4erkse4erkse4er",
+          "mime": "image/jpeg",
+          "bytes": 335007
+        },
+        {
+          "index": 36,
+          "name": "Gemini_Generated_Image_f2x56vf2x56vf2x5",
+          "mime": "image/jpeg",
+          "bytes": 235616
+        },
+        {
+          "index": 37,
+          "name": "Gemini_Generated_Image_ju6z8rju6z8rju6z",
+          "mime": "image/jpeg",
+          "bytes": 390818
+        },
+        {
+          "index": 38,
+          "name": "Gemini_Generated_Image_mgmox2mgmox2mgmo",
+          "mime": "image/jpeg",
+          "bytes": 414611
+        },
+        {
+          "index": 39,
+          "name": "Gemini_Generated_Image_w2o97lw2o97lw2o9",
+          "mime": "image/jpeg",
+          "bytes": 281105
+        },
+        {
+          "index": 40,
+          "name": "Gemini_Generated_Image_1vkpmm1vkpmm1vkp",
+          "mime": "image/jpeg",
+          "bytes": 601365
+        },
+        {
+          "index": 41,
+          "name": "Gemini_Generated_Image_2u1fwi2u1fwi2u1f",
+          "mime": "image/jpeg",
+          "bytes": 317769
+        },
+        {
+          "index": 42,
+          "name": "Gemini_Generated_Image_3qfalc3qfalc3qfa",
+          "mime": "image/jpeg",
+          "bytes": 793291
+        },
+        {
+          "index": 43,
+          "name": "Gemini_Generated_Image_7ecvcx7ecvcx7ecv",
+          "mime": "image/jpeg",
+          "bytes": 461951
+        },
+        {
+          "index": 44,
+          "name": "Gemini_Generated_Image_aav0tqaav0tqaav0",
+          "mime": "image/jpeg",
+          "bytes": 275061
+        },
+        {
+          "index": 45,
+          "name": "Gemini_Generated_Image_ckgyhnckgyhnckgy",
+          "mime": "image/jpeg",
+          "bytes": 898460
+        },
+        {
+          "index": 46,
+          "name": "Gemini_Generated_Image_dz9pxudz9pxudz9p",
+          "mime": "image/jpeg",
+          "bytes": 540566
+        },
+        {
+          "index": 47,
+          "name": "Gemini_Generated_Image_elaxuaelaxuaelax",
+          "mime": "image/jpeg",
+          "bytes": 604240
+        },
+        {
+          "index": 48,
+          "name": "Gemini_Generated_Image_ggegpnggegpnggeg",
+          "mime": "image/jpeg",
+          "bytes": 540879
+        },
+        {
+          "index": 49,
+          "name": "Gemini_Generated_Image_hbo871hbo871hbo8",
+          "mime": "image/jpeg",
+          "bytes": 454306
+        },
+        {
+          "index": 50,
+          "name": "Gemini_Generated_Image_i32kcmi32kcmi32k",
+          "mime": "image/jpeg",
+          "bytes": 777996
+        },
+        {
+          "index": 51,
+          "name": "Gemini_Generated_Image_ionn97ionn97ionn",
+          "mime": "image/jpeg",
+          "bytes": 681167
+        },
+        {
+          "index": 52,
+          "name": "Gemini_Generated_Image_jmmxkojmmxkojmmx",
+          "mime": "image/jpeg",
+          "bytes": 549672
+        },
+        {
+          "index": 53,
+          "name": "Gemini_Generated_Image_jyk8hijyk8hijyk8",
+          "mime": "image/jpeg",
+          "bytes": 702190
+        },
+        {
+          "index": 54,
+          "name": "Gemini_Generated_Image_m1hhpem1hhpem1hh",
+          "mime": "image/jpeg",
+          "bytes": 427888
+        },
+        {
+          "index": 55,
+          "name": "Gemini_Generated_Image_qc2ztzqc2ztzqc2z",
+          "mime": "image/jpeg",
+          "bytes": 721084
+        },
+        {
+          "index": 56,
+          "name": "Gemini_Generated_Image_siqqjpsiqqjpsiqq",
+          "mime": "image/jpeg",
+          "bytes": 441525
+        },
+        {
+          "index": 57,
+          "name": "Gemini_Generated_Image_v80ydev80ydev80y",
+          "mime": "image/jpeg",
+          "bytes": 566271
+        },
+        {
+          "index": 58,
+          "name": "Gemini_Generated_Image_x82vsox82vsox82v",
+          "mime": "image/jpeg",
+          "bytes": 577976
+        },
+        {
+          "index": 59,
+          "name": "openart-8a1fa2197cea4a2b9fc0f53fb91b8d6e_raw",
+          "mime": "image/jpeg",
+          "bytes": 280721
+        },
+        {
+          "index": 60,
+          "name": "openart-163ba94746894ad6ac2a0772cadd49d5_raw",
+          "mime": "image/jpeg",
+          "bytes": 362186
+        },
+        {
+          "index": 61,
+          "name": "openart-194f45fa3cc141f4a0a7c97c70b2cfba_raw",
+          "mime": "image/jpeg",
+          "bytes": 106919
+        },
+        {
+          "index": 62,
+          "name": "openart-0911abbc332748f78392c47fdf3c78e1_raw",
+          "mime": "image/jpeg",
+          "bytes": 192557
+        },
+        {
+          "index": 63,
+          "name": "openart-7281be240afd4e08a4f265519bf6e659_raw",
+          "mime": "image/jpeg",
+          "bytes": 327483
+        },
+        {
+          "index": 64,
+          "name": "openart-7800c681ec3f4f619d3d0ff155ab37d0_raw",
+          "mime": "image/jpeg",
+          "bytes": 176104
+        },
+        {
+          "index": 65,
+          "name": "openart-aafd2571297a4cf6a0a7912bdd5b9b2e_raw",
+          "mime": "image/jpeg",
+          "bytes": 275976
+        },
+        {
+          "index": 66,
+          "name": "openart-d27ae2404acb42e2984112ce020fb26d_raw",
+          "mime": "image/jpeg",
+          "bytes": 201480
+        },
+        {
+          "index": 67,
+          "name": "openart-de7b896ebe404a71b31b811fdfeea923_raw",
+          "mime": "image/jpeg",
+          "bytes": 181122
+        },
+        {
+          "index": 68,
+          "name": "openart-e0a3fbc210494c8389b40ace2afc7304_raw",
+          "mime": "image/jpeg",
+          "bytes": 171503
+        },
+        {
+          "index": 69,
+          "name": "openart-e29eee49b8f4478497b04da0e7cd5349_raw",
+          "mime": "image/jpeg",
+          "bytes": 333458
+        },
+        {
+          "index": 70,
+          "name": "openart-image_94k2AHNV_1720407832350_raw",
+          "mime": "image/jpeg",
+          "bytes": 162718
+        },
+        {
+          "index": 71,
+          "name": "openart-image_BO_Wb4eV_1720406804905_raw",
+          "mime": "image/jpeg",
+          "bytes": 173181
+        },
+        {
+          "index": 72,
+          "name": "openart-image_etQaHXvB_1720407570378_raw",
+          "mime": "image/jpeg",
+          "bytes": 204707
+        },
+        {
+          "index": 73,
+          "name": "openart-image_FwX3W8mY_1720407381602_raw",
+          "mime": "image/jpeg",
+          "bytes": 299801
+        },
+        {
+          "index": 74,
+          "name": "openart-image_m4E81UYu_1720408534976_raw",
+          "mime": "image/jpeg",
+          "bytes": 110275
+        },
+        {
+          "index": 75,
+          "name": "openart-image_MKgYgQWA_1720407430225_raw",
+          "mime": "image/jpeg",
+          "bytes": 289641
+        },
+        {
+          "index": 76,
+          "name": "openart-image_mxsGrgWc_1720409135026_raw",
+          "mime": "image/jpeg",
+          "bytes": 227329
+        },
+        {
+          "index": 77,
+          "name": "openart-image_WsK2u5_k_1720407269352_raw",
+          "mime": "image/jpeg",
+          "bytes": 155895
+        },
+        {
+          "index": 78,
+          "name": "openart-image_y0z4w6mF_1720407510777_raw",
+          "mime": "image/jpeg",
+          "bytes": 195871
+        },
+        {
+          "index": 79,
+          "name": "Atlas_c.005",
+          "mime": "image/png",
+          "bytes": 155106
+        },
+        {
+          "index": 80,
+          "name": "Color",
+          "mime": "image/jpeg",
+          "bytes": 16449
+        },
+        {
+          "index": 81,
+          "name": "Trees",
+          "mime": "image/png",
+          "bytes": 16806642
+        },
+        {
+          "index": 82,
+          "name": "cia_festival",
+          "mime": "image/jpeg",
+          "bytes": 110596
+        },
+        {
+          "index": 83,
+          "name": "02",
+          "mime": "image/jpeg",
+          "bytes": 451689
+        },
+        {
+          "index": 84,
+          "name": "frames3",
+          "mime": "image/jpeg",
+          "bytes": 437883
+        },
+        {
+          "index": 85,
+          "name": "04",
+          "mime": "image/jpeg",
+          "bytes": 626006
+        },
+        {
+          "index": 86,
+          "name": "01",
+          "mime": "image/jpeg",
+          "bytes": 430461
+        },
+        {
+          "index": 87,
+          "name": "cia_festival_l",
+          "mime": "image/jpeg",
+          "bytes": 32025
+        },
+        {
+          "index": 88,
+          "name": "cia_festival_R",
+          "mime": "image/jpeg",
+          "bytes": 20519
+        },
+        {
+          "index": 89,
+          "name": "Rock",
+          "mime": "image/png",
+          "bytes": 1824919
+        },
+        {
+          "index": 90,
+          "name": "referencia_logo_xepa",
+          "mime": "image/png",
+          "bytes": 3526
+        },
+        {
+          "index": 91,
+          "name": "tijolo_preto_base",
+          "mime": "image/png",
+          "bytes": 3771605
+        },
+        {
+          "index": 92,
+          "name": "cube0liso",
+          "mime": "image/png",
+          "bytes": 2664
+        },
+        {
+          "index": 93,
+          "name": "cube1X",
+          "mime": "image/png",
+          "bytes": 3564
+        },
+        {
+          "index": 94,
+          "name": "cube2E",
+          "mime": "image/png",
+          "bytes": 5980
+        },
+        {
+          "index": 95,
+          "name": "cube3P",
+          "mime": "image/png",
+          "bytes": 4124
+        },
+        {
+          "index": 96,
+          "name": "cube4A",
+          "mime": "image/png",
+          "bytes": 8932
+        },
+        {
+          "index": 97,
+          "name": "Susano",
+          "mime": "image/jpeg",
+          "bytes": 31870
+        },
+        {
+          "index": 98,
+          "name": "itl",
+          "mime": "image/jpeg",
+          "bytes": 40947
+        },
+        {
+          "index": 99,
+          "name": "pedroFaces_A-UV",
+          "mime": "image/png",
+          "bytes": 307264
+        },
+        {
+          "index": 100,
+          "name": "pedroFaces_B-UV",
+          "mime": "image/png",
+          "bytes": 290088
+        },
+        {
+          "index": 101,
+          "name": "pedroFaces_C-UV",
+          "mime": "image/png",
+          "bytes": 304528
+        },
+        {
+          "index": 102,
+          "name": "pedroFaces_D-UV",
+          "mime": "image/png",
+          "bytes": 320404
+        },
+        {
+          "index": 103,
+          "name": "V6_Atlas_BAKED.004",
+          "mime": "image/png",
+          "bytes": 5671406
+        },
+        {
+          "index": 104,
+          "name": "V6_Atlas_BAKED.006",
+          "mime": "image/png",
+          "bytes": 5812884
+        },
+        {
+          "index": 105,
+          "name": "V6_Atlas_BAKED.008",
+          "mime": "image/png",
+          "bytes": 6425495
+        },
+        {
+          "index": 106,
+          "name": "porta-amanda-illustrash",
+          "mime": "image/png",
+          "bytes": 39516
+        },
+        {
+          "index": 107,
+          "name": "porta-leobons-2",
+          "mime": "image/png",
+          "bytes": 41392
+        },
+        {
+          "index": 108,
+          "name": "porta-bea-v2",
+          "mime": "image/png",
+          "bytes": 207620
+        },
+        {
+          "index": 109,
+          "name": "porta-vivi-v2",
+          "mime": "image/png",
+          "bytes": 53532
+        },
+        {
+          "index": 110,
+          "name": "porta-cechk",
+          "mime": "image/png",
+          "bytes": 114960
+        },
+        {
+          "index": 111,
+          "name": "porta-will-objectos",
+          "mime": "image/png",
+          "bytes": 49780
+        },
+        {
+          "index": 112,
+          "name": "porta-raaf",
+          "mime": "image/png",
+          "bytes": 38648
+        },
+        {
+          "index": 113,
+          "name": "porta-lumanzin",
+          "mime": "image/png",
+          "bytes": 136372
+        },
+        {
+          "index": 114,
+          "name": "porta-paste-in-place-b",
+          "mime": "image/png",
+          "bytes": 46892
+        },
+        {
+          "index": 115,
+          "name": "porta-rafaSpif",
+          "mime": "image/png",
+          "bytes": 156728
+        },
+        {
+          "index": 116,
+          "name": "Atlas_t",
+          "mime": "image/jpeg",
+          "bytes": 109638
+        },
+        {
+          "index": 117,
+          "name": "tela_controle",
+          "mime": "image/png",
+          "bytes": 14659
+        },
+        {
+          "index": 118,
+          "name": "piso_omnicloud_v327",
+          "mime": "image/png",
+          "bytes": 80520
+        },
+        {
+          "index": 119,
+          "name": "tela_rack_r02",
+          "mime": "image/png",
+          "bytes": 6520
+        },
+        {
+          "index": 120,
+          "name": "only-starz-v1",
+          "mime": "image/jpeg",
+          "bytes": 39636
+        },
+        {
+          "index": 121,
+          "name": "skyline_fornecido",
+          "mime": "image/jpeg",
+          "bytes": 91914
+        },
+        {
+          "index": 122,
+          "name": "XEPA_Fest_Tron_Grid",
+          "mime": "image/png",
+          "bytes": 1243
+        },
+        {
+          "index": 123,
+          "name": "XEPA_Fest_Lane_Cyan",
+          "mime": "image/png",
+          "bytes": 832
+        },
+        {
+          "index": 124,
+          "name": "XEPA_Fest_Lane_Orange",
+          "mime": "image/png",
+          "bytes": 831
+        },
+        {
+          "index": 125,
+          "name": "XEPA_Fest_SoftGrid",
+          "mime": "image/png",
+          "bytes": 1244
+        },
+        {
+          "index": 126,
+          "name": "XEPA_Fest_PlatformDeck",
+          "mime": "image/png",
+          "bytes": 1322
+        },
+        {
+          "index": 127,
+          "name": "XEPA_Fest_Lane_Cyan2",
+          "mime": "image/png",
+          "bytes": 831
+        },
+        {
+          "index": 128,
+          "name": "XEPA_Fest_Lane_Orange2",
+          "mime": "image/png",
+          "bytes": 831
+        },
+        {
+          "index": 129,
+          "name": "XEPA_Fest_DarkGrid2",
+          "mime": "image/png",
+          "bytes": 1261
+        },
+        {
+          "index": 130,
+          "name": "XEPA_Fest_LaneC2",
+          "mime": "image/png",
+          "bytes": 835
+        },
+        {
+          "index": 131,
+          "name": "XEPA_Fest_LaneO2",
+          "mime": "image/png",
+          "bytes": 836
+        },
+        {
+          "index": 132,
+          "name": "XEPA_Fest_GridDark",
+          "mime": "image/png",
+          "bytes": 997
+        },
+        {
+          "index": 133,
+          "name": "XEPA_Fest_LaneCyan2",
+          "mime": "image/png",
+          "bytes": 609
+        },
+        {
+          "index": 134,
+          "name": "XEPA_Fest_LaneOrange2",
+          "mime": "image/png",
+          "bytes": 610
+        },
+        {
+          "index": 135,
+          "name": "arroway.de_concrete+01_d100",
+          "mime": "image/jpeg",
+          "bytes": 330688
+        },
+        {
+          "index": 136,
+          "name": "glass_dark",
+          "mime": "image/png",
+          "bytes": 87832
+        },
+        {
+          "index": 137,
+          "name": "glass1",
+          "mime": "image/png",
+          "bytes": 561480
+        },
+        {
+          "index": 138,
+          "name": "neon rosa",
+          "mime": "image/jpeg",
+          "bytes": 52316
+        },
+        {
+          "index": 139,
+          "name": "Croquis 01\u201313 de Cianorte",
+          "mime": "image/jpeg",
+          "bytes": 418437
+        }
+      ],
+      "imageBytes": 82015053,
+      "unusedImages": [],
+      "animations": [
+        {
+          "name": "Dados_em_movimento_v3",
+          "samplers": 672
+        },
+        {
+          "name": "Xepa Gallery | Cubo XEPA",
+          "samplers": 1
+        },
+        {
+          "name": "Xepa Gallery | Escultura Baytola",
+          "samplers": 1
+        }
+      ],
+      "extensions": [
+        "KHR_materials_transmission",
+        "KHR_materials_emissive_strength",
+        "KHR_materials_specular",
+        "KHR_materials_ior",
+        "KHR_materials_unlit",
+        "KHR_texture_transform",
+        "MOZ_hubs_components"
+      ],
+      "skins": 0
+    },
+    {
+      "path": "docs/insumos/xepa-passarela-festival-unificada-nav.glb",
+      "bytes": 162661328,
+      "binBytes": 161208904,
+      "meshes": 1085,
+      "primitives": 1253,
+      "triangles": 922018,
+      "skippedModes": 0,
+      "materials": 316,
+      "images": [
+        {
+          "index": 0,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 610864
+        },
+        {
+          "index": 1,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 620536
+        },
+        {
+          "index": 2,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 592658
+        },
+        {
+          "index": 3,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 655027
+        },
+        {
+          "index": 4,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 629982
+        },
+        {
+          "index": 5,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 634397
+        },
+        {
+          "index": 6,
+          "name": "Atlas_c.007",
+          "mime": "image/png",
+          "bytes": 336671
+        },
+        {
+          "index": 7,
+          "name": "V10_Atlas_Objectos_legendas",
+          "mime": "image/png",
+          "bytes": 1360502
+        },
+        {
+          "index": 8,
+          "name": "piso_grafite_neutro",
+          "mime": "image/png",
+          "bytes": 866777
+        },
+        {
+          "index": 9,
+          "name": "neon rosa",
+          "mime": "image/jpeg",
+          "bytes": 52316
+        },
+        {
+          "index": 10,
+          "name": "neon ciano",
+          "mime": "image/jpeg",
+          "bytes": 132392
+        },
+        {
+          "index": 11,
+          "name": "ConcreteSmooth_Normal_low",
+          "mime": "image/jpeg",
+          "bytes": 277680
+        },
+        {
+          "index": 12,
+          "name": "ConcreteSmooth_BaseColor_low",
+          "mime": "image/jpeg",
+          "bytes": 105400
+        },
+        {
+          "index": 13,
+          "name": "arroway",
+          "mime": "image/jpeg",
+          "bytes": 42939
+        },
+        {
+          "index": 14,
+          "name": "concreto escuro",
+          "mime": "image/jpeg",
+          "bytes": 222576
+        },
+        {
+          "index": 15,
+          "name": "concreto escuro",
+          "mime": "image/png",
+          "bytes": 447027
+        },
+        {
+          "index": 16,
+          "name": "banner-fome-de-criar4",
+          "mime": "image/png",
+          "bytes": 169140
+        },
+        {
+          "index": 17,
+          "name": "glass_normal_inverted",
+          "mime": "image/jpeg",
+          "bytes": 34060
+        },
+        {
+          "index": 18,
+          "name": "glass1",
+          "mime": "image/png",
+          "bytes": 561480
+        },
+        {
+          "index": 19,
+          "name": "concrete+normal+V2",
+          "mime": "image/jpeg",
+          "bytes": 308188
+        },
+        {
+          "index": 20,
+          "name": "arroway",
+          "mime": "image/jpeg",
+          "bytes": 330688
+        },
+        {
+          "index": 21,
+          "name": "Plane_t",
+          "mime": "image/jpeg",
+          "bytes": 556200
+        },
+        {
+          "index": 22,
+          "name": "Floor_neon_1",
+          "mime": "image/jpeg",
+          "bytes": 1913538
+        },
+        {
+          "index": 23,
+          "name": "9dbd46abbcc932c413d661451942c369",
+          "mime": "image/jpeg",
+          "bytes": 5126
+        },
+        {
+          "index": 24,
+          "name": "Metal_Bump.jpg",
+          "mime": "image/jpeg",
+          "bytes": 2120468
+        },
+        {
+          "index": 25,
+          "name": "CAMINHOS_cianorte_stories",
+          "mime": "image/jpeg",
+          "bytes": 348886
+        },
+        {
+          "index": 26,
+          "name": "Gemini_Generated_Image_1y7dhl1y7dhl1y7d",
+          "mime": "image/jpeg",
+          "bytes": 453372
+        },
+        {
+          "index": 27,
+          "name": "Gemini_Generated_Image_4on7py4on7py4on7",
+          "mime": "image/jpeg",
+          "bytes": 434611
+        },
+        {
+          "index": 28,
+          "name": "Gemini_Generated_Image_7b11h07b11h07b11",
+          "mime": "image/jpeg",
+          "bytes": 285902
+        },
+        {
+          "index": 29,
+          "name": "Gemini_Generated_Image_9yecr59yecr59yec",
+          "mime": "image/jpeg",
+          "bytes": 623068
+        },
+        {
+          "index": 30,
+          "name": "Gemini_Generated_Image_7434vq7434vq7434",
+          "mime": "image/jpeg",
+          "bytes": 716508
+        },
+        {
+          "index": 31,
+          "name": "Gemini_Generated_Image_7832qz7832qz7832",
+          "mime": "image/jpeg",
+          "bytes": 411309
+        },
+        {
+          "index": 32,
+          "name": "Gemini_Generated_Image_anf3kxanf3kxanf3",
+          "mime": "image/jpeg",
+          "bytes": 449273
+        },
+        {
+          "index": 33,
+          "name": "Gemini_Generated_Image_cpny6scpny6scpny",
+          "mime": "image/jpeg",
+          "bytes": 358962
+        },
+        {
+          "index": 34,
+          "name": "Gemini_Generated_Image_doaxx4doaxx4doax",
+          "mime": "image/jpeg",
+          "bytes": 717851
+        },
+        {
+          "index": 35,
+          "name": "Gemini_Generated_Image_e4erkse4erkse4er",
+          "mime": "image/jpeg",
+          "bytes": 335007
+        },
+        {
+          "index": 36,
+          "name": "Gemini_Generated_Image_f2x56vf2x56vf2x5",
+          "mime": "image/jpeg",
+          "bytes": 235616
+        },
+        {
+          "index": 37,
+          "name": "Gemini_Generated_Image_ju6z8rju6z8rju6z",
+          "mime": "image/jpeg",
+          "bytes": 390818
+        },
+        {
+          "index": 38,
+          "name": "Gemini_Generated_Image_mgmox2mgmox2mgmo",
+          "mime": "image/jpeg",
+          "bytes": 414611
+        },
+        {
+          "index": 39,
+          "name": "Gemini_Generated_Image_w2o97lw2o97lw2o9",
+          "mime": "image/jpeg",
+          "bytes": 281105
+        },
+        {
+          "index": 40,
+          "name": "Gemini_Generated_Image_1vkpmm1vkpmm1vkp",
+          "mime": "image/jpeg",
+          "bytes": 601365
+        },
+        {
+          "index": 41,
+          "name": "Gemini_Generated_Image_2u1fwi2u1fwi2u1f",
+          "mime": "image/jpeg",
+          "bytes": 317769
+        },
+        {
+          "index": 42,
+          "name": "Gemini_Generated_Image_3qfalc3qfalc3qfa",
+          "mime": "image/jpeg",
+          "bytes": 793291
+        },
+        {
+          "index": 43,
+          "name": "Gemini_Generated_Image_7ecvcx7ecvcx7ecv",
+          "mime": "image/jpeg",
+          "bytes": 461951
+        },
+        {
+          "index": 44,
+          "name": "Gemini_Generated_Image_aav0tqaav0tqaav0",
+          "mime": "image/jpeg",
+          "bytes": 275061
+        },
+        {
+          "index": 45,
+          "name": "Gemini_Generated_Image_ckgyhnckgyhnckgy",
+          "mime": "image/jpeg",
+          "bytes": 898460
+        },
+        {
+          "index": 46,
+          "name": "Gemini_Generated_Image_dz9pxudz9pxudz9p",
+          "mime": "image/jpeg",
+          "bytes": 540566
+        },
+        {
+          "index": 47,
+          "name": "Gemini_Generated_Image_elaxuaelaxuaelax",
+          "mime": "image/jpeg",
+          "bytes": 604240
+        },
+        {
+          "index": 48,
+          "name": "Gemini_Generated_Image_ggegpnggegpnggeg",
+          "mime": "image/jpeg",
+          "bytes": 540879
+        },
+        {
+          "index": 49,
+          "name": "Gemini_Generated_Image_hbo871hbo871hbo8",
+          "mime": "image/jpeg",
+          "bytes": 454306
+        },
+        {
+          "index": 50,
+          "name": "Gemini_Generated_Image_i32kcmi32kcmi32k",
+          "mime": "image/jpeg",
+          "bytes": 777996
+        },
+        {
+          "index": 51,
+          "name": "Gemini_Generated_Image_ionn97ionn97ionn",
+          "mime": "image/jpeg",
+          "bytes": 681167
+        },
+        {
+          "index": 52,
+          "name": "Gemini_Generated_Image_jmmxkojmmxkojmmx",
+          "mime": "image/jpeg",
+          "bytes": 549672
+        },
+        {
+          "index": 53,
+          "name": "Gemini_Generated_Image_jyk8hijyk8hijyk8",
+          "mime": "image/jpeg",
+          "bytes": 702190
+        },
+        {
+          "index": 54,
+          "name": "Gemini_Generated_Image_m1hhpem1hhpem1hh",
+          "mime": "image/jpeg",
+          "bytes": 427888
+        },
+        {
+          "index": 55,
+          "name": "Gemini_Generated_Image_qc2ztzqc2ztzqc2z",
+          "mime": "image/jpeg",
+          "bytes": 721084
+        },
+        {
+          "index": 56,
+          "name": "Gemini_Generated_Image_siqqjpsiqqjpsiqq",
+          "mime": "image/jpeg",
+          "bytes": 441525
+        },
+        {
+          "index": 57,
+          "name": "Gemini_Generated_Image_v80ydev80ydev80y",
+          "mime": "image/jpeg",
+          "bytes": 566271
+        },
+        {
+          "index": 58,
+          "name": "Gemini_Generated_Image_x82vsox82vsox82v",
+          "mime": "image/jpeg",
+          "bytes": 577976
+        },
+        {
+          "index": 59,
+          "name": "openart-8a1fa2197cea4a2b9fc0f53fb91b8d6e_raw",
+          "mime": "image/jpeg",
+          "bytes": 280721
+        },
+        {
+          "index": 60,
+          "name": "openart-163ba94746894ad6ac2a0772cadd49d5_raw",
+          "mime": "image/jpeg",
+          "bytes": 362186
+        },
+        {
+          "index": 61,
+          "name": "openart-194f45fa3cc141f4a0a7c97c70b2cfba_raw",
+          "mime": "image/jpeg",
+          "bytes": 106919
+        },
+        {
+          "index": 62,
+          "name": "openart-0911abbc332748f78392c47fdf3c78e1_raw",
+          "mime": "image/jpeg",
+          "bytes": 192557
+        },
+        {
+          "index": 63,
+          "name": "openart-7281be240afd4e08a4f265519bf6e659_raw",
+          "mime": "image/jpeg",
+          "bytes": 327483
+        },
+        {
+          "index": 64,
+          "name": "openart-7800c681ec3f4f619d3d0ff155ab37d0_raw",
+          "mime": "image/jpeg",
+          "bytes": 176104
+        },
+        {
+          "index": 65,
+          "name": "openart-aafd2571297a4cf6a0a7912bdd5b9b2e_raw",
+          "mime": "image/jpeg",
+          "bytes": 275976
+        },
+        {
+          "index": 66,
+          "name": "openart-d27ae2404acb42e2984112ce020fb26d_raw",
+          "mime": "image/jpeg",
+          "bytes": 201480
+        },
+        {
+          "index": 67,
+          "name": "openart-de7b896ebe404a71b31b811fdfeea923_raw",
+          "mime": "image/jpeg",
+          "bytes": 181122
+        },
+        {
+          "index": 68,
+          "name": "openart-e0a3fbc210494c8389b40ace2afc7304_raw",
+          "mime": "image/jpeg",
+          "bytes": 171503
+        },
+        {
+          "index": 69,
+          "name": "openart-e29eee49b8f4478497b04da0e7cd5349_raw",
+          "mime": "image/jpeg",
+          "bytes": 333458
+        },
+        {
+          "index": 70,
+          "name": "openart-image_94k2AHNV_1720407832350_raw",
+          "mime": "image/jpeg",
+          "bytes": 162718
+        },
+        {
+          "index": 71,
+          "name": "openart-image_BO_Wb4eV_1720406804905_raw",
+          "mime": "image/jpeg",
+          "bytes": 173181
+        },
+        {
+          "index": 72,
+          "name": "openart-image_etQaHXvB_1720407570378_raw",
+          "mime": "image/jpeg",
+          "bytes": 204707
+        },
+        {
+          "index": 73,
+          "name": "openart-image_FwX3W8mY_1720407381602_raw",
+          "mime": "image/jpeg",
+          "bytes": 299801
+        },
+        {
+          "index": 74,
+          "name": "openart-image_m4E81UYu_1720408534976_raw",
+          "mime": "image/jpeg",
+          "bytes": 110275
+        },
+        {
+          "index": 75,
+          "name": "openart-image_MKgYgQWA_1720407430225_raw",
+          "mime": "image/jpeg",
+          "bytes": 289641
+        },
+        {
+          "index": 76,
+          "name": "openart-image_mxsGrgWc_1720409135026_raw",
+          "mime": "image/jpeg",
+          "bytes": 227329
+        },
+        {
+          "index": 77,
+          "name": "openart-image_WsK2u5_k_1720407269352_raw",
+          "mime": "image/jpeg",
+          "bytes": 155895
+        },
+        {
+          "index": 78,
+          "name": "openart-image_y0z4w6mF_1720407510777_raw",
+          "mime": "image/jpeg",
+          "bytes": 195871
+        },
+        {
+          "index": 79,
+          "name": "Atlas_c.005",
+          "mime": "image/png",
+          "bytes": 155106
+        },
+        {
+          "index": 80,
+          "name": "Color",
+          "mime": "image/jpeg",
+          "bytes": 16449
+        },
+        {
+          "index": 81,
+          "name": "Trees",
+          "mime": "image/png",
+          "bytes": 16806642
+        },
+        {
+          "index": 82,
+          "name": "cia_festival",
+          "mime": "image/jpeg",
+          "bytes": 110596
+        },
+        {
+          "index": 83,
+          "name": "02",
+          "mime": "image/jpeg",
+          "bytes": 451689
+        },
+        {
+          "index": 84,
+          "name": "frames3",
+          "mime": "image/jpeg",
+          "bytes": 437883
+        },
+        {
+          "index": 85,
+          "name": "04",
+          "mime": "image/jpeg",
+          "bytes": 626006
+        },
+        {
+          "index": 86,
+          "name": "01",
+          "mime": "image/jpeg",
+          "bytes": 430461
+        },
+        {
+          "index": 87,
+          "name": "cia_festival_l",
+          "mime": "image/jpeg",
+          "bytes": 32025
+        },
+        {
+          "index": 88,
+          "name": "cia_festival_R",
+          "mime": "image/jpeg",
+          "bytes": 20519
+        },
+        {
+          "index": 89,
+          "name": "Rock",
+          "mime": "image/png",
+          "bytes": 1824919
+        },
+        {
+          "index": 90,
+          "name": "referencia_logo_xepa",
+          "mime": "image/png",
+          "bytes": 3526
+        },
+        {
+          "index": 91,
+          "name": "tijolo_preto_base",
+          "mime": "image/png",
+          "bytes": 3771605
+        },
+        {
+          "index": 92,
+          "name": "cube0liso",
+          "mime": "image/png",
+          "bytes": 2664
+        },
+        {
+          "index": 93,
+          "name": "cube1X",
+          "mime": "image/png",
+          "bytes": 3564
+        },
+        {
+          "index": 94,
+          "name": "cube2E",
+          "mime": "image/png",
+          "bytes": 5980
+        },
+        {
+          "index": 95,
+          "name": "cube3P",
+          "mime": "image/png",
+          "bytes": 4124
+        },
+        {
+          "index": 96,
+          "name": "cube4A",
+          "mime": "image/png",
+          "bytes": 8932
+        },
+        {
+          "index": 97,
+          "name": "Susano",
+          "mime": "image/jpeg",
+          "bytes": 31870
+        },
+        {
+          "index": 98,
+          "name": "itl",
+          "mime": "image/jpeg",
+          "bytes": 40947
+        },
+        {
+          "index": 99,
+          "name": "pedroFaces_A-UV",
+          "mime": "image/png",
+          "bytes": 307264
+        },
+        {
+          "index": 100,
+          "name": "pedroFaces_B-UV",
+          "mime": "image/png",
+          "bytes": 290088
+        },
+        {
+          "index": 101,
+          "name": "pedroFaces_C-UV",
+          "mime": "image/png",
+          "bytes": 304528
+        },
+        {
+          "index": 102,
+          "name": "pedroFaces_D-UV",
+          "mime": "image/png",
+          "bytes": 320404
+        },
+        {
+          "index": 103,
+          "name": "V6_Atlas_BAKED.004",
+          "mime": "image/png",
+          "bytes": 5671406
+        },
+        {
+          "index": 104,
+          "name": "V6_Atlas_BAKED.006",
+          "mime": "image/png",
+          "bytes": 5812884
+        },
+        {
+          "index": 105,
+          "name": "V6_Atlas_BAKED.008",
+          "mime": "image/png",
+          "bytes": 6425495
+        },
+        {
+          "index": 106,
+          "name": "porta-amanda-illustrash",
+          "mime": "image/png",
+          "bytes": 39516
+        },
+        {
+          "index": 107,
+          "name": "porta-leobons-2",
+          "mime": "image/png",
+          "bytes": 41392
+        },
+        {
+          "index": 108,
+          "name": "porta-bea-v2",
+          "mime": "image/png",
+          "bytes": 207620
+        },
+        {
+          "index": 109,
+          "name": "porta-vivi-v2",
+          "mime": "image/png",
+          "bytes": 53532
+        },
+        {
+          "index": 110,
+          "name": "porta-cechk",
+          "mime": "image/png",
+          "bytes": 114960
+        },
+        {
+          "index": 111,
+          "name": "porta-will-objectos",
+          "mime": "image/png",
+          "bytes": 49780
+        },
+        {
+          "index": 112,
+          "name": "porta-raaf",
+          "mime": "image/png",
+          "bytes": 38648
+        },
+        {
+          "index": 113,
+          "name": "porta-lumanzin",
+          "mime": "image/png",
+          "bytes": 136372
+        },
+        {
+          "index": 114,
+          "name": "porta-paste-in-place-b",
+          "mime": "image/png",
+          "bytes": 46892
+        },
+        {
+          "index": 115,
+          "name": "porta-rafaSpif",
+          "mime": "image/png",
+          "bytes": 156728
+        },
+        {
+          "index": 116,
+          "name": "Atlas_t",
+          "mime": "image/jpeg",
+          "bytes": 109638
+        },
+        {
+          "index": 117,
+          "name": "tela_controle",
+          "mime": "image/png",
+          "bytes": 14659
+        },
+        {
+          "index": 118,
+          "name": "piso_omnicloud_v327",
+          "mime": "image/png",
+          "bytes": 80520
+        },
+        {
+          "index": 119,
+          "name": "tela_rack_r02",
+          "mime": "image/png",
+          "bytes": 6520
+        },
+        {
+          "index": 120,
+          "name": "only-starz-v1",
+          "mime": "image/jpeg",
+          "bytes": 39636
+        },
+        {
+          "index": 121,
+          "name": "skyline_fornecido",
+          "mime": "image/jpeg",
+          "bytes": 91914
+        },
+        {
+          "index": 122,
+          "name": "XEPA_Fest_Tron_Grid",
+          "mime": "image/png",
+          "bytes": 1243
+        },
+        {
+          "index": 123,
+          "name": "XEPA_Fest_Lane_Cyan",
+          "mime": "image/png",
+          "bytes": 832
+        },
+        {
+          "index": 124,
+          "name": "XEPA_Fest_Lane_Orange",
+          "mime": "image/png",
+          "bytes": 831
+        },
+        {
+          "index": 125,
+          "name": "XEPA_Fest_SoftGrid",
+          "mime": "image/png",
+          "bytes": 1244
+        },
+        {
+          "index": 126,
+          "name": "XEPA_Fest_PlatformDeck",
+          "mime": "image/png",
+          "bytes": 1322
+        },
+        {
+          "index": 127,
+          "name": "XEPA_Fest_Lane_Cyan2",
+          "mime": "image/png",
+          "bytes": 831
+        },
+        {
+          "index": 128,
+          "name": "XEPA_Fest_Lane_Orange2",
+          "mime": "image/png",
+          "bytes": 831
+        },
+        {
+          "index": 129,
+          "name": "XEPA_Fest_DarkGrid2",
+          "mime": "image/png",
+          "bytes": 1261
+        },
+        {
+          "index": 130,
+          "name": "XEPA_Fest_LaneC2",
+          "mime": "image/png",
+          "bytes": 835
+        },
+        {
+          "index": 131,
+          "name": "XEPA_Fest_LaneO2",
+          "mime": "image/png",
+          "bytes": 836
+        },
+        {
+          "index": 132,
+          "name": "XEPA_Fest_GridDark",
+          "mime": "image/png",
+          "bytes": 997
+        },
+        {
+          "index": 133,
+          "name": "XEPA_Fest_LaneCyan2",
+          "mime": "image/png",
+          "bytes": 609
+        },
+        {
+          "index": 134,
+          "name": "XEPA_Fest_LaneOrange2",
+          "mime": "image/png",
+          "bytes": 610
+        },
+        {
+          "index": 135,
+          "name": "arroway.de_concrete+01_d100",
+          "mime": "image/jpeg",
+          "bytes": 330688
+        },
+        {
+          "index": 136,
+          "name": "glass_dark",
+          "mime": "image/png",
+          "bytes": 87832
+        },
+        {
+          "index": 137,
+          "name": "glass1",
+          "mime": "image/png",
+          "bytes": 561480
+        },
+        {
+          "index": 138,
+          "name": "neon rosa",
+          "mime": "image/jpeg",
+          "bytes": 52316
+        },
+        {
+          "index": 139,
+          "name": "Croquis 01\u201313 de Cianorte",
+          "mime": "image/jpeg",
+          "bytes": 418437
+        }
+      ],
+      "imageBytes": 82015053,
+      "unusedImages": [],
+      "animations": [
+        {
+          "name": "Dados_em_movimento_v3",
+          "samplers": 672
+        },
+        {
+          "name": "Xepa Gallery | Cubo XEPA",
+          "samplers": 1
+        },
+        {
+          "name": "Xepa Gallery | Escultura Baytola",
+          "samplers": 1
+        }
+      ],
+      "extensions": [
+        "KHR_materials_transmission",
+        "KHR_materials_emissive_strength",
+        "KHR_materials_specular",
+        "KHR_materials_ior",
+        "KHR_materials_unlit",
+        "KHR_texture_transform",
+        "MOZ_hubs_components"
+      ],
+      "skins": 0
+    },
+    {
+      "path": "docs/insumos/xepa-passarela-festival.glb",
+      "bytes": 162642852,
+      "binBytes": 161191712,
+      "meshes": 1083,
+      "primitives": 1251,
+      "triangles": 921759,
+      "skippedModes": 0,
+      "materials": 317,
+      "images": [
+        {
+          "index": 0,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 610864
+        },
+        {
+          "index": 1,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 620536
+        },
+        {
+          "index": 2,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 592658
+        },
+        {
+          "index": 3,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 655027
+        },
+        {
+          "index": 4,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 629982
+        },
+        {
+          "index": 5,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 634397
+        },
+        {
+          "index": 6,
+          "name": "Atlas_c.007",
+          "mime": "image/png",
+          "bytes": 336671
+        },
+        {
+          "index": 7,
+          "name": "V10_Atlas_Objectos_legendas",
+          "mime": "image/png",
+          "bytes": 1360502
+        },
+        {
+          "index": 8,
+          "name": "piso_grafite_neutro",
+          "mime": "image/png",
+          "bytes": 866777
+        },
+        {
+          "index": 9,
+          "name": "neon rosa",
+          "mime": "image/jpeg",
+          "bytes": 52316
+        },
+        {
+          "index": 10,
+          "name": "neon ciano",
+          "mime": "image/jpeg",
+          "bytes": 132392
+        },
+        {
+          "index": 11,
+          "name": "ConcreteSmooth_Normal_low",
+          "mime": "image/jpeg",
+          "bytes": 277680
+        },
+        {
+          "index": 12,
+          "name": "ConcreteSmooth_BaseColor_low",
+          "mime": "image/jpeg",
+          "bytes": 105400
+        },
+        {
+          "index": 13,
+          "name": "arroway",
+          "mime": "image/jpeg",
+          "bytes": 42939
+        },
+        {
+          "index": 14,
+          "name": "concreto escuro",
+          "mime": "image/jpeg",
+          "bytes": 222576
+        },
+        {
+          "index": 15,
+          "name": "concreto escuro",
+          "mime": "image/png",
+          "bytes": 447027
+        },
+        {
+          "index": 16,
+          "name": "banner-fome-de-criar4",
+          "mime": "image/png",
+          "bytes": 169140
+        },
+        {
+          "index": 17,
+          "name": "glass_normal_inverted",
+          "mime": "image/jpeg",
+          "bytes": 34060
+        },
+        {
+          "index": 18,
+          "name": "glass1",
+          "mime": "image/png",
+          "bytes": 561480
+        },
+        {
+          "index": 19,
+          "name": "concrete+normal+V2",
+          "mime": "image/jpeg",
+          "bytes": 308188
+        },
+        {
+          "index": 20,
+          "name": "arroway",
+          "mime": "image/jpeg",
+          "bytes": 330688
+        },
+        {
+          "index": 21,
+          "name": "Plane_t",
+          "mime": "image/jpeg",
+          "bytes": 556200
+        },
+        {
+          "index": 22,
+          "name": "Floor_neon_1",
+          "mime": "image/jpeg",
+          "bytes": 1913538
+        },
+        {
+          "index": 23,
+          "name": "9dbd46abbcc932c413d661451942c369",
+          "mime": "image/jpeg",
+          "bytes": 5126
+        },
+        {
+          "index": 24,
+          "name": "Metal_Bump.jpg",
+          "mime": "image/jpeg",
+          "bytes": 2120468
+        },
+        {
+          "index": 25,
+          "name": "CAMINHOS_cianorte_stories",
+          "mime": "image/jpeg",
+          "bytes": 348886
+        },
+        {
+          "index": 26,
+          "name": "Gemini_Generated_Image_1y7dhl1y7dhl1y7d",
+          "mime": "image/jpeg",
+          "bytes": 453372
+        },
+        {
+          "index": 27,
+          "name": "Gemini_Generated_Image_4on7py4on7py4on7",
+          "mime": "image/jpeg",
+          "bytes": 434611
+        },
+        {
+          "index": 28,
+          "name": "Gemini_Generated_Image_7b11h07b11h07b11",
+          "mime": "image/jpeg",
+          "bytes": 285902
+        },
+        {
+          "index": 29,
+          "name": "Gemini_Generated_Image_9yecr59yecr59yec",
+          "mime": "image/jpeg",
+          "bytes": 623068
+        },
+        {
+          "index": 30,
+          "name": "Gemini_Generated_Image_7434vq7434vq7434",
+          "mime": "image/jpeg",
+          "bytes": 716508
+        },
+        {
+          "index": 31,
+          "name": "Gemini_Generated_Image_7832qz7832qz7832",
+          "mime": "image/jpeg",
+          "bytes": 411309
+        },
+        {
+          "index": 32,
+          "name": "Gemini_Generated_Image_anf3kxanf3kxanf3",
+          "mime": "image/jpeg",
+          "bytes": 449273
+        },
+        {
+          "index": 33,
+          "name": "Gemini_Generated_Image_cpny6scpny6scpny",
+          "mime": "image/jpeg",
+          "bytes": 358962
+        },
+        {
+          "index": 34,
+          "name": "Gemini_Generated_Image_doaxx4doaxx4doax",
+          "mime": "image/jpeg",
+          "bytes": 717851
+        },
+        {
+          "index": 35,
+          "name": "Gemini_Generated_Image_e4erkse4erkse4er",
+          "mime": "image/jpeg",
+          "bytes": 335007
+        },
+        {
+          "index": 36,
+          "name": "Gemini_Generated_Image_f2x56vf2x56vf2x5",
+          "mime": "image/jpeg",
+          "bytes": 235616
+        },
+        {
+          "index": 37,
+          "name": "Gemini_Generated_Image_ju6z8rju6z8rju6z",
+          "mime": "image/jpeg",
+          "bytes": 390818
+        },
+        {
+          "index": 38,
+          "name": "Gemini_Generated_Image_mgmox2mgmox2mgmo",
+          "mime": "image/jpeg",
+          "bytes": 414611
+        },
+        {
+          "index": 39,
+          "name": "Gemini_Generated_Image_w2o97lw2o97lw2o9",
+          "mime": "image/jpeg",
+          "bytes": 281105
+        },
+        {
+          "index": 40,
+          "name": "Gemini_Generated_Image_1vkpmm1vkpmm1vkp",
+          "mime": "image/jpeg",
+          "bytes": 601365
+        },
+        {
+          "index": 41,
+          "name": "Gemini_Generated_Image_2u1fwi2u1fwi2u1f",
+          "mime": "image/jpeg",
+          "bytes": 317769
+        },
+        {
+          "index": 42,
+          "name": "Gemini_Generated_Image_3qfalc3qfalc3qfa",
+          "mime": "image/jpeg",
+          "bytes": 793291
+        },
+        {
+          "index": 43,
+          "name": "Gemini_Generated_Image_7ecvcx7ecvcx7ecv",
+          "mime": "image/jpeg",
+          "bytes": 461951
+        },
+        {
+          "index": 44,
+          "name": "Gemini_Generated_Image_aav0tqaav0tqaav0",
+          "mime": "image/jpeg",
+          "bytes": 275061
+        },
+        {
+          "index": 45,
+          "name": "Gemini_Generated_Image_ckgyhnckgyhnckgy",
+          "mime": "image/jpeg",
+          "bytes": 898460
+        },
+        {
+          "index": 46,
+          "name": "Gemini_Generated_Image_dz9pxudz9pxudz9p",
+          "mime": "image/jpeg",
+          "bytes": 540566
+        },
+        {
+          "index": 47,
+          "name": "Gemini_Generated_Image_elaxuaelaxuaelax",
+          "mime": "image/jpeg",
+          "bytes": 604240
+        },
+        {
+          "index": 48,
+          "name": "Gemini_Generated_Image_ggegpnggegpnggeg",
+          "mime": "image/jpeg",
+          "bytes": 540879
+        },
+        {
+          "index": 49,
+          "name": "Gemini_Generated_Image_hbo871hbo871hbo8",
+          "mime": "image/jpeg",
+          "bytes": 454306
+        },
+        {
+          "index": 50,
+          "name": "Gemini_Generated_Image_i32kcmi32kcmi32k",
+          "mime": "image/jpeg",
+          "bytes": 777996
+        },
+        {
+          "index": 51,
+          "name": "Gemini_Generated_Image_ionn97ionn97ionn",
+          "mime": "image/jpeg",
+          "bytes": 681167
+        },
+        {
+          "index": 52,
+          "name": "Gemini_Generated_Image_jmmxkojmmxkojmmx",
+          "mime": "image/jpeg",
+          "bytes": 549672
+        },
+        {
+          "index": 53,
+          "name": "Gemini_Generated_Image_jyk8hijyk8hijyk8",
+          "mime": "image/jpeg",
+          "bytes": 702190
+        },
+        {
+          "index": 54,
+          "name": "Gemini_Generated_Image_m1hhpem1hhpem1hh",
+          "mime": "image/jpeg",
+          "bytes": 427888
+        },
+        {
+          "index": 55,
+          "name": "Gemini_Generated_Image_qc2ztzqc2ztzqc2z",
+          "mime": "image/jpeg",
+          "bytes": 721084
+        },
+        {
+          "index": 56,
+          "name": "Gemini_Generated_Image_siqqjpsiqqjpsiqq",
+          "mime": "image/jpeg",
+          "bytes": 441525
+        },
+        {
+          "index": 57,
+          "name": "Gemini_Generated_Image_v80ydev80ydev80y",
+          "mime": "image/jpeg",
+          "bytes": 566271
+        },
+        {
+          "index": 58,
+          "name": "Gemini_Generated_Image_x82vsox82vsox82v",
+          "mime": "image/jpeg",
+          "bytes": 577976
+        },
+        {
+          "index": 59,
+          "name": "openart-8a1fa2197cea4a2b9fc0f53fb91b8d6e_raw",
+          "mime": "image/jpeg",
+          "bytes": 280721
+        },
+        {
+          "index": 60,
+          "name": "openart-163ba94746894ad6ac2a0772cadd49d5_raw",
+          "mime": "image/jpeg",
+          "bytes": 362186
+        },
+        {
+          "index": 61,
+          "name": "openart-194f45fa3cc141f4a0a7c97c70b2cfba_raw",
+          "mime": "image/jpeg",
+          "bytes": 106919
+        },
+        {
+          "index": 62,
+          "name": "openart-0911abbc332748f78392c47fdf3c78e1_raw",
+          "mime": "image/jpeg",
+          "bytes": 192557
+        },
+        {
+          "index": 63,
+          "name": "openart-7281be240afd4e08a4f265519bf6e659_raw",
+          "mime": "image/jpeg",
+          "bytes": 327483
+        },
+        {
+          "index": 64,
+          "name": "openart-7800c681ec3f4f619d3d0ff155ab37d0_raw",
+          "mime": "image/jpeg",
+          "bytes": 176104
+        },
+        {
+          "index": 65,
+          "name": "openart-aafd2571297a4cf6a0a7912bdd5b9b2e_raw",
+          "mime": "image/jpeg",
+          "bytes": 275976
+        },
+        {
+          "index": 66,
+          "name": "openart-d27ae2404acb42e2984112ce020fb26d_raw",
+          "mime": "image/jpeg",
+          "bytes": 201480
+        },
+        {
+          "index": 67,
+          "name": "openart-de7b896ebe404a71b31b811fdfeea923_raw",
+          "mime": "image/jpeg",
+          "bytes": 181122
+        },
+        {
+          "index": 68,
+          "name": "openart-e0a3fbc210494c8389b40ace2afc7304_raw",
+          "mime": "image/jpeg",
+          "bytes": 171503
+        },
+        {
+          "index": 69,
+          "name": "openart-e29eee49b8f4478497b04da0e7cd5349_raw",
+          "mime": "image/jpeg",
+          "bytes": 333458
+        },
+        {
+          "index": 70,
+          "name": "openart-image_94k2AHNV_1720407832350_raw",
+          "mime": "image/jpeg",
+          "bytes": 162718
+        },
+        {
+          "index": 71,
+          "name": "openart-image_BO_Wb4eV_1720406804905_raw",
+          "mime": "image/jpeg",
+          "bytes": 173181
+        },
+        {
+          "index": 72,
+          "name": "openart-image_etQaHXvB_1720407570378_raw",
+          "mime": "image/jpeg",
+          "bytes": 204707
+        },
+        {
+          "index": 73,
+          "name": "openart-image_FwX3W8mY_1720407381602_raw",
+          "mime": "image/jpeg",
+          "bytes": 299801
+        },
+        {
+          "index": 74,
+          "name": "openart-image_m4E81UYu_1720408534976_raw",
+          "mime": "image/jpeg",
+          "bytes": 110275
+        },
+        {
+          "index": 75,
+          "name": "openart-image_MKgYgQWA_1720407430225_raw",
+          "mime": "image/jpeg",
+          "bytes": 289641
+        },
+        {
+          "index": 76,
+          "name": "openart-image_mxsGrgWc_1720409135026_raw",
+          "mime": "image/jpeg",
+          "bytes": 227329
+        },
+        {
+          "index": 77,
+          "name": "openart-image_WsK2u5_k_1720407269352_raw",
+          "mime": "image/jpeg",
+          "bytes": 155895
+        },
+        {
+          "index": 78,
+          "name": "openart-image_y0z4w6mF_1720407510777_raw",
+          "mime": "image/jpeg",
+          "bytes": 195871
+        },
+        {
+          "index": 79,
+          "name": "Atlas_c.005",
+          "mime": "image/png",
+          "bytes": 155106
+        },
+        {
+          "index": 80,
+          "name": "Color",
+          "mime": "image/jpeg",
+          "bytes": 16449
+        },
+        {
+          "index": 81,
+          "name": "Trees",
+          "mime": "image/png",
+          "bytes": 16806642
+        },
+        {
+          "index": 82,
+          "name": "cia_festival",
+          "mime": "image/jpeg",
+          "bytes": 110596
+        },
+        {
+          "index": 83,
+          "name": "02",
+          "mime": "image/jpeg",
+          "bytes": 451689
+        },
+        {
+          "index": 84,
+          "name": "frames3",
+          "mime": "image/jpeg",
+          "bytes": 437883
+        },
+        {
+          "index": 85,
+          "name": "04",
+          "mime": "image/jpeg",
+          "bytes": 626006
+        },
+        {
+          "index": 86,
+          "name": "01",
+          "mime": "image/jpeg",
+          "bytes": 430461
+        },
+        {
+          "index": 87,
+          "name": "cia_festival_l",
+          "mime": "image/jpeg",
+          "bytes": 32025
+        },
+        {
+          "index": 88,
+          "name": "cia_festival_R",
+          "mime": "image/jpeg",
+          "bytes": 20519
+        },
+        {
+          "index": 89,
+          "name": "Rock",
+          "mime": "image/png",
+          "bytes": 1824919
+        },
+        {
+          "index": 90,
+          "name": "referencia_logo_xepa",
+          "mime": "image/png",
+          "bytes": 3526
+        },
+        {
+          "index": 91,
+          "name": "tijolo_preto_base",
+          "mime": "image/png",
+          "bytes": 3771605
+        },
+        {
+          "index": 92,
+          "name": "cube0liso",
+          "mime": "image/png",
+          "bytes": 2664
+        },
+        {
+          "index": 93,
+          "name": "cube1X",
+          "mime": "image/png",
+          "bytes": 3564
+        },
+        {
+          "index": 94,
+          "name": "cube2E",
+          "mime": "image/png",
+          "bytes": 5980
+        },
+        {
+          "index": 95,
+          "name": "cube3P",
+          "mime": "image/png",
+          "bytes": 4124
+        },
+        {
+          "index": 96,
+          "name": "cube4A",
+          "mime": "image/png",
+          "bytes": 8932
+        },
+        {
+          "index": 97,
+          "name": "Susano",
+          "mime": "image/jpeg",
+          "bytes": 31870
+        },
+        {
+          "index": 98,
+          "name": "itl",
+          "mime": "image/jpeg",
+          "bytes": 40947
+        },
+        {
+          "index": 99,
+          "name": "pedroFaces_A-UV",
+          "mime": "image/png",
+          "bytes": 307264
+        },
+        {
+          "index": 100,
+          "name": "pedroFaces_B-UV",
+          "mime": "image/png",
+          "bytes": 290088
+        },
+        {
+          "index": 101,
+          "name": "pedroFaces_C-UV",
+          "mime": "image/png",
+          "bytes": 304528
+        },
+        {
+          "index": 102,
+          "name": "pedroFaces_D-UV",
+          "mime": "image/png",
+          "bytes": 320404
+        },
+        {
+          "index": 103,
+          "name": "V6_Atlas_BAKED.004",
+          "mime": "image/png",
+          "bytes": 5671406
+        },
+        {
+          "index": 104,
+          "name": "V6_Atlas_BAKED.006",
+          "mime": "image/png",
+          "bytes": 5812884
+        },
+        {
+          "index": 105,
+          "name": "V6_Atlas_BAKED.008",
+          "mime": "image/png",
+          "bytes": 6425495
+        },
+        {
+          "index": 106,
+          "name": "porta-amanda-illustrash",
+          "mime": "image/png",
+          "bytes": 39516
+        },
+        {
+          "index": 107,
+          "name": "porta-leobons-2",
+          "mime": "image/png",
+          "bytes": 41392
+        },
+        {
+          "index": 108,
+          "name": "porta-bea-v2",
+          "mime": "image/png",
+          "bytes": 207620
+        },
+        {
+          "index": 109,
+          "name": "porta-vivi-v2",
+          "mime": "image/png",
+          "bytes": 53532
+        },
+        {
+          "index": 110,
+          "name": "porta-cechk",
+          "mime": "image/png",
+          "bytes": 114960
+        },
+        {
+          "index": 111,
+          "name": "porta-will-objectos",
+          "mime": "image/png",
+          "bytes": 49780
+        },
+        {
+          "index": 112,
+          "name": "porta-raaf",
+          "mime": "image/png",
+          "bytes": 38648
+        },
+        {
+          "index": 113,
+          "name": "porta-lumanzin",
+          "mime": "image/png",
+          "bytes": 136372
+        },
+        {
+          "index": 114,
+          "name": "porta-paste-in-place-b",
+          "mime": "image/png",
+          "bytes": 46892
+        },
+        {
+          "index": 115,
+          "name": "porta-rafaSpif",
+          "mime": "image/png",
+          "bytes": 156728
+        },
+        {
+          "index": 116,
+          "name": "Atlas_t",
+          "mime": "image/jpeg",
+          "bytes": 109638
+        },
+        {
+          "index": 117,
+          "name": "tela_controle",
+          "mime": "image/png",
+          "bytes": 14659
+        },
+        {
+          "index": 118,
+          "name": "piso_omnicloud_v327",
+          "mime": "image/png",
+          "bytes": 80520
+        },
+        {
+          "index": 119,
+          "name": "tela_rack_r02",
+          "mime": "image/png",
+          "bytes": 6520
+        },
+        {
+          "index": 120,
+          "name": "only-starz-v1",
+          "mime": "image/jpeg",
+          "bytes": 39636
+        },
+        {
+          "index": 121,
+          "name": "skyline_fornecido",
+          "mime": "image/jpeg",
+          "bytes": 91914
+        },
+        {
+          "index": 122,
+          "name": "XEPA_Fest_Tron_Grid",
+          "mime": "image/png",
+          "bytes": 1243
+        },
+        {
+          "index": 123,
+          "name": "XEPA_Fest_Lane_Cyan",
+          "mime": "image/png",
+          "bytes": 832
+        },
+        {
+          "index": 124,
+          "name": "XEPA_Fest_Lane_Orange",
+          "mime": "image/png",
+          "bytes": 831
+        },
+        {
+          "index": 125,
+          "name": "XEPA_Fest_SoftGrid",
+          "mime": "image/png",
+          "bytes": 1244
+        },
+        {
+          "index": 126,
+          "name": "XEPA_Fest_PlatformDeck",
+          "mime": "image/png",
+          "bytes": 1322
+        },
+        {
+          "index": 127,
+          "name": "XEPA_Fest_Lane_Cyan2",
+          "mime": "image/png",
+          "bytes": 831
+        },
+        {
+          "index": 128,
+          "name": "XEPA_Fest_Lane_Orange2",
+          "mime": "image/png",
+          "bytes": 831
+        },
+        {
+          "index": 129,
+          "name": "XEPA_Fest_DarkGrid2",
+          "mime": "image/png",
+          "bytes": 1261
+        },
+        {
+          "index": 130,
+          "name": "XEPA_Fest_LaneC2",
+          "mime": "image/png",
+          "bytes": 835
+        },
+        {
+          "index": 131,
+          "name": "XEPA_Fest_LaneO2",
+          "mime": "image/png",
+          "bytes": 836
+        },
+        {
+          "index": 132,
+          "name": "XEPA_Fest_GridDark",
+          "mime": "image/png",
+          "bytes": 997
+        },
+        {
+          "index": 133,
+          "name": "XEPA_Fest_LaneCyan2",
+          "mime": "image/png",
+          "bytes": 609
+        },
+        {
+          "index": 134,
+          "name": "XEPA_Fest_LaneOrange2",
+          "mime": "image/png",
+          "bytes": 610
+        },
+        {
+          "index": 135,
+          "name": "arroway.de_concrete+01_d100",
+          "mime": "image/jpeg",
+          "bytes": 330688
+        },
+        {
+          "index": 136,
+          "name": "glass_dark",
+          "mime": "image/png",
+          "bytes": 87832
+        },
+        {
+          "index": 137,
+          "name": "glass1",
+          "mime": "image/png",
+          "bytes": 561480
+        },
+        {
+          "index": 138,
+          "name": "neon rosa",
+          "mime": "image/jpeg",
+          "bytes": 52316
+        },
+        {
+          "index": 139,
+          "name": "Faixa magenta",
+          "mime": "image/png",
+          "bytes": 834
+        },
+        {
+          "index": 140,
+          "name": "Croquis 01\u201313 de Cianorte",
+          "mime": "image/jpeg",
+          "bytes": 418437
+        }
+      ],
+      "imageBytes": 82015887,
+      "unusedImages": [],
+      "animations": [
+        {
+          "name": "Dados_em_movimento_v3",
+          "samplers": 672
+        },
+        {
+          "name": "Xepa Gallery | Cubo XEPA",
+          "samplers": 1
+        },
+        {
+          "name": "Xepa Gallery | Escultura Baytola",
+          "samplers": 1
+        }
+      ],
+      "extensions": [
+        "KHR_materials_transmission",
+        "KHR_materials_emissive_strength",
+        "KHR_materials_specular",
+        "KHR_materials_ior",
+        "KHR_materials_unlit",
+        "KHR_texture_transform",
+        "MOZ_hubs_components"
+      ],
+      "skins": 0
+    },
+    {
+      "path": "docs/insumos/xepa-passarela-festival-painel-livre.glb",
+      "bytes": 162642844,
+      "binBytes": 161191712,
+      "meshes": 1083,
+      "primitives": 1251,
+      "triangles": 921759,
+      "skippedModes": 0,
+      "materials": 317,
+      "images": [
+        {
+          "index": 0,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 610864
+        },
+        {
+          "index": 1,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 620536
+        },
+        {
+          "index": 2,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 592658
+        },
+        {
+          "index": 3,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 655027
+        },
+        {
+          "index": 4,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 629982
+        },
+        {
+          "index": 5,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 634397
+        },
+        {
+          "index": 6,
+          "name": "Atlas_c.007",
+          "mime": "image/png",
+          "bytes": 336671
+        },
+        {
+          "index": 7,
+          "name": "V10_Atlas_Objectos_legendas",
+          "mime": "image/png",
+          "bytes": 1360502
+        },
+        {
+          "index": 8,
+          "name": "piso_grafite_neutro",
+          "mime": "image/png",
+          "bytes": 866777
+        },
+        {
+          "index": 9,
+          "name": "neon rosa",
+          "mime": "image/jpeg",
+          "bytes": 52316
+        },
+        {
+          "index": 10,
+          "name": "neon ciano",
+          "mime": "image/jpeg",
+          "bytes": 132392
+        },
+        {
+          "index": 11,
+          "name": "ConcreteSmooth_Normal_low",
+          "mime": "image/jpeg",
+          "bytes": 277680
+        },
+        {
+          "index": 12,
+          "name": "ConcreteSmooth_BaseColor_low",
+          "mime": "image/jpeg",
+          "bytes": 105400
+        },
+        {
+          "index": 13,
+          "name": "arroway",
+          "mime": "image/jpeg",
+          "bytes": 42939
+        },
+        {
+          "index": 14,
+          "name": "concreto escuro",
+          "mime": "image/jpeg",
+          "bytes": 222576
+        },
+        {
+          "index": 15,
+          "name": "concreto escuro",
+          "mime": "image/png",
+          "bytes": 447027
+        },
+        {
+          "index": 16,
+          "name": "banner-fome-de-criar4",
+          "mime": "image/png",
+          "bytes": 169140
+        },
+        {
+          "index": 17,
+          "name": "glass_normal_inverted",
+          "mime": "image/jpeg",
+          "bytes": 34060
+        },
+        {
+          "index": 18,
+          "name": "glass1",
+          "mime": "image/png",
+          "bytes": 561480
+        },
+        {
+          "index": 19,
+          "name": "concrete+normal+V2",
+          "mime": "image/jpeg",
+          "bytes": 308188
+        },
+        {
+          "index": 20,
+          "name": "arroway",
+          "mime": "image/jpeg",
+          "bytes": 330688
+        },
+        {
+          "index": 21,
+          "name": "Plane_t",
+          "mime": "image/jpeg",
+          "bytes": 556200
+        },
+        {
+          "index": 22,
+          "name": "Floor_neon_1",
+          "mime": "image/jpeg",
+          "bytes": 1913538
+        },
+        {
+          "index": 23,
+          "name": "9dbd46abbcc932c413d661451942c369",
+          "mime": "image/jpeg",
+          "bytes": 5126
+        },
+        {
+          "index": 24,
+          "name": "Metal_Bump.jpg",
+          "mime": "image/jpeg",
+          "bytes": 2120468
+        },
+        {
+          "index": 25,
+          "name": "CAMINHOS_cianorte_stories",
+          "mime": "image/jpeg",
+          "bytes": 348886
+        },
+        {
+          "index": 26,
+          "name": "Gemini_Generated_Image_1y7dhl1y7dhl1y7d",
+          "mime": "image/jpeg",
+          "bytes": 453372
+        },
+        {
+          "index": 27,
+          "name": "Gemini_Generated_Image_4on7py4on7py4on7",
+          "mime": "image/jpeg",
+          "bytes": 434611
+        },
+        {
+          "index": 28,
+          "name": "Gemini_Generated_Image_7b11h07b11h07b11",
+          "mime": "image/jpeg",
+          "bytes": 285902
+        },
+        {
+          "index": 29,
+          "name": "Gemini_Generated_Image_9yecr59yecr59yec",
+          "mime": "image/jpeg",
+          "bytes": 623068
+        },
+        {
+          "index": 30,
+          "name": "Gemini_Generated_Image_7434vq7434vq7434",
+          "mime": "image/jpeg",
+          "bytes": 716508
+        },
+        {
+          "index": 31,
+          "name": "Gemini_Generated_Image_7832qz7832qz7832",
+          "mime": "image/jpeg",
+          "bytes": 411309
+        },
+        {
+          "index": 32,
+          "name": "Gemini_Generated_Image_anf3kxanf3kxanf3",
+          "mime": "image/jpeg",
+          "bytes": 449273
+        },
+        {
+          "index": 33,
+          "name": "Gemini_Generated_Image_cpny6scpny6scpny",
+          "mime": "image/jpeg",
+          "bytes": 358962
+        },
+        {
+          "index": 34,
+          "name": "Gemini_Generated_Image_doaxx4doaxx4doax",
+          "mime": "image/jpeg",
+          "bytes": 717851
+        },
+        {
+          "index": 35,
+          "name": "Gemini_Generated_Image_e4erkse4erkse4er",
+          "mime": "image/jpeg",
+          "bytes": 335007
+        },
+        {
+          "index": 36,
+          "name": "Gemini_Generated_Image_f2x56vf2x56vf2x5",
+          "mime": "image/jpeg",
+          "bytes": 235616
+        },
+        {
+          "index": 37,
+          "name": "Gemini_Generated_Image_ju6z8rju6z8rju6z",
+          "mime": "image/jpeg",
+          "bytes": 390818
+        },
+        {
+          "index": 38,
+          "name": "Gemini_Generated_Image_mgmox2mgmox2mgmo",
+          "mime": "image/jpeg",
+          "bytes": 414611
+        },
+        {
+          "index": 39,
+          "name": "Gemini_Generated_Image_w2o97lw2o97lw2o9",
+          "mime": "image/jpeg",
+          "bytes": 281105
+        },
+        {
+          "index": 40,
+          "name": "Gemini_Generated_Image_1vkpmm1vkpmm1vkp",
+          "mime": "image/jpeg",
+          "bytes": 601365
+        },
+        {
+          "index": 41,
+          "name": "Gemini_Generated_Image_2u1fwi2u1fwi2u1f",
+          "mime": "image/jpeg",
+          "bytes": 317769
+        },
+        {
+          "index": 42,
+          "name": "Gemini_Generated_Image_3qfalc3qfalc3qfa",
+          "mime": "image/jpeg",
+          "bytes": 793291
+        },
+        {
+          "index": 43,
+          "name": "Gemini_Generated_Image_7ecvcx7ecvcx7ecv",
+          "mime": "image/jpeg",
+          "bytes": 461951
+        },
+        {
+          "index": 44,
+          "name": "Gemini_Generated_Image_aav0tqaav0tqaav0",
+          "mime": "image/jpeg",
+          "bytes": 275061
+        },
+        {
+          "index": 45,
+          "name": "Gemini_Generated_Image_ckgyhnckgyhnckgy",
+          "mime": "image/jpeg",
+          "bytes": 898460
+        },
+        {
+          "index": 46,
+          "name": "Gemini_Generated_Image_dz9pxudz9pxudz9p",
+          "mime": "image/jpeg",
+          "bytes": 540566
+        },
+        {
+          "index": 47,
+          "name": "Gemini_Generated_Image_elaxuaelaxuaelax",
+          "mime": "image/jpeg",
+          "bytes": 604240
+        },
+        {
+          "index": 48,
+          "name": "Gemini_Generated_Image_ggegpnggegpnggeg",
+          "mime": "image/jpeg",
+          "bytes": 540879
+        },
+        {
+          "index": 49,
+          "name": "Gemini_Generated_Image_hbo871hbo871hbo8",
+          "mime": "image/jpeg",
+          "bytes": 454306
+        },
+        {
+          "index": 50,
+          "name": "Gemini_Generated_Image_i32kcmi32kcmi32k",
+          "mime": "image/jpeg",
+          "bytes": 777996
+        },
+        {
+          "index": 51,
+          "name": "Gemini_Generated_Image_ionn97ionn97ionn",
+          "mime": "image/jpeg",
+          "bytes": 681167
+        },
+        {
+          "index": 52,
+          "name": "Gemini_Generated_Image_jmmxkojmmxkojmmx",
+          "mime": "image/jpeg",
+          "bytes": 549672
+        },
+        {
+          "index": 53,
+          "name": "Gemini_Generated_Image_jyk8hijyk8hijyk8",
+          "mime": "image/jpeg",
+          "bytes": 702190
+        },
+        {
+          "index": 54,
+          "name": "Gemini_Generated_Image_m1hhpem1hhpem1hh",
+          "mime": "image/jpeg",
+          "bytes": 427888
+        },
+        {
+          "index": 55,
+          "name": "Gemini_Generated_Image_qc2ztzqc2ztzqc2z",
+          "mime": "image/jpeg",
+          "bytes": 721084
+        },
+        {
+          "index": 56,
+          "name": "Gemini_Generated_Image_siqqjpsiqqjpsiqq",
+          "mime": "image/jpeg",
+          "bytes": 441525
+        },
+        {
+          "index": 57,
+          "name": "Gemini_Generated_Image_v80ydev80ydev80y",
+          "mime": "image/jpeg",
+          "bytes": 566271
+        },
+        {
+          "index": 58,
+          "name": "Gemini_Generated_Image_x82vsox82vsox82v",
+          "mime": "image/jpeg",
+          "bytes": 577976
+        },
+        {
+          "index": 59,
+          "name": "openart-8a1fa2197cea4a2b9fc0f53fb91b8d6e_raw",
+          "mime": "image/jpeg",
+          "bytes": 280721
+        },
+        {
+          "index": 60,
+          "name": "openart-163ba94746894ad6ac2a0772cadd49d5_raw",
+          "mime": "image/jpeg",
+          "bytes": 362186
+        },
+        {
+          "index": 61,
+          "name": "openart-194f45fa3cc141f4a0a7c97c70b2cfba_raw",
+          "mime": "image/jpeg",
+          "bytes": 106919
+        },
+        {
+          "index": 62,
+          "name": "openart-0911abbc332748f78392c47fdf3c78e1_raw",
+          "mime": "image/jpeg",
+          "bytes": 192557
+        },
+        {
+          "index": 63,
+          "name": "openart-7281be240afd4e08a4f265519bf6e659_raw",
+          "mime": "image/jpeg",
+          "bytes": 327483
+        },
+        {
+          "index": 64,
+          "name": "openart-7800c681ec3f4f619d3d0ff155ab37d0_raw",
+          "mime": "image/jpeg",
+          "bytes": 176104
+        },
+        {
+          "index": 65,
+          "name": "openart-aafd2571297a4cf6a0a7912bdd5b9b2e_raw",
+          "mime": "image/jpeg",
+          "bytes": 275976
+        },
+        {
+          "index": 66,
+          "name": "openart-d27ae2404acb42e2984112ce020fb26d_raw",
+          "mime": "image/jpeg",
+          "bytes": 201480
+        },
+        {
+          "index": 67,
+          "name": "openart-de7b896ebe404a71b31b811fdfeea923_raw",
+          "mime": "image/jpeg",
+          "bytes": 181122
+        },
+        {
+          "index": 68,
+          "name": "openart-e0a3fbc210494c8389b40ace2afc7304_raw",
+          "mime": "image/jpeg",
+          "bytes": 171503
+        },
+        {
+          "index": 69,
+          "name": "openart-e29eee49b8f4478497b04da0e7cd5349_raw",
+          "mime": "image/jpeg",
+          "bytes": 333458
+        },
+        {
+          "index": 70,
+          "name": "openart-image_94k2AHNV_1720407832350_raw",
+          "mime": "image/jpeg",
+          "bytes": 162718
+        },
+        {
+          "index": 71,
+          "name": "openart-image_BO_Wb4eV_1720406804905_raw",
+          "mime": "image/jpeg",
+          "bytes": 173181
+        },
+        {
+          "index": 72,
+          "name": "openart-image_etQaHXvB_1720407570378_raw",
+          "mime": "image/jpeg",
+          "bytes": 204707
+        },
+        {
+          "index": 73,
+          "name": "openart-image_FwX3W8mY_1720407381602_raw",
+          "mime": "image/jpeg",
+          "bytes": 299801
+        },
+        {
+          "index": 74,
+          "name": "openart-image_m4E81UYu_1720408534976_raw",
+          "mime": "image/jpeg",
+          "bytes": 110275
+        },
+        {
+          "index": 75,
+          "name": "openart-image_MKgYgQWA_1720407430225_raw",
+          "mime": "image/jpeg",
+          "bytes": 289641
+        },
+        {
+          "index": 76,
+          "name": "openart-image_mxsGrgWc_1720409135026_raw",
+          "mime": "image/jpeg",
+          "bytes": 227329
+        },
+        {
+          "index": 77,
+          "name": "openart-image_WsK2u5_k_1720407269352_raw",
+          "mime": "image/jpeg",
+          "bytes": 155895
+        },
+        {
+          "index": 78,
+          "name": "openart-image_y0z4w6mF_1720407510777_raw",
+          "mime": "image/jpeg",
+          "bytes": 195871
+        },
+        {
+          "index": 79,
+          "name": "Atlas_c.005",
+          "mime": "image/png",
+          "bytes": 155106
+        },
+        {
+          "index": 80,
+          "name": "Color",
+          "mime": "image/jpeg",
+          "bytes": 16449
+        },
+        {
+          "index": 81,
+          "name": "Trees",
+          "mime": "image/png",
+          "bytes": 16806642
+        },
+        {
+          "index": 82,
+          "name": "cia_festival",
+          "mime": "image/jpeg",
+          "bytes": 110596
+        },
+        {
+          "index": 83,
+          "name": "02",
+          "mime": "image/jpeg",
+          "bytes": 451689
+        },
+        {
+          "index": 84,
+          "name": "frames3",
+          "mime": "image/jpeg",
+          "bytes": 437883
+        },
+        {
+          "index": 85,
+          "name": "04",
+          "mime": "image/jpeg",
+          "bytes": 626006
+        },
+        {
+          "index": 86,
+          "name": "01",
+          "mime": "image/jpeg",
+          "bytes": 430461
+        },
+        {
+          "index": 87,
+          "name": "cia_festival_l",
+          "mime": "image/jpeg",
+          "bytes": 32025
+        },
+        {
+          "index": 88,
+          "name": "cia_festival_R",
+          "mime": "image/jpeg",
+          "bytes": 20519
+        },
+        {
+          "index": 89,
+          "name": "Rock",
+          "mime": "image/png",
+          "bytes": 1824919
+        },
+        {
+          "index": 90,
+          "name": "referencia_logo_xepa",
+          "mime": "image/png",
+          "bytes": 3526
+        },
+        {
+          "index": 91,
+          "name": "tijolo_preto_base",
+          "mime": "image/png",
+          "bytes": 3771605
+        },
+        {
+          "index": 92,
+          "name": "cube0liso",
+          "mime": "image/png",
+          "bytes": 2664
+        },
+        {
+          "index": 93,
+          "name": "cube1X",
+          "mime": "image/png",
+          "bytes": 3564
+        },
+        {
+          "index": 94,
+          "name": "cube2E",
+          "mime": "image/png",
+          "bytes": 5980
+        },
+        {
+          "index": 95,
+          "name": "cube3P",
+          "mime": "image/png",
+          "bytes": 4124
+        },
+        {
+          "index": 96,
+          "name": "cube4A",
+          "mime": "image/png",
+          "bytes": 8932
+        },
+        {
+          "index": 97,
+          "name": "Susano",
+          "mime": "image/jpeg",
+          "bytes": 31870
+        },
+        {
+          "index": 98,
+          "name": "itl",
+          "mime": "image/jpeg",
+          "bytes": 40947
+        },
+        {
+          "index": 99,
+          "name": "pedroFaces_A-UV",
+          "mime": "image/png",
+          "bytes": 307264
+        },
+        {
+          "index": 100,
+          "name": "pedroFaces_B-UV",
+          "mime": "image/png",
+          "bytes": 290088
+        },
+        {
+          "index": 101,
+          "name": "pedroFaces_C-UV",
+          "mime": "image/png",
+          "bytes": 304528
+        },
+        {
+          "index": 102,
+          "name": "pedroFaces_D-UV",
+          "mime": "image/png",
+          "bytes": 320404
+        },
+        {
+          "index": 103,
+          "name": "V6_Atlas_BAKED.004",
+          "mime": "image/png",
+          "bytes": 5671406
+        },
+        {
+          "index": 104,
+          "name": "V6_Atlas_BAKED.006",
+          "mime": "image/png",
+          "bytes": 5812884
+        },
+        {
+          "index": 105,
+          "name": "V6_Atlas_BAKED.008",
+          "mime": "image/png",
+          "bytes": 6425495
+        },
+        {
+          "index": 106,
+          "name": "porta-amanda-illustrash",
+          "mime": "image/png",
+          "bytes": 39516
+        },
+        {
+          "index": 107,
+          "name": "porta-leobons-2",
+          "mime": "image/png",
+          "bytes": 41392
+        },
+        {
+          "index": 108,
+          "name": "porta-bea-v2",
+          "mime": "image/png",
+          "bytes": 207620
+        },
+        {
+          "index": 109,
+          "name": "porta-vivi-v2",
+          "mime": "image/png",
+          "bytes": 53532
+        },
+        {
+          "index": 110,
+          "name": "porta-cechk",
+          "mime": "image/png",
+          "bytes": 114960
+        },
+        {
+          "index": 111,
+          "name": "porta-will-objectos",
+          "mime": "image/png",
+          "bytes": 49780
+        },
+        {
+          "index": 112,
+          "name": "porta-raaf",
+          "mime": "image/png",
+          "bytes": 38648
+        },
+        {
+          "index": 113,
+          "name": "porta-lumanzin",
+          "mime": "image/png",
+          "bytes": 136372
+        },
+        {
+          "index": 114,
+          "name": "porta-paste-in-place-b",
+          "mime": "image/png",
+          "bytes": 46892
+        },
+        {
+          "index": 115,
+          "name": "porta-rafaSpif",
+          "mime": "image/png",
+          "bytes": 156728
+        },
+        {
+          "index": 116,
+          "name": "Atlas_t",
+          "mime": "image/jpeg",
+          "bytes": 109638
+        },
+        {
+          "index": 117,
+          "name": "tela_controle",
+          "mime": "image/png",
+          "bytes": 14659
+        },
+        {
+          "index": 118,
+          "name": "piso_omnicloud_v327",
+          "mime": "image/png",
+          "bytes": 80520
+        },
+        {
+          "index": 119,
+          "name": "tela_rack_r02",
+          "mime": "image/png",
+          "bytes": 6520
+        },
+        {
+          "index": 120,
+          "name": "only-starz-v1",
+          "mime": "image/jpeg",
+          "bytes": 39636
+        },
+        {
+          "index": 121,
+          "name": "skyline_fornecido",
+          "mime": "image/jpeg",
+          "bytes": 91914
+        },
+        {
+          "index": 122,
+          "name": "XEPA_Fest_Tron_Grid",
+          "mime": "image/png",
+          "bytes": 1243
+        },
+        {
+          "index": 123,
+          "name": "XEPA_Fest_Lane_Cyan",
+          "mime": "image/png",
+          "bytes": 832
+        },
+        {
+          "index": 124,
+          "name": "XEPA_Fest_Lane_Orange",
+          "mime": "image/png",
+          "bytes": 831
+        },
+        {
+          "index": 125,
+          "name": "XEPA_Fest_SoftGrid",
+          "mime": "image/png",
+          "bytes": 1244
+        },
+        {
+          "index": 126,
+          "name": "XEPA_Fest_PlatformDeck",
+          "mime": "image/png",
+          "bytes": 1322
+        },
+        {
+          "index": 127,
+          "name": "XEPA_Fest_Lane_Cyan2",
+          "mime": "image/png",
+          "bytes": 831
+        },
+        {
+          "index": 128,
+          "name": "XEPA_Fest_Lane_Orange2",
+          "mime": "image/png",
+          "bytes": 831
+        },
+        {
+          "index": 129,
+          "name": "XEPA_Fest_DarkGrid2",
+          "mime": "image/png",
+          "bytes": 1261
+        },
+        {
+          "index": 130,
+          "name": "XEPA_Fest_LaneC2",
+          "mime": "image/png",
+          "bytes": 835
+        },
+        {
+          "index": 131,
+          "name": "XEPA_Fest_LaneO2",
+          "mime": "image/png",
+          "bytes": 836
+        },
+        {
+          "index": 132,
+          "name": "XEPA_Fest_GridDark",
+          "mime": "image/png",
+          "bytes": 997
+        },
+        {
+          "index": 133,
+          "name": "XEPA_Fest_LaneCyan2",
+          "mime": "image/png",
+          "bytes": 609
+        },
+        {
+          "index": 134,
+          "name": "XEPA_Fest_LaneOrange2",
+          "mime": "image/png",
+          "bytes": 610
+        },
+        {
+          "index": 135,
+          "name": "arroway.de_concrete+01_d100",
+          "mime": "image/jpeg",
+          "bytes": 330688
+        },
+        {
+          "index": 136,
+          "name": "glass_dark",
+          "mime": "image/png",
+          "bytes": 87832
+        },
+        {
+          "index": 137,
+          "name": "glass1",
+          "mime": "image/png",
+          "bytes": 561480
+        },
+        {
+          "index": 138,
+          "name": "neon rosa",
+          "mime": "image/jpeg",
+          "bytes": 52316
+        },
+        {
+          "index": 139,
+          "name": "Faixa magenta",
+          "mime": "image/png",
+          "bytes": 834
+        },
+        {
+          "index": 140,
+          "name": "Croquis 01\u201313 de Cianorte",
+          "mime": "image/jpeg",
+          "bytes": 418437
+        }
+      ],
+      "imageBytes": 82015887,
+      "unusedImages": [],
+      "animations": [
+        {
+          "name": "Dados_em_movimento_v3",
+          "samplers": 672
+        },
+        {
+          "name": "Xepa Gallery | Cubo XEPA",
+          "samplers": 1
+        },
+        {
+          "name": "Xepa Gallery | Escultura Baytola",
+          "samplers": 1
+        }
+      ],
+      "extensions": [
+        "KHR_materials_transmission",
+        "KHR_materials_emissive_strength",
+        "KHR_materials_specular",
+        "KHR_materials_ior",
+        "KHR_materials_unlit",
+        "KHR_texture_transform",
+        "MOZ_hubs_components"
+      ],
+      "skins": 0
+    },
+    {
+      "path": "docs/insumos/xepa-gallery-entrada-reconstruida.glb",
+      "bytes": 160467700,
+      "binBytes": 159022520,
+      "meshes": 1077,
+      "primitives": 1245,
+      "triangles": 921123,
+      "skippedModes": 0,
+      "materials": 311,
+      "images": [
+        {
+          "index": 0,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 610864
+        },
+        {
+          "index": 1,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 620536
+        },
+        {
+          "index": 2,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 592658
+        },
+        {
+          "index": 3,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 655027
+        },
+        {
+          "index": 4,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 629982
+        },
+        {
+          "index": 5,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 634397
+        },
+        {
+          "index": 6,
+          "name": "Atlas_c.007",
+          "mime": "image/png",
+          "bytes": 336671
+        },
+        {
+          "index": 7,
+          "name": "V10_Atlas_Objectos_legendas",
+          "mime": "image/png",
+          "bytes": 1360502
+        },
+        {
+          "index": 8,
+          "name": "piso_grafite_neutro",
+          "mime": "image/png",
+          "bytes": 866777
+        },
+        {
+          "index": 9,
+          "name": "neon rosa",
+          "mime": "image/jpeg",
+          "bytes": 52316
+        },
+        {
+          "index": 10,
+          "name": "neon ciano",
+          "mime": "image/jpeg",
+          "bytes": 132392
+        },
+        {
+          "index": 11,
+          "name": "ConcreteSmooth_Normal_low",
+          "mime": "image/jpeg",
+          "bytes": 277680
+        },
+        {
+          "index": 12,
+          "name": "ConcreteSmooth_BaseColor_low",
+          "mime": "image/jpeg",
+          "bytes": 105400
+        },
+        {
+          "index": 13,
+          "name": "arroway",
+          "mime": "image/jpeg",
+          "bytes": 42939
+        },
+        {
+          "index": 14,
+          "name": "concreto escuro",
+          "mime": "image/jpeg",
+          "bytes": 222576
+        },
+        {
+          "index": 15,
+          "name": "concreto escuro",
+          "mime": "image/png",
+          "bytes": 447027
+        },
+        {
+          "index": 16,
+          "name": "banner-fome-de-criar4",
+          "mime": "image/png",
+          "bytes": 169140
+        },
+        {
+          "index": 17,
+          "name": "glass_normal_inverted",
+          "mime": "image/jpeg",
+          "bytes": 34060
+        },
+        {
+          "index": 18,
+          "name": "glass1",
+          "mime": "image/png",
+          "bytes": 561480
+        },
+        {
+          "index": 19,
+          "name": "concrete+normal+V2",
+          "mime": "image/jpeg",
+          "bytes": 308188
+        },
+        {
+          "index": 20,
+          "name": "arroway",
+          "mime": "image/jpeg",
+          "bytes": 330688
+        },
+        {
+          "index": 21,
+          "name": "Plane_t",
+          "mime": "image/jpeg",
+          "bytes": 556200
+        },
+        {
+          "index": 22,
+          "name": "Floor_neon_1",
+          "mime": "image/jpeg",
+          "bytes": 1913538
+        },
+        {
+          "index": 23,
+          "name": "9dbd46abbcc932c413d661451942c369",
+          "mime": "image/jpeg",
+          "bytes": 5126
+        },
+        {
+          "index": 24,
+          "name": "Metal_Bump.jpg",
+          "mime": "image/jpeg",
+          "bytes": 2120468
+        },
+        {
+          "index": 25,
+          "name": "CAMINHOS_cianorte_stories",
+          "mime": "image/jpeg",
+          "bytes": 348886
+        },
+        {
+          "index": 26,
+          "name": "Gemini_Generated_Image_1y7dhl1y7dhl1y7d",
+          "mime": "image/jpeg",
+          "bytes": 453372
+        },
+        {
+          "index": 27,
+          "name": "Gemini_Generated_Image_4on7py4on7py4on7",
+          "mime": "image/jpeg",
+          "bytes": 434611
+        },
+        {
+          "index": 28,
+          "name": "Gemini_Generated_Image_7b11h07b11h07b11",
+          "mime": "image/jpeg",
+          "bytes": 285902
+        },
+        {
+          "index": 29,
+          "name": "Gemini_Generated_Image_9yecr59yecr59yec",
+          "mime": "image/jpeg",
+          "bytes": 623068
+        },
+        {
+          "index": 30,
+          "name": "Gemini_Generated_Image_7434vq7434vq7434",
+          "mime": "image/jpeg",
+          "bytes": 716508
+        },
+        {
+          "index": 31,
+          "name": "Gemini_Generated_Image_7832qz7832qz7832",
+          "mime": "image/jpeg",
+          "bytes": 411309
+        },
+        {
+          "index": 32,
+          "name": "Gemini_Generated_Image_anf3kxanf3kxanf3",
+          "mime": "image/jpeg",
+          "bytes": 449273
+        },
+        {
+          "index": 33,
+          "name": "Gemini_Generated_Image_cpny6scpny6scpny",
+          "mime": "image/jpeg",
+          "bytes": 358962
+        },
+        {
+          "index": 34,
+          "name": "Gemini_Generated_Image_doaxx4doaxx4doax",
+          "mime": "image/jpeg",
+          "bytes": 717851
+        },
+        {
+          "index": 35,
+          "name": "Gemini_Generated_Image_e4erkse4erkse4er",
+          "mime": "image/jpeg",
+          "bytes": 335007
+        },
+        {
+          "index": 36,
+          "name": "Gemini_Generated_Image_f2x56vf2x56vf2x5",
+          "mime": "image/jpeg",
+          "bytes": 235616
+        },
+        {
+          "index": 37,
+          "name": "Gemini_Generated_Image_ju6z8rju6z8rju6z",
+          "mime": "image/jpeg",
+          "bytes": 390818
+        },
+        {
+          "index": 38,
+          "name": "Gemini_Generated_Image_mgmox2mgmox2mgmo",
+          "mime": "image/jpeg",
+          "bytes": 414611
+        },
+        {
+          "index": 39,
+          "name": "Gemini_Generated_Image_w2o97lw2o97lw2o9",
+          "mime": "image/jpeg",
+          "bytes": 281105
+        },
+        {
+          "index": 40,
+          "name": "Gemini_Generated_Image_1vkpmm1vkpmm1vkp",
+          "mime": "image/jpeg",
+          "bytes": 601365
+        },
+        {
+          "index": 41,
+          "name": "Gemini_Generated_Image_2u1fwi2u1fwi2u1f",
+          "mime": "image/jpeg",
+          "bytes": 317769
+        },
+        {
+          "index": 42,
+          "name": "Gemini_Generated_Image_3qfalc3qfalc3qfa",
+          "mime": "image/jpeg",
+          "bytes": 793291
+        },
+        {
+          "index": 43,
+          "name": "Gemini_Generated_Image_7ecvcx7ecvcx7ecv",
+          "mime": "image/jpeg",
+          "bytes": 461951
+        },
+        {
+          "index": 44,
+          "name": "Gemini_Generated_Image_aav0tqaav0tqaav0",
+          "mime": "image/jpeg",
+          "bytes": 275061
+        },
+        {
+          "index": 45,
+          "name": "Gemini_Generated_Image_ckgyhnckgyhnckgy",
+          "mime": "image/jpeg",
+          "bytes": 898460
+        },
+        {
+          "index": 46,
+          "name": "Gemini_Generated_Image_dz9pxudz9pxudz9p",
+          "mime": "image/jpeg",
+          "bytes": 540566
+        },
+        {
+          "index": 47,
+          "name": "Gemini_Generated_Image_elaxuaelaxuaelax",
+          "mime": "image/jpeg",
+          "bytes": 604240
+        },
+        {
+          "index": 48,
+          "name": "Gemini_Generated_Image_ggegpnggegpnggeg",
+          "mime": "image/jpeg",
+          "bytes": 540879
+        },
+        {
+          "index": 49,
+          "name": "Gemini_Generated_Image_hbo871hbo871hbo8",
+          "mime": "image/jpeg",
+          "bytes": 454306
+        },
+        {
+          "index": 50,
+          "name": "Gemini_Generated_Image_i32kcmi32kcmi32k",
+          "mime": "image/jpeg",
+          "bytes": 777996
+        },
+        {
+          "index": 51,
+          "name": "Gemini_Generated_Image_ionn97ionn97ionn",
+          "mime": "image/jpeg",
+          "bytes": 681167
+        },
+        {
+          "index": 52,
+          "name": "Gemini_Generated_Image_jmmxkojmmxkojmmx",
+          "mime": "image/jpeg",
+          "bytes": 549672
+        },
+        {
+          "index": 53,
+          "name": "Gemini_Generated_Image_jyk8hijyk8hijyk8",
+          "mime": "image/jpeg",
+          "bytes": 702190
+        },
+        {
+          "index": 54,
+          "name": "Gemini_Generated_Image_m1hhpem1hhpem1hh",
+          "mime": "image/jpeg",
+          "bytes": 427888
+        },
+        {
+          "index": 55,
+          "name": "Gemini_Generated_Image_qc2ztzqc2ztzqc2z",
+          "mime": "image/jpeg",
+          "bytes": 721084
+        },
+        {
+          "index": 56,
+          "name": "Gemini_Generated_Image_siqqjpsiqqjpsiqq",
+          "mime": "image/jpeg",
+          "bytes": 441525
+        },
+        {
+          "index": 57,
+          "name": "Gemini_Generated_Image_v80ydev80ydev80y",
+          "mime": "image/jpeg",
+          "bytes": 566271
+        },
+        {
+          "index": 58,
+          "name": "Gemini_Generated_Image_x82vsox82vsox82v",
+          "mime": "image/jpeg",
+          "bytes": 577976
+        },
+        {
+          "index": 59,
+          "name": "openart-8a1fa2197cea4a2b9fc0f53fb91b8d6e_raw",
+          "mime": "image/jpeg",
+          "bytes": 280721
+        },
+        {
+          "index": 60,
+          "name": "openart-163ba94746894ad6ac2a0772cadd49d5_raw",
+          "mime": "image/jpeg",
+          "bytes": 362186
+        },
+        {
+          "index": 61,
+          "name": "openart-194f45fa3cc141f4a0a7c97c70b2cfba_raw",
+          "mime": "image/jpeg",
+          "bytes": 106919
+        },
+        {
+          "index": 62,
+          "name": "openart-0911abbc332748f78392c47fdf3c78e1_raw",
+          "mime": "image/jpeg",
+          "bytes": 192557
+        },
+        {
+          "index": 63,
+          "name": "openart-7281be240afd4e08a4f265519bf6e659_raw",
+          "mime": "image/jpeg",
+          "bytes": 327483
+        },
+        {
+          "index": 64,
+          "name": "openart-7800c681ec3f4f619d3d0ff155ab37d0_raw",
+          "mime": "image/jpeg",
+          "bytes": 176104
+        },
+        {
+          "index": 65,
+          "name": "openart-aafd2571297a4cf6a0a7912bdd5b9b2e_raw",
+          "mime": "image/jpeg",
+          "bytes": 275976
+        },
+        {
+          "index": 66,
+          "name": "openart-d27ae2404acb42e2984112ce020fb26d_raw",
+          "mime": "image/jpeg",
+          "bytes": 201480
+        },
+        {
+          "index": 67,
+          "name": "openart-de7b896ebe404a71b31b811fdfeea923_raw",
+          "mime": "image/jpeg",
+          "bytes": 181122
+        },
+        {
+          "index": 68,
+          "name": "openart-e0a3fbc210494c8389b40ace2afc7304_raw",
+          "mime": "image/jpeg",
+          "bytes": 171503
+        },
+        {
+          "index": 69,
+          "name": "openart-e29eee49b8f4478497b04da0e7cd5349_raw",
+          "mime": "image/jpeg",
+          "bytes": 333458
+        },
+        {
+          "index": 70,
+          "name": "openart-image_94k2AHNV_1720407832350_raw",
+          "mime": "image/jpeg",
+          "bytes": 162718
+        },
+        {
+          "index": 71,
+          "name": "openart-image_BO_Wb4eV_1720406804905_raw",
+          "mime": "image/jpeg",
+          "bytes": 173181
+        },
+        {
+          "index": 72,
+          "name": "openart-image_etQaHXvB_1720407570378_raw",
+          "mime": "image/jpeg",
+          "bytes": 204707
+        },
+        {
+          "index": 73,
+          "name": "openart-image_FwX3W8mY_1720407381602_raw",
+          "mime": "image/jpeg",
+          "bytes": 299801
+        },
+        {
+          "index": 74,
+          "name": "openart-image_m4E81UYu_1720408534976_raw",
+          "mime": "image/jpeg",
+          "bytes": 110275
+        },
+        {
+          "index": 75,
+          "name": "openart-image_MKgYgQWA_1720407430225_raw",
+          "mime": "image/jpeg",
+          "bytes": 289641
+        },
+        {
+          "index": 76,
+          "name": "openart-image_mxsGrgWc_1720409135026_raw",
+          "mime": "image/jpeg",
+          "bytes": 227329
+        },
+        {
+          "index": 77,
+          "name": "openart-image_WsK2u5_k_1720407269352_raw",
+          "mime": "image/jpeg",
+          "bytes": 155895
+        },
+        {
+          "index": 78,
+          "name": "openart-image_y0z4w6mF_1720407510777_raw",
+          "mime": "image/jpeg",
+          "bytes": 195871
+        },
+        {
+          "index": 79,
+          "name": "Atlas_c.005",
+          "mime": "image/png",
+          "bytes": 155106
+        },
+        {
+          "index": 80,
+          "name": "Color",
+          "mime": "image/jpeg",
+          "bytes": 16449
+        },
+        {
+          "index": 81,
+          "name": "Trees",
+          "mime": "image/png",
+          "bytes": 16806642
+        },
+        {
+          "index": 82,
+          "name": "cia_festival",
+          "mime": "image/jpeg",
+          "bytes": 110596
+        },
+        {
+          "index": 83,
+          "name": "02",
+          "mime": "image/jpeg",
+          "bytes": 451689
+        },
+        {
+          "index": 84,
+          "name": "frames3",
+          "mime": "image/jpeg",
+          "bytes": 437883
+        },
+        {
+          "index": 85,
+          "name": "04",
+          "mime": "image/jpeg",
+          "bytes": 626006
+        },
+        {
+          "index": 86,
+          "name": "01",
+          "mime": "image/jpeg",
+          "bytes": 430461
+        },
+        {
+          "index": 87,
+          "name": "cia_festival_l",
+          "mime": "image/jpeg",
+          "bytes": 32025
+        },
+        {
+          "index": 88,
+          "name": "cia_festival_R",
+          "mime": "image/jpeg",
+          "bytes": 20519
+        },
+        {
+          "index": 89,
+          "name": "Rock",
+          "mime": "image/png",
+          "bytes": 1824919
+        },
+        {
+          "index": 90,
+          "name": "referencia_logo_xepa",
+          "mime": "image/png",
+          "bytes": 3526
+        },
+        {
+          "index": 91,
+          "name": "tijolo_preto_base",
+          "mime": "image/png",
+          "bytes": 3771605
+        },
+        {
+          "index": 92,
+          "name": "cube0liso",
+          "mime": "image/png",
+          "bytes": 2664
+        },
+        {
+          "index": 93,
+          "name": "cube1X",
+          "mime": "image/png",
+          "bytes": 3564
+        },
+        {
+          "index": 94,
+          "name": "cube2E",
+          "mime": "image/png",
+          "bytes": 5980
+        },
+        {
+          "index": 95,
+          "name": "cube3P",
+          "mime": "image/png",
+          "bytes": 4124
+        },
+        {
+          "index": 96,
+          "name": "cube4A",
+          "mime": "image/png",
+          "bytes": 8932
+        },
+        {
+          "index": 97,
+          "name": "Susano",
+          "mime": "image/jpeg",
+          "bytes": 31870
+        },
+        {
+          "index": 98,
+          "name": "itl",
+          "mime": "image/jpeg",
+          "bytes": 40947
+        },
+        {
+          "index": 99,
+          "name": "pedroFaces_A-UV",
+          "mime": "image/png",
+          "bytes": 307264
+        },
+        {
+          "index": 100,
+          "name": "pedroFaces_B-UV",
+          "mime": "image/png",
+          "bytes": 290088
+        },
+        {
+          "index": 101,
+          "name": "pedroFaces_C-UV",
+          "mime": "image/png",
+          "bytes": 304528
+        },
+        {
+          "index": 102,
+          "name": "pedroFaces_D-UV",
+          "mime": "image/png",
+          "bytes": 320404
+        },
+        {
+          "index": 103,
+          "name": "V6_Atlas_BAKED.004",
+          "mime": "image/png",
+          "bytes": 5671406
+        },
+        {
+          "index": 104,
+          "name": "V6_Atlas_BAKED.006",
+          "mime": "image/png",
+          "bytes": 5812884
+        },
+        {
+          "index": 105,
+          "name": "V6_Atlas_BAKED.008",
+          "mime": "image/png",
+          "bytes": 6425495
+        },
+        {
+          "index": 106,
+          "name": "porta-amanda-illustrash",
+          "mime": "image/png",
+          "bytes": 39516
+        },
+        {
+          "index": 107,
+          "name": "porta-leobons-2",
+          "mime": "image/png",
+          "bytes": 41392
+        },
+        {
+          "index": 108,
+          "name": "porta-bea-v2",
+          "mime": "image/png",
+          "bytes": 207620
+        },
+        {
+          "index": 109,
+          "name": "porta-vivi-v2",
+          "mime": "image/png",
+          "bytes": 53532
+        },
+        {
+          "index": 110,
+          "name": "porta-cechk",
+          "mime": "image/png",
+          "bytes": 114960
+        },
+        {
+          "index": 111,
+          "name": "porta-will-objectos",
+          "mime": "image/png",
+          "bytes": 49780
+        },
+        {
+          "index": 112,
+          "name": "porta-raaf",
+          "mime": "image/png",
+          "bytes": 38648
+        },
+        {
+          "index": 113,
+          "name": "porta-lumanzin",
+          "mime": "image/png",
+          "bytes": 136372
+        },
+        {
+          "index": 114,
+          "name": "porta-paste-in-place-b",
+          "mime": "image/png",
+          "bytes": 46892
+        },
+        {
+          "index": 115,
+          "name": "porta-rafaSpif",
+          "mime": "image/png",
+          "bytes": 156728
+        },
+        {
+          "index": 116,
+          "name": "Atlas_t",
+          "mime": "image/jpeg",
+          "bytes": 109638
+        },
+        {
+          "index": 117,
+          "name": "tela_controle",
+          "mime": "image/png",
+          "bytes": 14659
+        },
+        {
+          "index": 118,
+          "name": "piso_omnicloud_v327",
+          "mime": "image/png",
+          "bytes": 80520
+        },
+        {
+          "index": 119,
+          "name": "tela_rack_r02",
+          "mime": "image/png",
+          "bytes": 6520
+        },
+        {
+          "index": 120,
+          "name": "only-starz-v1",
+          "mime": "image/jpeg",
+          "bytes": 39636
+        },
+        {
+          "index": 121,
+          "name": "skyline_fornecido",
+          "mime": "image/jpeg",
+          "bytes": 91914
+        },
+        {
+          "index": 122,
+          "name": "XEPA_Fest_Tron_Grid",
+          "mime": "image/png",
+          "bytes": 1243
+        },
+        {
+          "index": 123,
+          "name": "XEPA_Fest_Lane_Cyan",
+          "mime": "image/png",
+          "bytes": 832
+        },
+        {
+          "index": 124,
+          "name": "XEPA_Fest_Lane_Orange",
+          "mime": "image/png",
+          "bytes": 831
+        },
+        {
+          "index": 125,
+          "name": "XEPA_Fest_SoftGrid",
+          "mime": "image/png",
+          "bytes": 1244
+        },
+        {
+          "index": 126,
+          "name": "XEPA_Fest_PlatformDeck",
+          "mime": "image/png",
+          "bytes": 1322
+        },
+        {
+          "index": 127,
+          "name": "XEPA_Fest_Lane_Cyan2",
+          "mime": "image/png",
+          "bytes": 831
+        },
+        {
+          "index": 128,
+          "name": "XEPA_Fest_Lane_Orange2",
+          "mime": "image/png",
+          "bytes": 831
+        },
+        {
+          "index": 129,
+          "name": "XEPA_Fest_DarkGrid2",
+          "mime": "image/png",
+          "bytes": 1261
+        },
+        {
+          "index": 130,
+          "name": "XEPA_Fest_LaneC2",
+          "mime": "image/png",
+          "bytes": 835
+        },
+        {
+          "index": 131,
+          "name": "XEPA_Fest_LaneO2",
+          "mime": "image/png",
+          "bytes": 836
+        },
+        {
+          "index": 132,
+          "name": "XEPA_Fest_GridDark",
+          "mime": "image/png",
+          "bytes": 997
+        },
+        {
+          "index": 133,
+          "name": "XEPA_Fest_LaneCyan2",
+          "mime": "image/png",
+          "bytes": 609
+        },
+        {
+          "index": 134,
+          "name": "XEPA_Fest_LaneOrange2",
+          "mime": "image/png",
+          "bytes": 610
+        },
+        {
+          "index": 135,
+          "name": "arroway.de_concrete+01_d100",
+          "mime": "image/jpeg",
+          "bytes": 330688
+        },
+        {
+          "index": 136,
+          "name": "glass_dark",
+          "mime": "image/png",
+          "bytes": 87832
+        },
+        {
+          "index": 137,
+          "name": "glass1",
+          "mime": "image/png",
+          "bytes": 561480
+        },
+        {
+          "index": 138,
+          "name": "neon rosa",
+          "mime": "image/jpeg",
+          "bytes": 52316
+        }
+      ],
+      "imageBytes": 81596616,
+      "unusedImages": [],
+      "animations": [
+        {
+          "name": "Dados_em_movimento_v3",
+          "samplers": 672
+        },
+        {
+          "name": "Xepa Gallery | Cubo XEPA",
+          "samplers": 1
+        },
+        {
+          "name": "Xepa Gallery | Escultura Baytola",
+          "samplers": 1
+        }
+      ],
+      "extensions": [
+        "KHR_materials_transmission",
+        "KHR_materials_emissive_strength",
+        "KHR_materials_specular",
+        "KHR_materials_ior",
+        "KHR_materials_unlit",
+        "KHR_texture_transform",
+        "MOZ_hubs_components"
+      ],
+      "skins": 0
+    },
+    {
+      "path": "docs/insumos/xepa-gallery-glitches-corrigidos.glb",
+      "bytes": 160444152,
+      "binBytes": 159002960,
+      "meshes": 1077,
+      "primitives": 1244,
+      "triangles": 921104,
+      "skippedModes": 0,
+      "materials": 311,
+      "images": [
+        {
+          "index": 0,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 610864
+        },
+        {
+          "index": 1,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 620536
+        },
+        {
+          "index": 2,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 592658
+        },
+        {
+          "index": 3,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 655027
+        },
+        {
+          "index": 4,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 629982
+        },
+        {
+          "index": 5,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 634397
+        },
+        {
+          "index": 6,
+          "name": "Atlas_c.007",
+          "mime": "image/png",
+          "bytes": 336671
+        },
+        {
+          "index": 7,
+          "name": "V10_Atlas_Objectos_legendas",
+          "mime": "image/png",
+          "bytes": 1360502
+        },
+        {
+          "index": 8,
+          "name": "piso_grafite_neutro",
+          "mime": "image/png",
+          "bytes": 866777
+        },
+        {
+          "index": 9,
+          "name": "neon rosa",
+          "mime": "image/jpeg",
+          "bytes": 52316
+        },
+        {
+          "index": 10,
+          "name": "neon ciano",
+          "mime": "image/jpeg",
+          "bytes": 132392
+        },
+        {
+          "index": 11,
+          "name": "ConcreteSmooth_Normal_low",
+          "mime": "image/jpeg",
+          "bytes": 277680
+        },
+        {
+          "index": 12,
+          "name": "ConcreteSmooth_BaseColor_low",
+          "mime": "image/jpeg",
+          "bytes": 105400
+        },
+        {
+          "index": 13,
+          "name": "arroway",
+          "mime": "image/jpeg",
+          "bytes": 42939
+        },
+        {
+          "index": 14,
+          "name": "concreto escuro",
+          "mime": "image/jpeg",
+          "bytes": 222576
+        },
+        {
+          "index": 15,
+          "name": "concreto escuro",
+          "mime": "image/png",
+          "bytes": 447027
+        },
+        {
+          "index": 16,
+          "name": "banner-fome-de-criar4",
+          "mime": "image/png",
+          "bytes": 169140
+        },
+        {
+          "index": 17,
+          "name": "glass_normal_inverted",
+          "mime": "image/jpeg",
+          "bytes": 34060
+        },
+        {
+          "index": 18,
+          "name": "glass1",
+          "mime": "image/png",
+          "bytes": 561480
+        },
+        {
+          "index": 19,
+          "name": "concrete+normal+V2",
+          "mime": "image/jpeg",
+          "bytes": 308188
+        },
+        {
+          "index": 20,
+          "name": "arroway",
+          "mime": "image/jpeg",
+          "bytes": 330688
+        },
+        {
+          "index": 21,
+          "name": "Plane_t",
+          "mime": "image/jpeg",
+          "bytes": 556200
+        },
+        {
+          "index": 22,
+          "name": "Floor_neon_1",
+          "mime": "image/jpeg",
+          "bytes": 1913538
+        },
+        {
+          "index": 23,
+          "name": "9dbd46abbcc932c413d661451942c369",
+          "mime": "image/jpeg",
+          "bytes": 5126
+        },
+        {
+          "index": 24,
+          "name": "Metal_Bump.jpg",
+          "mime": "image/jpeg",
+          "bytes": 2120468
+        },
+        {
+          "index": 25,
+          "name": "CAMINHOS_cianorte_stories",
+          "mime": "image/jpeg",
+          "bytes": 348886
+        },
+        {
+          "index": 26,
+          "name": "Gemini_Generated_Image_1y7dhl1y7dhl1y7d",
+          "mime": "image/jpeg",
+          "bytes": 453372
+        },
+        {
+          "index": 27,
+          "name": "Gemini_Generated_Image_4on7py4on7py4on7",
+          "mime": "image/jpeg",
+          "bytes": 434611
+        },
+        {
+          "index": 28,
+          "name": "Gemini_Generated_Image_7b11h07b11h07b11",
+          "mime": "image/jpeg",
+          "bytes": 285902
+        },
+        {
+          "index": 29,
+          "name": "Gemini_Generated_Image_9yecr59yecr59yec",
+          "mime": "image/jpeg",
+          "bytes": 623068
+        },
+        {
+          "index": 30,
+          "name": "Gemini_Generated_Image_7434vq7434vq7434",
+          "mime": "image/jpeg",
+          "bytes": 716508
+        },
+        {
+          "index": 31,
+          "name": "Gemini_Generated_Image_7832qz7832qz7832",
+          "mime": "image/jpeg",
+          "bytes": 411309
+        },
+        {
+          "index": 32,
+          "name": "Gemini_Generated_Image_anf3kxanf3kxanf3",
+          "mime": "image/jpeg",
+          "bytes": 449273
+        },
+        {
+          "index": 33,
+          "name": "Gemini_Generated_Image_cpny6scpny6scpny",
+          "mime": "image/jpeg",
+          "bytes": 358962
+        },
+        {
+          "index": 34,
+          "name": "Gemini_Generated_Image_doaxx4doaxx4doax",
+          "mime": "image/jpeg",
+          "bytes": 717851
+        },
+        {
+          "index": 35,
+          "name": "Gemini_Generated_Image_e4erkse4erkse4er",
+          "mime": "image/jpeg",
+          "bytes": 335007
+        },
+        {
+          "index": 36,
+          "name": "Gemini_Generated_Image_f2x56vf2x56vf2x5",
+          "mime": "image/jpeg",
+          "bytes": 235616
+        },
+        {
+          "index": 37,
+          "name": "Gemini_Generated_Image_ju6z8rju6z8rju6z",
+          "mime": "image/jpeg",
+          "bytes": 390818
+        },
+        {
+          "index": 38,
+          "name": "Gemini_Generated_Image_mgmox2mgmox2mgmo",
+          "mime": "image/jpeg",
+          "bytes": 414611
+        },
+        {
+          "index": 39,
+          "name": "Gemini_Generated_Image_w2o97lw2o97lw2o9",
+          "mime": "image/jpeg",
+          "bytes": 281105
+        },
+        {
+          "index": 40,
+          "name": "Gemini_Generated_Image_1vkpmm1vkpmm1vkp",
+          "mime": "image/jpeg",
+          "bytes": 601365
+        },
+        {
+          "index": 41,
+          "name": "Gemini_Generated_Image_2u1fwi2u1fwi2u1f",
+          "mime": "image/jpeg",
+          "bytes": 317769
+        },
+        {
+          "index": 42,
+          "name": "Gemini_Generated_Image_3qfalc3qfalc3qfa",
+          "mime": "image/jpeg",
+          "bytes": 793291
+        },
+        {
+          "index": 43,
+          "name": "Gemini_Generated_Image_7ecvcx7ecvcx7ecv",
+          "mime": "image/jpeg",
+          "bytes": 461951
+        },
+        {
+          "index": 44,
+          "name": "Gemini_Generated_Image_aav0tqaav0tqaav0",
+          "mime": "image/jpeg",
+          "bytes": 275061
+        },
+        {
+          "index": 45,
+          "name": "Gemini_Generated_Image_ckgyhnckgyhnckgy",
+          "mime": "image/jpeg",
+          "bytes": 898460
+        },
+        {
+          "index": 46,
+          "name": "Gemini_Generated_Image_dz9pxudz9pxudz9p",
+          "mime": "image/jpeg",
+          "bytes": 540566
+        },
+        {
+          "index": 47,
+          "name": "Gemini_Generated_Image_elaxuaelaxuaelax",
+          "mime": "image/jpeg",
+          "bytes": 604240
+        },
+        {
+          "index": 48,
+          "name": "Gemini_Generated_Image_ggegpnggegpnggeg",
+          "mime": "image/jpeg",
+          "bytes": 540879
+        },
+        {
+          "index": 49,
+          "name": "Gemini_Generated_Image_hbo871hbo871hbo8",
+          "mime": "image/jpeg",
+          "bytes": 454306
+        },
+        {
+          "index": 50,
+          "name": "Gemini_Generated_Image_i32kcmi32kcmi32k",
+          "mime": "image/jpeg",
+          "bytes": 777996
+        },
+        {
+          "index": 51,
+          "name": "Gemini_Generated_Image_ionn97ionn97ionn",
+          "mime": "image/jpeg",
+          "bytes": 681167
+        },
+        {
+          "index": 52,
+          "name": "Gemini_Generated_Image_jmmxkojmmxkojmmx",
+          "mime": "image/jpeg",
+          "bytes": 549672
+        },
+        {
+          "index": 53,
+          "name": "Gemini_Generated_Image_jyk8hijyk8hijyk8",
+          "mime": "image/jpeg",
+          "bytes": 702190
+        },
+        {
+          "index": 54,
+          "name": "Gemini_Generated_Image_m1hhpem1hhpem1hh",
+          "mime": "image/jpeg",
+          "bytes": 427888
+        },
+        {
+          "index": 55,
+          "name": "Gemini_Generated_Image_qc2ztzqc2ztzqc2z",
+          "mime": "image/jpeg",
+          "bytes": 721084
+        },
+        {
+          "index": 56,
+          "name": "Gemini_Generated_Image_siqqjpsiqqjpsiqq",
+          "mime": "image/jpeg",
+          "bytes": 441525
+        },
+        {
+          "index": 57,
+          "name": "Gemini_Generated_Image_v80ydev80ydev80y",
+          "mime": "image/jpeg",
+          "bytes": 566271
+        },
+        {
+          "index": 58,
+          "name": "Gemini_Generated_Image_x82vsox82vsox82v",
+          "mime": "image/jpeg",
+          "bytes": 577976
+        },
+        {
+          "index": 59,
+          "name": "openart-8a1fa2197cea4a2b9fc0f53fb91b8d6e_raw",
+          "mime": "image/jpeg",
+          "bytes": 280721
+        },
+        {
+          "index": 60,
+          "name": "openart-163ba94746894ad6ac2a0772cadd49d5_raw",
+          "mime": "image/jpeg",
+          "bytes": 362186
+        },
+        {
+          "index": 61,
+          "name": "openart-194f45fa3cc141f4a0a7c97c70b2cfba_raw",
+          "mime": "image/jpeg",
+          "bytes": 106919
+        },
+        {
+          "index": 62,
+          "name": "openart-0911abbc332748f78392c47fdf3c78e1_raw",
+          "mime": "image/jpeg",
+          "bytes": 192557
+        },
+        {
+          "index": 63,
+          "name": "openart-7281be240afd4e08a4f265519bf6e659_raw",
+          "mime": "image/jpeg",
+          "bytes": 327483
+        },
+        {
+          "index": 64,
+          "name": "openart-7800c681ec3f4f619d3d0ff155ab37d0_raw",
+          "mime": "image/jpeg",
+          "bytes": 176104
+        },
+        {
+          "index": 65,
+          "name": "openart-aafd2571297a4cf6a0a7912bdd5b9b2e_raw",
+          "mime": "image/jpeg",
+          "bytes": 275976
+        },
+        {
+          "index": 66,
+          "name": "openart-d27ae2404acb42e2984112ce020fb26d_raw",
+          "mime": "image/jpeg",
+          "bytes": 201480
+        },
+        {
+          "index": 67,
+          "name": "openart-de7b896ebe404a71b31b811fdfeea923_raw",
+          "mime": "image/jpeg",
+          "bytes": 181122
+        },
+        {
+          "index": 68,
+          "name": "openart-e0a3fbc210494c8389b40ace2afc7304_raw",
+          "mime": "image/jpeg",
+          "bytes": 171503
+        },
+        {
+          "index": 69,
+          "name": "openart-e29eee49b8f4478497b04da0e7cd5349_raw",
+          "mime": "image/jpeg",
+          "bytes": 333458
+        },
+        {
+          "index": 70,
+          "name": "openart-image_94k2AHNV_1720407832350_raw",
+          "mime": "image/jpeg",
+          "bytes": 162718
+        },
+        {
+          "index": 71,
+          "name": "openart-image_BO_Wb4eV_1720406804905_raw",
+          "mime": "image/jpeg",
+          "bytes": 173181
+        },
+        {
+          "index": 72,
+          "name": "openart-image_etQaHXvB_1720407570378_raw",
+          "mime": "image/jpeg",
+          "bytes": 204707
+        },
+        {
+          "index": 73,
+          "name": "openart-image_FwX3W8mY_1720407381602_raw",
+          "mime": "image/jpeg",
+          "bytes": 299801
+        },
+        {
+          "index": 74,
+          "name": "openart-image_m4E81UYu_1720408534976_raw",
+          "mime": "image/jpeg",
+          "bytes": 110275
+        },
+        {
+          "index": 75,
+          "name": "openart-image_MKgYgQWA_1720407430225_raw",
+          "mime": "image/jpeg",
+          "bytes": 289641
+        },
+        {
+          "index": 76,
+          "name": "openart-image_mxsGrgWc_1720409135026_raw",
+          "mime": "image/jpeg",
+          "bytes": 227329
+        },
+        {
+          "index": 77,
+          "name": "openart-image_WsK2u5_k_1720407269352_raw",
+          "mime": "image/jpeg",
+          "bytes": 155895
+        },
+        {
+          "index": 78,
+          "name": "openart-image_y0z4w6mF_1720407510777_raw",
+          "mime": "image/jpeg",
+          "bytes": 195871
+        },
+        {
+          "index": 79,
+          "name": "Atlas_c.005",
+          "mime": "image/png",
+          "bytes": 155106
+        },
+        {
+          "index": 80,
+          "name": "Color",
+          "mime": "image/jpeg",
+          "bytes": 16449
+        },
+        {
+          "index": 81,
+          "name": "Trees",
+          "mime": "image/png",
+          "bytes": 16806642
+        },
+        {
+          "index": 82,
+          "name": "cia_festival",
+          "mime": "image/jpeg",
+          "bytes": 110596
+        },
+        {
+          "index": 83,
+          "name": "02",
+          "mime": "image/jpeg",
+          "bytes": 451689
+        },
+        {
+          "index": 84,
+          "name": "frames3",
+          "mime": "image/jpeg",
+          "bytes": 437883
+        },
+        {
+          "index": 85,
+          "name": "04",
+          "mime": "image/jpeg",
+          "bytes": 626006
+        },
+        {
+          "index": 86,
+          "name": "01",
+          "mime": "image/jpeg",
+          "bytes": 430461
+        },
+        {
+          "index": 87,
+          "name": "cia_festival_l",
+          "mime": "image/jpeg",
+          "bytes": 32025
+        },
+        {
+          "index": 88,
+          "name": "cia_festival_R",
+          "mime": "image/jpeg",
+          "bytes": 20519
+        },
+        {
+          "index": 89,
+          "name": "Rock",
+          "mime": "image/png",
+          "bytes": 1824919
+        },
+        {
+          "index": 90,
+          "name": "referencia_logo_xepa",
+          "mime": "image/png",
+          "bytes": 3526
+        },
+        {
+          "index": 91,
+          "name": "tijolo_preto_base",
+          "mime": "image/png",
+          "bytes": 3771605
+        },
+        {
+          "index": 92,
+          "name": "cube0liso",
+          "mime": "image/png",
+          "bytes": 2664
+        },
+        {
+          "index": 93,
+          "name": "cube1X",
+          "mime": "image/png",
+          "bytes": 3564
+        },
+        {
+          "index": 94,
+          "name": "cube2E",
+          "mime": "image/png",
+          "bytes": 5980
+        },
+        {
+          "index": 95,
+          "name": "cube3P",
+          "mime": "image/png",
+          "bytes": 4124
+        },
+        {
+          "index": 96,
+          "name": "cube4A",
+          "mime": "image/png",
+          "bytes": 8932
+        },
+        {
+          "index": 97,
+          "name": "Susano",
+          "mime": "image/jpeg",
+          "bytes": 31870
+        },
+        {
+          "index": 98,
+          "name": "itl",
+          "mime": "image/jpeg",
+          "bytes": 40947
+        },
+        {
+          "index": 99,
+          "name": "pedroFaces_A-UV",
+          "mime": "image/png",
+          "bytes": 307264
+        },
+        {
+          "index": 100,
+          "name": "pedroFaces_B-UV",
+          "mime": "image/png",
+          "bytes": 290088
+        },
+        {
+          "index": 101,
+          "name": "pedroFaces_C-UV",
+          "mime": "image/png",
+          "bytes": 304528
+        },
+        {
+          "index": 102,
+          "name": "pedroFaces_D-UV",
+          "mime": "image/png",
+          "bytes": 320404
+        },
+        {
+          "index": 103,
+          "name": "V6_Atlas_BAKED.004",
+          "mime": "image/png",
+          "bytes": 5671406
+        },
+        {
+          "index": 104,
+          "name": "V6_Atlas_BAKED.006",
+          "mime": "image/png",
+          "bytes": 5812884
+        },
+        {
+          "index": 105,
+          "name": "V6_Atlas_BAKED.008",
+          "mime": "image/png",
+          "bytes": 6425495
+        },
+        {
+          "index": 106,
+          "name": "porta-amanda-illustrash",
+          "mime": "image/png",
+          "bytes": 39516
+        },
+        {
+          "index": 107,
+          "name": "porta-leobons-2",
+          "mime": "image/png",
+          "bytes": 41392
+        },
+        {
+          "index": 108,
+          "name": "porta-bea-v2",
+          "mime": "image/png",
+          "bytes": 207620
+        },
+        {
+          "index": 109,
+          "name": "porta-vivi-v2",
+          "mime": "image/png",
+          "bytes": 53532
+        },
+        {
+          "index": 110,
+          "name": "porta-cechk",
+          "mime": "image/png",
+          "bytes": 114960
+        },
+        {
+          "index": 111,
+          "name": "porta-will-objectos",
+          "mime": "image/png",
+          "bytes": 49780
+        },
+        {
+          "index": 112,
+          "name": "porta-raaf",
+          "mime": "image/png",
+          "bytes": 38648
+        },
+        {
+          "index": 113,
+          "name": "porta-lumanzin",
+          "mime": "image/png",
+          "bytes": 136372
+        },
+        {
+          "index": 114,
+          "name": "porta-paste-in-place-b",
+          "mime": "image/png",
+          "bytes": 46892
+        },
+        {
+          "index": 115,
+          "name": "porta-rafaSpif",
+          "mime": "image/png",
+          "bytes": 156728
+        },
+        {
+          "index": 116,
+          "name": "Atlas_t",
+          "mime": "image/jpeg",
+          "bytes": 109638
+        },
+        {
+          "index": 117,
+          "name": "tela_controle",
+          "mime": "image/png",
+          "bytes": 14659
+        },
+        {
+          "index": 118,
+          "name": "piso_omnicloud_v327",
+          "mime": "image/png",
+          "bytes": 80520
+        },
+        {
+          "index": 119,
+          "name": "tela_rack_r02",
+          "mime": "image/png",
+          "bytes": 6520
+        },
+        {
+          "index": 120,
+          "name": "only-starz-v1",
+          "mime": "image/jpeg",
+          "bytes": 39636
+        },
+        {
+          "index": 121,
+          "name": "skyline_fornecido",
+          "mime": "image/jpeg",
+          "bytes": 91914
+        },
+        {
+          "index": 122,
+          "name": "XEPA_Fest_Tron_Grid",
+          "mime": "image/png",
+          "bytes": 1243
+        },
+        {
+          "index": 123,
+          "name": "XEPA_Fest_Lane_Cyan",
+          "mime": "image/png",
+          "bytes": 832
+        },
+        {
+          "index": 124,
+          "name": "XEPA_Fest_Lane_Orange",
+          "mime": "image/png",
+          "bytes": 831
+        },
+        {
+          "index": 125,
+          "name": "XEPA_Fest_SoftGrid",
+          "mime": "image/png",
+          "bytes": 1244
+        },
+        {
+          "index": 126,
+          "name": "XEPA_Fest_PlatformDeck",
+          "mime": "image/png",
+          "bytes": 1322
+        },
+        {
+          "index": 127,
+          "name": "XEPA_Fest_Lane_Cyan2",
+          "mime": "image/png",
+          "bytes": 831
+        },
+        {
+          "index": 128,
+          "name": "XEPA_Fest_Lane_Orange2",
+          "mime": "image/png",
+          "bytes": 831
+        },
+        {
+          "index": 129,
+          "name": "XEPA_Fest_DarkGrid2",
+          "mime": "image/png",
+          "bytes": 1261
+        },
+        {
+          "index": 130,
+          "name": "XEPA_Fest_LaneC2",
+          "mime": "image/png",
+          "bytes": 835
+        },
+        {
+          "index": 131,
+          "name": "XEPA_Fest_LaneO2",
+          "mime": "image/png",
+          "bytes": 836
+        },
+        {
+          "index": 132,
+          "name": "XEPA_Fest_GridDark",
+          "mime": "image/png",
+          "bytes": 997
+        },
+        {
+          "index": 133,
+          "name": "XEPA_Fest_LaneCyan2",
+          "mime": "image/png",
+          "bytes": 609
+        },
+        {
+          "index": 134,
+          "name": "XEPA_Fest_LaneOrange2",
+          "mime": "image/png",
+          "bytes": 610
+        },
+        {
+          "index": 135,
+          "name": "arroway.de_concrete+01_d100",
+          "mime": "image/jpeg",
+          "bytes": 330688
+        },
+        {
+          "index": 136,
+          "name": "glass_dark",
+          "mime": "image/png",
+          "bytes": 87832
+        },
+        {
+          "index": 137,
+          "name": "glass1",
+          "mime": "image/png",
+          "bytes": 561480
+        },
+        {
+          "index": 138,
+          "name": "neon rosa",
+          "mime": "image/jpeg",
+          "bytes": 52316
+        }
+      ],
+      "imageBytes": 81596616,
+      "unusedImages": [],
+      "animations": [
+        {
+          "name": "Dados_em_movimento_v3",
+          "samplers": 672
+        },
+        {
+          "name": "Xepa Gallery | Cubo XEPA",
+          "samplers": 1
+        }
+      ],
+      "extensions": [
+        "KHR_materials_transmission",
+        "KHR_materials_emissive_strength",
+        "KHR_materials_specular",
+        "KHR_materials_ior",
+        "KHR_materials_unlit",
+        "KHR_texture_transform",
+        "MOZ_hubs_components"
+      ],
+      "skins": 0
+    },
+    {
+      "path": "docs/insumos/xepa-gallery-restaurada.glb",
+      "bytes": 91007532,
+      "binBytes": 89657728,
+      "meshes": 1018,
+      "primitives": 1185,
+      "triangles": 616559,
+      "skippedModes": 0,
+      "materials": 303,
+      "images": [
+        {
+          "index": 0,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 610864
+        },
+        {
+          "index": 1,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 620536
+        },
+        {
+          "index": 2,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 592658
+        },
+        {
+          "index": 3,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 655027
+        },
+        {
+          "index": 4,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 629982
+        },
+        {
+          "index": 5,
+          "name": "Neon_01",
+          "mime": "image/jpeg",
+          "bytes": 634397
+        },
+        {
+          "index": 6,
+          "name": "Atlas_c.007",
+          "mime": "image/png",
+          "bytes": 336671
+        },
+        {
+          "index": 7,
+          "name": "V10_Atlas_Objectos_legendas",
+          "mime": "image/png",
+          "bytes": 1360502
+        },
+        {
+          "index": 8,
+          "name": "piso_grafite_neutro",
+          "mime": "image/png",
+          "bytes": 866777
+        },
+        {
+          "index": 9,
+          "name": "neon rosa",
+          "mime": "image/jpeg",
+          "bytes": 52316
+        },
+        {
+          "index": 10,
+          "name": "neon ciano",
+          "mime": "image/jpeg",
+          "bytes": 132392
+        },
+        {
+          "index": 11,
+          "name": "ConcreteSmooth_Normal_low",
+          "mime": "image/jpeg",
+          "bytes": 277680
+        },
+        {
+          "index": 12,
+          "name": "ConcreteSmooth_BaseColor_low",
+          "mime": "image/jpeg",
+          "bytes": 105400
+        },
+        {
+          "index": 13,
+          "name": "arroway",
+          "mime": "image/jpeg",
+          "bytes": 42939
+        },
+        {
+          "index": 14,
+          "name": "concreto escuro",
+          "mime": "image/jpeg",
+          "bytes": 222576
+        },
+        {
+          "index": 15,
+          "name": "concreto escuro",
+          "mime": "image/png",
+          "bytes": 447027
+        },
+        {
+          "index": 16,
+          "name": "banner-fome-de-criar4",
+          "mime": "image/png",
+          "bytes": 169140
+        },
+        {
+          "index": 17,
+          "name": "glass_normal_inverted",
+          "mime": "image/jpeg",
+          "bytes": 34060
+        },
+        {
+          "index": 18,
+          "name": "glass1",
+          "mime": "image/png",
+          "bytes": 561480
+        },
+        {
+          "index": 19,
+          "name": "concrete+normal+V2",
+          "mime": "image/jpeg",
+          "bytes": 308188
+        },
+        {
+          "index": 20,
+          "name": "arroway",
+          "mime": "image/jpeg",
+          "bytes": 330688
+        },
+        {
+          "index": 21,
+          "name": "Plane_t",
+          "mime": "image/jpeg",
+          "bytes": 556200
+        },
+        {
+          "index": 22,
+          "name": "Floor_neon_1",
+          "mime": "image/jpeg",
+          "bytes": 1913538
+        },
+        {
+          "index": 23,
+          "name": "9dbd46abbcc932c413d661451942c369",
+          "mime": "image/jpeg",
+          "bytes": 5126
+        },
+        {
+          "index": 24,
+          "name": "Metal_Bump.jpg",
+          "mime": "image/jpeg",
+          "bytes": 2120468
+        },
+        {
+          "index": 25,
+          "name": "CAMINHOS_cianorte_stories",
+          "mime": "image/jpeg",
+          "bytes": 348886
+        },
+        {
+          "index": 26,
+          "name": "Gemini_Generated_Image_1y7dhl1y7dhl1y7d",
+          "mime": "image/jpeg",
+          "bytes": 453372
+        },
+        {
+          "index": 27,
+          "name": "Gemini_Generated_Image_4on7py4on7py4on7",
+          "mime": "image/jpeg",
+          "bytes": 434611
+        },
+        {
+          "index": 28,
+          "name": "Gemini_Generated_Image_7b11h07b11h07b11",
+          "mime": "image/jpeg",
+          "bytes": 285902
+        },
+        {
+          "index": 29,
+          "name": "Gemini_Generated_Image_9yecr59yecr59yec",
+          "mime": "image/jpeg",
+          "bytes": 623068
+        },
+        {
+          "index": 30,
+          "name": "Gemini_Generated_Image_7434vq7434vq7434",
+          "mime": "image/jpeg",
+          "bytes": 716508
+        },
+        {
+          "index": 31,
+          "name": "Gemini_Generated_Image_7832qz7832qz7832",
+          "mime": "image/jpeg",
+          "bytes": 411309
+        },
+        {
+          "index": 32,
+          "name": "Gemini_Generated_Image_anf3kxanf3kxanf3",
+          "mime": "image/jpeg",
+          "bytes": 449273
+        },
+        {
+          "index": 33,
+          "name": "Gemini_Generated_Image_cpny6scpny6scpny",
+          "mime": "image/jpeg",
+          "bytes": 358962
+        },
+        {
+          "index": 34,
+          "name": "Gemini_Generated_Image_doaxx4doaxx4doax",
+          "mime": "image/jpeg",
+          "bytes": 717851
+        },
+        {
+          "index": 35,
+          "name": "Gemini_Generated_Image_e4erkse4erkse4er",
+          "mime": "image/jpeg",
+          "bytes": 335007
+        },
+        {
+          "index": 36,
+          "name": "Gemini_Generated_Image_f2x56vf2x56vf2x5",
+          "mime": "image/jpeg",
+          "bytes": 235616
+        },
+        {
+          "index": 37,
+          "name": "Gemini_Generated_Image_ju6z8rju6z8rju6z",
+          "mime": "image/jpeg",
+          "bytes": 390818
+        },
+        {
+          "index": 38,
+          "name": "Gemini_Generated_Image_mgmox2mgmox2mgmo",
+          "mime": "image/jpeg",
+          "bytes": 414611
+        },
+        {
+          "index": 39,
+          "name": "Gemini_Generated_Image_w2o97lw2o97lw2o9",
+          "mime": "image/jpeg",
+          "bytes": 281105
+        },
+        {
+          "index": 40,
+          "name": "Gemini_Generated_Image_1vkpmm1vkpmm1vkp",
+          "mime": "image/jpeg",
+          "bytes": 601365
+        },
+        {
+          "index": 41,
+          "name": "Gemini_Generated_Image_2u1fwi2u1fwi2u1f",
+          "mime": "image/jpeg",
+          "bytes": 317769
+        },
+        {
+          "index": 42,
+          "name": "Gemini_Generated_Image_3qfalc3qfalc3qfa",
+          "mime": "image/jpeg",
+          "bytes": 793291
+        },
+        {
+          "index": 43,
+          "name": "Gemini_Generated_Image_7ecvcx7ecvcx7ecv",
+          "mime": "image/jpeg",
+          "bytes": 461951
+        },
+        {
+          "index": 44,
+          "name": "Gemini_Generated_Image_aav0tqaav0tqaav0",
+          "mime": "image/jpeg",
+          "bytes": 275061
+        },
+        {
+          "index": 45,
+          "name": "Gemini_Generated_Image_ckgyhnckgyhnckgy",
+          "mime": "image/jpeg",
+          "bytes": 898460
+        },
+        {
+          "index": 46,
+          "name": "Gemini_Generated_Image_dz9pxudz9pxudz9p",
+          "mime": "image/jpeg",
+          "bytes": 540566
+        },
+        {
+          "index": 47,
+          "name": "Gemini_Generated_Image_elaxuaelaxuaelax",
+          "mime": "image/jpeg",
+          "bytes": 604240
+        },
+        {
+          "index": 48,
+          "name": "Gemini_Generated_Image_ggegpnggegpnggeg",
+          "mime": "image/jpeg",
+          "bytes": 540879
+        },
+        {
+          "index": 49,
+          "name": "Gemini_Generated_Image_hbo871hbo871hbo8",
+          "mime": "image/jpeg",
+          "bytes": 454306
+        },
+        {
+          "index": 50,
+          "name": "Gemini_Generated_Image_i32kcmi32kcmi32k",
+          "mime": "image/jpeg",
+          "bytes": 777996
+        },
+        {
+          "index": 51,
+          "name": "Gemini_Generated_Image_ionn97ionn97ionn",
+          "mime": "image/jpeg",
+          "bytes": 681167
+        },
+        {
+          "index": 52,
+          "name": "Gemini_Generated_Image_jmmxkojmmxkojmmx",
+          "mime": "image/jpeg",
+          "bytes": 549672
+        },
+        {
+          "index": 53,
+          "name": "Gemini_Generated_Image_jyk8hijyk8hijyk8",
+          "mime": "image/jpeg",
+          "bytes": 702190
+        },
+        {
+          "index": 54,
+          "name": "Gemini_Generated_Image_m1hhpem1hhpem1hh",
+          "mime": "image/jpeg",
+          "bytes": 427888
+        },
+        {
+          "index": 55,
+          "name": "Gemini_Generated_Image_qc2ztzqc2ztzqc2z",
+          "mime": "image/jpeg",
+          "bytes": 721084
+        },
+        {
+          "index": 56,
+          "name": "Gemini_Generated_Image_siqqjpsiqqjpsiqq",
+          "mime": "image/jpeg",
+          "bytes": 441525
+        },
+        {
+          "index": 57,
+          "name": "Gemini_Generated_Image_v80ydev80ydev80y",
+          "mime": "image/jpeg",
+          "bytes": 566271
+        },
+        {
+          "index": 58,
+          "name": "Gemini_Generated_Image_x82vsox82vsox82v",
+          "mime": "image/jpeg",
+          "bytes": 577976
+        },
+        {
+          "index": 59,
+          "name": "openart-8a1fa2197cea4a2b9fc0f53fb91b8d6e_raw",
+          "mime": "image/jpeg",
+          "bytes": 280721
+        },
+        {
+          "index": 60,
+          "name": "openart-163ba94746894ad6ac2a0772cadd49d5_raw",
+          "mime": "image/jpeg",
+          "bytes": 362186
+        },
+        {
+          "index": 61,
+          "name": "openart-194f45fa3cc141f4a0a7c97c70b2cfba_raw",
+          "mime": "image/jpeg",
+          "bytes": 106919
+        },
+        {
+          "index": 62,
+          "name": "openart-0911abbc332748f78392c47fdf3c78e1_raw",
+          "mime": "image/jpeg",
+          "bytes": 192557
+        },
+        {
+          "index": 63,
+          "name": "openart-7281be240afd4e08a4f265519bf6e659_raw",
+          "mime": "image/jpeg",
+          "bytes": 327483
+        },
+        {
+          "index": 64,
+          "name": "openart-7800c681ec3f4f619d3d0ff155ab37d0_raw",
+          "mime": "image/jpeg",
+          "bytes": 176104
+        },
+        {
+          "index": 65,
+          "name": "openart-aafd2571297a4cf6a0a7912bdd5b9b2e_raw",
+          "mime": "image/jpeg",
+          "bytes": 275976
+        },
+        {
+          "index": 66,
+          "name": "openart-d27ae2404acb42e2984112ce020fb26d_raw",
+          "mime": "image/jpeg",
+          "bytes": 201480
+        },
+        {
+          "index": 67,
+          "name": "openart-de7b896ebe404a71b31b811fdfeea923_raw",
+          "mime": "image/jpeg",
+          "bytes": 181122
+        },
+        {
+          "index": 68,
+          "name": "openart-e0a3fbc210494c8389b40ace2afc7304_raw",
+          "mime": "image/jpeg",
+          "bytes": 171503
+        },
+        {
+          "index": 69,
+          "name": "openart-e29eee49b8f4478497b04da0e7cd5349_raw",
+          "mime": "image/jpeg",
+          "bytes": 333458
+        },
+        {
+          "index": 70,
+          "name": "openart-image_94k2AHNV_1720407832350_raw",
+          "mime": "image/jpeg",
+          "bytes": 162718
+        },
+        {
+          "index": 71,
+          "name": "openart-image_BO_Wb4eV_1720406804905_raw",
+          "mime": "image/jpeg",
+          "bytes": 173181
+        },
+        {
+          "index": 72,
+          "name": "openart-image_etQaHXvB_1720407570378_raw",
+          "mime": "image/jpeg",
+          "bytes": 204707
+        },
+        {
+          "index": 73,
+          "name": "openart-image_FwX3W8mY_1720407381602_raw",
+          "mime": "image/jpeg",
+          "bytes": 299801
+        },
+        {
+          "index": 74,
+          "name": "openart-image_m4E81UYu_1720408534976_raw",
+          "mime": "image/jpeg",
+          "bytes": 110275
+        },
+        {
+          "index": 75,
+          "name": "openart-image_MKgYgQWA_1720407430225_raw",
+          "mime": "image/jpeg",
+          "bytes": 289641
+        },
+        {
+          "index": 76,
+          "name": "openart-image_mxsGrgWc_1720409135026_raw",
+          "mime": "image/jpeg",
+          "bytes": 227329
+        },
+        {
+          "index": 77,
+          "name": "openart-image_WsK2u5_k_1720407269352_raw",
+          "mime": "image/jpeg",
+          "bytes": 155895
+        },
+        {
+          "index": 78,
+          "name": "openart-image_y0z4w6mF_1720407510777_raw",
+          "mime": "image/jpeg",
+          "bytes": 195871
+        },
+        {
+          "index": 79,
+          "name": "Atlas_c.005",
+          "mime": "image/png",
+          "bytes": 155106
+        },
+        {
+          "index": 80,
+          "name": "Color",
+          "mime": "image/jpeg",
+          "bytes": 16449
+        },
+        {
+          "index": 81,
+          "name": "cia_festival",
+          "mime": "image/jpeg",
+          "bytes": 110596
+        },
+        {
+          "index": 82,
+          "name": "02",
+          "mime": "image/jpeg",
+          "bytes": 451689
+        },
+        {
+          "index": 83,
+          "name": "frames3",
+          "mime": "image/jpeg",
+          "bytes": 437883
+        },
+        {
+          "index": 84,
+          "name": "04",
+          "mime": "image/jpeg",
+          "bytes": 626006
+        },
+        {
+          "index": 85,
+          "name": "01",
+          "mime": "image/jpeg",
+          "bytes": 430461
+        },
+        {
+          "index": 86,
+          "name": "cia_festival_l",
+          "mime": "image/jpeg",
+          "bytes": 32025
+        },
+        {
+          "index": 87,
+          "name": "cia_festival_R",
+          "mime": "image/jpeg",
+          "bytes": 20519
+        },
+        {
+          "index": 88,
+          "name": "Rock",
+          "mime": "image/png",
+          "bytes": 1824919
+        },
+        {
+          "index": 89,
+          "name": "referencia_logo_xepa",
+          "mime": "image/png",
+          "bytes": 3526
+        },
+        {
+          "index": 90,
+          "name": "tijolo_preto_base",
+          "mime": "image/png",
+          "bytes": 3771605
+        },
+        {
+          "index": 91,
+          "name": "cube0liso",
+          "mime": "image/png",
+          "bytes": 2664
+        },
+        {
+          "index": 92,
+          "name": "cube1X",
+          "mime": "image/png",
+          "bytes": 3564
+        },
+        {
+          "index": 93,
+          "name": "cube2E",
+          "mime": "image/png",
+          "bytes": 5980
+        },
+        {
+          "index": 94,
+          "name": "cube3P",
+          "mime": "image/png",
+          "bytes": 4124
+        },
+        {
+          "index": 95,
+          "name": "cube4A",
+          "mime": "image/png",
+          "bytes": 8932
+        },
+        {
+          "index": 96,
+          "name": "Susano",
+          "mime": "image/jpeg",
+          "bytes": 31870
+        },
+        {
+          "index": 97,
+          "name": "itl",
+          "mime": "image/jpeg",
+          "bytes": 40947
+        },
+        {
+          "index": 98,
+          "name": "pedroFaces_A-UV",
+          "mime": "image/png",
+          "bytes": 307264
+        },
+        {
+          "index": 99,
+          "name": "pedroFaces_B-UV",
+          "mime": "image/png",
+          "bytes": 290088
+        },
+        {
+          "index": 100,
+          "name": "pedroFaces_C-UV",
+          "mime": "image/png",
+          "bytes": 304528
+        },
+        {
+          "index": 101,
+          "name": "pedroFaces_D-UV",
+          "mime": "image/png",
+          "bytes": 320404
+        },
+        {
+          "index": 102,
+          "name": "V6_Atlas_BAKED.004",
+          "mime": "image/png",
+          "bytes": 5671406
+        },
+        {
+          "index": 103,
+          "name": "V6_Atlas_BAKED.006",
+          "mime": "image/png",
+          "bytes": 5812884
+        },
+        {
+          "index": 104,
+          "name": "V6_Atlas_BAKED.008",
+          "mime": "image/png",
+          "bytes": 6425495
+        },
+        {
+          "index": 105,
+          "name": "porta-amanda-illustrash",
+          "mime": "image/png",
+          "bytes": 39516
+        },
+        {
+          "index": 106,
+          "name": "porta-leobons-2",
+          "mime": "image/png",
+          "bytes": 41392
+        },
+        {
+          "index": 107,
+          "name": "porta-bea-v2",
+          "mime": "image/png",
+          "bytes": 207620
+        },
+        {
+          "index": 108,
+          "name": "porta-vivi-v2",
+          "mime": "image/png",
+          "bytes": 53532
+        },
+        {
+          "index": 109,
+          "name": "porta-cechk",
+          "mime": "image/png",
+          "bytes": 114960
+        },
+        {
+          "index": 110,
+          "name": "porta-will-objectos",
+          "mime": "image/png",
+          "bytes": 49780
+        },
+        {
+          "index": 111,
+          "name": "porta-raaf",
+          "mime": "image/png",
+          "bytes": 38648
+        },
+        {
+          "index": 112,
+          "name": "porta-lumanzin",
+          "mime": "image/png",
+          "bytes": 136372
+        },
+        {
+          "index": 113,
+          "name": "porta-paste-in-place-b",
+          "mime": "image/png",
+          "bytes": 46892
+        },
+        {
+          "index": 114,
+          "name": "porta-rafaSpif",
+          "mime": "image/png",
+          "bytes": 156728
+        },
+        {
+          "index": 115,
+          "name": "Atlas_t",
+          "mime": "image/jpeg",
+          "bytes": 109638
+        },
+        {
+          "index": 116,
+          "name": "tela_controle",
+          "mime": "image/png",
+          "bytes": 14659
+        },
+        {
+          "index": 117,
+          "name": "piso_omnicloud_v327",
+          "mime": "image/png",
+          "bytes": 80520
+        },
+        {
+          "index": 118,
+          "name": "tela_rack_r02",
+          "mime": "image/png",
+          "bytes": 6520
+        },
+        {
+          "index": 119,
+          "name": "XEPA_Fest_SoftGrid",
+          "mime": "image/png",
+          "bytes": 1244
+        },
+        {
+          "index": 120,
+          "name": "XEPA_Fest_Lane_Cyan2",
+          "mime": "image/png",
+          "bytes": 831
+        },
+        {
+          "index": 121,
+          "name": "XEPA_Fest_Lane_Orange2",
+          "mime": "image/png",
+          "bytes": 831
+        },
+        {
+          "index": 122,
+          "name": "XEPA_Fest_GridDark",
+          "mime": "image/png",
+          "bytes": 997
+        },
+        {
+          "index": 123,
+          "name": "XEPA_Fest_LaneCyan2",
+          "mime": "image/png",
+          "bytes": 609
+        },
+        {
+          "index": 124,
+          "name": "XEPA_Fest_LaneOrange2",
+          "mime": "image/png",
+          "bytes": 610
+        },
+        {
+          "index": 125,
+          "name": "neon rosa",
+          "mime": "image/jpeg",
+          "bytes": 52316
+        },
+        {
+          "index": 126,
+          "name": "neon ciano",
+          "mime": "image/jpeg",
+          "bytes": 132392
+        },
+        {
+          "index": 127,
+          "name": "arroway.de_concrete+01_d100",
+          "mime": "image/jpeg",
+          "bytes": 330688
+        },
+        {
+          "index": 128,
+          "name": "glass_dark",
+          "mime": "image/png",
+          "bytes": 87832
+        },
+        {
+          "index": 129,
+          "name": "glass1",
+          "mime": "image/png",
+          "bytes": 561480
+        },
+        {
+          "index": 130,
+          "name": "neon rosa",
+          "mime": "image/jpeg",
+          "bytes": 52316
+        }
+      ],
+      "imageBytes": 64835972,
+      "unusedImages": [],
+      "animations": [
+        {
+          "name": "Dados_em_movimento_v3",
+          "samplers": 672
+        },
+        {
+          "name": "Xepa Gallery | Cubo XEPA",
+          "samplers": 1
+        }
+      ],
+      "extensions": [
+        "KHR_materials_transmission",
+        "KHR_materials_emissive_strength",
+        "KHR_materials_specular",
+        "KHR_materials_ior",
+        "KHR_materials_unlit",
+        "KHR_texture_transform",
+        "MOZ_hubs_components"
+      ],
+      "skins": 0
+    },
+    {
+      "path": "docs/insumos/rack-iluminacao-v1.glb",
+      "bytes": 6676004,
+      "binBytes": 6610692,
+      "meshes": 30,
+      "primitives": 71,
+      "triangles": 100993,
+      "skippedModes": 0,
+      "materials": 20,
+      "images": [],
+      "imageBytes": 0,
+      "unusedImages": [],
+      "animations": [],
+      "extensions": [
+        "KHR_materials_transmission",
+        "KHR_materials_emissive_strength",
+        "KHR_materials_specular",
+        "KHR_materials_ior",
+        "KHR_materials_unlit",
+        "KHR_texture_transform"
+      ],
+      "skins": 0
+    },
+    {
+      "path": "services/hubs/src/assets/models/DefaultAvatar.glb",
+      "bytes": 829504,
+      "binBytes": 792812,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 184,
+      "skippedModes": 0,
+      "materials": 1,
+      "images": [],
+      "imageBytes": 0,
+      "unusedImages": [],
+      "animations": [
+        {
+          "name": "idle_eyes",
+          "samplers": 114
+        }
+      ],
+      "extensions": [
+        "MOZ_hubs_components"
+      ],
+      "skins": 1
+    },
+    {
+      "path": "services/hubs/src/assets/models/xepa-nexo.glb",
+      "bytes": 531904,
+      "binBytes": 400128,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 1548,
+      "skippedModes": 0,
+      "materials": 1,
+      "images": [
+        {
+          "index": 0,
+          "name": "Atlas Nexo",
+          "mime": "image/png",
+          "bytes": 5667
+        }
+      ],
+      "imageBytes": 5667,
+      "unusedImages": [],
+      "animations": [
+        {
+          "name": "Xepa_Crouch",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_CrouchWalk",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Idle",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Interact",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Jump",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Run",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_SitGround",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Walk",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Wave",
+          "samplers": 66
+        }
+      ],
+      "extensions": [],
+      "skins": 1
+    },
+    {
+      "path": "services/hubs/src/assets/models/xepa-rota.glb",
+      "bytes": 531092,
+      "binBytes": 399316,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 1548,
+      "skippedModes": 0,
+      "materials": 1,
+      "images": [
+        {
+          "index": 0,
+          "name": "Atlas Rota",
+          "mime": "image/png",
+          "bytes": 4854
+        }
+      ],
+      "imageBytes": 4854,
+      "unusedImages": [],
+      "animations": [
+        {
+          "name": "Xepa_Crouch",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_CrouchWalk",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Idle",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Interact",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Jump",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Run",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_SitGround",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Walk",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Wave",
+          "samplers": 66
+        }
+      ],
+      "extensions": [],
+      "skins": 1
+    },
+    {
+      "path": "services/hubs/src/assets/models/xepa-pulso.glb",
+      "bytes": 529580,
+      "binBytes": 397800,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 1548,
+      "skippedModes": 0,
+      "materials": 1,
+      "images": [
+        {
+          "index": 0,
+          "name": "Atlas Pulso",
+          "mime": "image/png",
+          "bytes": 3339
+        }
+      ],
+      "imageBytes": 3339,
+      "unusedImages": [],
+      "animations": [
+        {
+          "name": "Xepa_Crouch",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_CrouchWalk",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Idle",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Interact",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Jump",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Run",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_SitGround",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Walk",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Wave",
+          "samplers": 66
+        }
+      ],
+      "extensions": [],
+      "skins": 1
+    },
+    {
+      "path": "services/hubs/src/assets/models/xepa-faisca.glb",
+      "bytes": 529204,
+      "binBytes": 397388,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 1528,
+      "skippedModes": 0,
+      "materials": 1,
+      "images": [
+        {
+          "index": 0,
+          "name": "Atlas Fa\u00edsca",
+          "mime": "image/png",
+          "bytes": 5125
+        }
+      ],
+      "imageBytes": 5125,
+      "unusedImages": [],
+      "animations": [
+        {
+          "name": "Xepa_Crouch",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_CrouchWalk",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Idle",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Interact",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Jump",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Run",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_SitGround",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Walk",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Wave",
+          "samplers": 66
+        }
+      ],
+      "extensions": [],
+      "skins": 1
+    },
+    {
+      "path": "services/hubs/src/assets/models/XepaAvatar.glb",
+      "bytes": 528500,
+      "binBytes": 396696,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 1548,
+      "skippedModes": 0,
+      "materials": 1,
+      "images": [
+        {
+          "index": 0,
+          "name": "Atlas Xepa",
+          "mime": "image/png",
+          "bytes": 2236
+        }
+      ],
+      "imageBytes": 2236,
+      "unusedImages": [],
+      "animations": [
+        {
+          "name": "Xepa_Crouch",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_CrouchWalk",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Idle",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Interact",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Jump",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Run",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_SitGround",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Walk",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Wave",
+          "samplers": 66
+        }
+      ],
+      "extensions": [],
+      "skins": 1
+    },
+    {
+      "path": "services/hubs/public/xepa-avatar-walk.glb",
+      "bytes": 525204,
+      "binBytes": 393096,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 1548,
+      "skippedModes": 0,
+      "materials": 1,
+      "images": [
+        {
+          "index": 0,
+          "name": "Atlas Xepa",
+          "mime": "image/png",
+          "bytes": 2236
+        }
+      ],
+      "imageBytes": 2236,
+      "unusedImages": [],
+      "animations": [
+        {
+          "name": "Xepa_Crouch",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_CrouchWalk",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Idle",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Interact",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Jump",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Run",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_SitGround",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Walk",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Wave",
+          "samplers": 66
+        }
+      ],
+      "extensions": [],
+      "skins": 1
+    },
+    {
+      "path": "services/hubs/src/assets/models/xepa-neon.glb",
+      "bytes": 522712,
+      "binBytes": 390924,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 1468,
+      "skippedModes": 0,
+      "materials": 1,
+      "images": [
+        {
+          "index": 0,
+          "name": "Atlas Neon",
+          "mime": "image/png",
+          "bytes": 5263
+        }
+      ],
+      "imageBytes": 5263,
+      "unusedImages": [],
+      "animations": [
+        {
+          "name": "Xepa_Crouch",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_CrouchWalk",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Idle",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Interact",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Jump",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Run",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_SitGround",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Walk",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Wave",
+          "samplers": 66
+        }
+      ],
+      "extensions": [],
+      "skins": 1
+    },
+    {
+      "path": "services/hubs/src/assets/models/xepa-visor.glb",
+      "bytes": 522504,
+      "binBytes": 390724,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 1468,
+      "skippedModes": 0,
+      "materials": 1,
+      "images": [
+        {
+          "index": 0,
+          "name": "Atlas Visor",
+          "mime": "image/png",
+          "bytes": 5063
+        }
+      ],
+      "imageBytes": 5063,
+      "unusedImages": [],
+      "animations": [
+        {
+          "name": "Xepa_Crouch",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_CrouchWalk",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Idle",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Interact",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Jump",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Run",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_SitGround",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Walk",
+          "samplers": 66
+        },
+        {
+          "name": "Xepa_Wave",
+          "samplers": 66
+        }
+      ],
+      "extensions": [],
+      "skins": 1
+    },
+    {
+      "path": "services/hubs/src/assets/models/DrawingPen.glb",
+      "bytes": 369828,
+      "binBytes": 367076,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 336,
+      "skippedModes": 0,
+      "materials": 2,
+      "images": [
+        {
+          "index": 0,
+          "name": "",
+          "mime": "image/jpeg",
+          "bytes": 52059
+        },
+        {
+          "index": 1,
+          "name": "",
+          "mime": "image/jpeg",
+          "bytes": 34763
+        },
+        {
+          "index": 2,
+          "name": "",
+          "mime": "image/png",
+          "bytes": 105620
+        },
+        {
+          "index": 3,
+          "name": "",
+          "mime": "image/jpeg",
+          "bytes": 82052
+        },
+        {
+          "index": 4,
+          "name": "",
+          "mime": "image/jpeg",
+          "bytes": 75489
+        }
+      ],
+      "imageBytes": 349983,
+      "unusedImages": [],
+      "animations": [],
+      "extensions": [
+        "MOZ_alt_materials",
+        "KHR_materials_unlit",
+        "MOZ_hubs_components"
+      ],
+      "skins": 0
+    },
+    {
+      "path": "services/hubs/src/assets/xepa-skate/skate.glb",
+      "bytes": 56184,
+      "binBytes": 37548,
+      "meshes": 17,
+      "primitives": 23,
+      "triangles": 700,
+      "skippedModes": 0,
+      "materials": 6,
+      "images": [],
+      "imageBytes": 0,
+      "unusedImages": [],
+      "animations": [],
+      "extensions": [],
+      "skins": 0
+    },
+    {
+      "path": "services/hubs/src/assets/models/DuckyMesh.glb",
+      "bytes": 43536,
+      "binBytes": 40668,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 556,
+      "skippedModes": 0,
+      "materials": 2,
+      "images": [
+        {
+          "index": 0,
+          "name": "ao_met_rough_Ducky_Metalness_Ducky_Roughness",
+          "mime": "image/jpeg",
+          "bytes": 4651
+        },
+        {
+          "index": 1,
+          "name": "Ducky.jpg",
+          "mime": "image/jpeg",
+          "bytes": 13249
+        },
+        {
+          "index": 2,
+          "name": "DuckyMesh_image2.jpg",
+          "mime": "image/jpeg",
+          "bytes": 4162
+        }
+      ],
+      "imageBytes": 22062,
+      "unusedImages": [],
+      "animations": [],
+      "extensions": [
+        "MOZ_alt_materials",
+        "KHR_materials_unlit"
+      ],
+      "skins": 0
+    },
+    {
+      "path": "services/hubs/src/assets/models/spawn-point.glb",
+      "bytes": 28360,
+      "binBytes": 26560,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 280,
+      "skippedModes": 0,
+      "materials": 1,
+      "images": [
+        {
+          "index": 0,
+          "name": "icon_SpawnPoint.fbm/icon_spawnPoint_BaseColor.png",
+          "mime": "image/png",
+          "bytes": 13710
+        }
+      ],
+      "imageBytes": 13710,
+      "unusedImages": [],
+      "animations": [],
+      "extensions": [],
+      "skins": 0
+    },
+    {
+      "path": "services/hubs/src/assets/models/LoadingObject_Atom.glb",
+      "bytes": 26464,
+      "binBytes": 20012,
+      "meshes": 4,
+      "primitives": 4,
+      "triangles": 176,
+      "skippedModes": 0,
+      "materials": 1,
+      "images": [
+        {
+          "index": 0,
+          "name": "LoadingObject_Atom.fbmLoadingObjAtom_Emissive.png",
+          "mime": "image/png",
+          "bytes": 1666
+        },
+        {
+          "index": 1,
+          "name": "LoadingObject_Atom.fbmLoadingObjAtom_basecolor.png",
+          "mime": "image/png",
+          "bytes": 1748
+        },
+        {
+          "index": 2,
+          "name": "ao_met_rough_LoadingObjAtom_metallic_LoadingObjAtom_roughness",
+          "mime": "image/jpeg",
+          "bytes": 1684
+        }
+      ],
+      "imageBytes": 5098,
+      "unusedImages": [],
+      "animations": [
+        {
+          "name": "Loading",
+          "samplers": 4
+        }
+      ],
+      "extensions": [],
+      "skins": 0
+    },
+    {
+      "path": "services/hubs/src/assets/models/LoadingEnvironment.glb",
+      "bytes": 6440,
+      "binBytes": 3248,
+      "meshes": 2,
+      "primitives": 2,
+      "triangles": 140,
+      "skippedModes": 0,
+      "materials": 2,
+      "images": [],
+      "imageBytes": 0,
+      "unusedImages": [],
+      "animations": [],
+      "extensions": [
+        "HUBS_components",
+        "KHR_materials_unlit"
+      ],
+      "skins": 0
+    }
+  ],
+  "errors": []
+}
