@@ -18,12 +18,12 @@ Usar a mesma revisão do GLB, câmera, resolução, percurso e participantes. Ro
 
 ## Piloto no cliente local
 
-A versão aprovada da atmosfera está no commit `6127103f4` do repositório do cliente Hubs em `services/hubs`.
+A evolução aprovada está no commit `6127103f4` do cliente Hubs em `services/hubs` e é a atmosfera ativa da sala. Ela tinha ficado atrás de `?xepaFog`, então a sala sem esse parâmetro voltava ao fundo da cena publicada.
 
-- Controle com a URL da sala sem parâmetros do piloto.
-- Atmosfera com `?xepaFog&xepaProfile=advanced`.
-- Culling com `?xepaCull&xepaProfile=advanced`.
-- Atmosfera e culling com `?xepaFog&xepaCull&xepaProfile=advanced`.
+- Sala sem parâmetros: céu procedural e fog do perfil `advanced`.
+- Controle da cena original com `?xepaFog=0`.
+- Culling com `?xepaCull`. O culling continua opcional.
+- Perfil explícito com `?xepaProfile=basic`, `advanced` ou `desktop`.
 
 Os perfis fornecem início e fim do fog em metros. `basic` usa 120/700, `advanced` usa 165/800 e `desktop` usa 210/915. O perfil padrão do piloto é `advanced`. O culling usa a distância da câmera à caixa envolvente da malha. A malha sai da renderização a partir do fim do fog mais 8 m e volta no limiar do fog. A troca preserva o valor original das camadas de renderização.
 

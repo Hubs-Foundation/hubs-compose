@@ -1,0 +1,17 @@
+{
+  "url": "https://hubs.local:4000/jppNfDz/xepa-world",
+  "sha256": "7ce085ee458d6088eb9a67fcc7a2c115fa76786055b65cce80fcdd766d24e80e",
+  "scene": "mpVQPe6",
+  "previous_scene": "QGkzUWA",
+  "previous_model": "0609b464-9bb9-40b8-a4c0-8bac5c19108d",
+  "model": "2ec280fd-e70d-49a4-9433-99d1868b7594",
+  "hub": "jppNfDz",
+  "verificacao": {
+    "http": 200,
+    "sha256_confere": true,
+    "navmesh": true,
+    "lotes_com_iluminacao_assada": 4,
+    "avatar_entrou": true,
+    "percurso_metros": 8.04
+  }
+}

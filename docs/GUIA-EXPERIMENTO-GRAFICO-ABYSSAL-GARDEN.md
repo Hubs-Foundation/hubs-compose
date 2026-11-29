@@ -49,3 +49,29 @@ Após o reinício, a sala voltou a carregar. O Mutagen continuava desconectado d
 Na [sala Teste cidade com o experimento ativo](https://hubs.local:4000/jppNfDz/teste-cidade?abyssal-garden=1), o Playwright encontrou o painel e a parede `ORIG__CombinedMesh021` na cena publicada. A variante B aplicou o material PBR e intensidade 22. A variante C aplicou o gancho do shader. Os controles mudaram o material para vermelho e a intensidade para zero. Ao voltar para A, o cliente restaurou o material original e ocultou a luz experimental.
 
 Também entramos com um avatar temporário. A zona de navegação `character` permaneceu carregada e a referência à malha de navegação foi preservada ao alternar A/B/C. A primeira posição foi coletada durante a inicialização do avatar, então essa rodada não permite separar o deslocamento causado pelo spawn do movimento por teclado. Falta testar a travessia da porta e o bloqueio nas paredes com o avatar já posicionado na galeria.
+
+## Revisão das paredes e dos tetos da v21
+
+As malhas `ORIG__CombinedMesh.018` e `.024` misturavam paredes e tetos no mesmo material com transparência. O exportador `ambientes/assets/integracao_omnicloud_3_2_7/revisar_paredes_galeria.py` separa 52 triângulos de parede e 18 de teto por geometria. Os quatro triângulos de piso em `.018` mantiveram o material original. As duas paredes de concreto já opacas (`.021` e `.022`) mantiveram textura e relevo, com acabamento mais fosco. O concreto antes translúcido ganhou um normal map sutil reaproveitado da galeria. A comparação binária confirmou a navmesh e seus metadados originais.
+
+Os candidatos estão em `ambientes/assets/piloto_galeria_paredes`. Ambos têm paredes opacas. O teto translúcido usa apenas alpha blend, sem a transmissão do vidro original. O segundo candidato tem teto opaco. As capturas usam câmeras fixas e iluminação equivalente no Three.js. A cena publicada não foi trocada.
+
+O Edge com SwiftShader mediu 30 quadros por vista após seis de aquecimento, a 960 × 540, sincronizados com `gl.finish()`. Na vista da parede, o p95 foi 12,0 ms no original, 10,3 ms com teto translúcido e 14,5 ms com teto opaco. Na vista do teto, foi 17,4 ms, 21,0 ms e 11,7 ms, respectivamente. A separação de primitivas acrescentou seis draw calls em ambas as vistas. Como a rodada foi por software e houve variação entre execuções da referência, esses resultados não estabelecem um ganho de FPS nas paredes em Hubs. O teto opaco é o candidato prioritário para validação em sala. A variante translúcida fica disponível para comparar em GPU real antes de manter a transparência.
+
+### Aplicação na sala local
+
+A revisão opaca foi refeita a partir do GLB efetivamente servido pela sala `jppNfDz`, cujo SHA-256 coincidia com o registro da publicação. O modo `--opaque-only` preservou os buffers originais e acrescentou apenas os índices necessários para separar as superfícies. A comparação confirmou os mesmos triângulos e mudanças restritas às quatro malhas da galeria. A cena local passou de `7RbKFhi` para `ZHhtD3h`. O arquivo publicado retornou HTTP 200 e o SHA-256 correspondeu à exportação. O registro e o GLB anterior estão em `ambientes/assets/galeria_opaca_aplicada`.
+
+O Edge abriu a sala publicada e encontrou os quatro materiais novos de parede e teto com `transparent: false` e `transmission: 0` no cliente Hubs. O ganho de FPS em GPU real ainda não foi medido após a publicação.
+
+### Segunda revisão após o teste em desktop
+
+A revisão opaca ainda tinha `KHR_materials_transmission` no material `V6_Vidro_galerias`, usado no piso e em outro pano de vidro. No perfil controlado, desativar a transmissão quase dividiu por dois as chamadas de desenho e os triângulos processados. Restaurar o teto isoladamente, com a passagem extra ainda ativa, mudou pouco a mediana. A redução da resolução também não reduziu as chamadas de desenho. No Hubs com Three.js r141, o material físico com transmissão continuava presente mesmo após a primeira publicação.
+
+A nova revisão recupera a transparência e os parâmetros de cor do teto. O material compartilhado usa alpha blend, sem simular refração. As paredes continuam opacas. A comparação binária confirmou os mesmos buffers, triângulos e navmesh. A revisão `DCQxhny` substituiu `ZHhtD3h` na sala local `jppNfDz` e o SHA-256 servido conferiu.
+
+No Edge com aceleração D3D11 na GeForce GTX 650, a 1280 × 720 e com 30 quadros após 14 de aquecimento, o corredor passou de 346 para 177 chamadas de desenho e o p95 de 13,3 para 5,8 ms. Na vista do teto, foram 154 para 83 chamadas e 10,1 para 3,8 ms. Os tempos são do renderer isolado, sincronizado com `gl.finish()`. A confirmação de FPS durante o percurso no Hubs depende de uma nova rodada no desktop.
+
+### Obras e faixa da cobertura
+
+A revisão `S2XJHr3`, publicada em `jppNfDz`, fixa o mapeamento das 83 obras em um único canal UV, conferido com a exportação v13.1, e remove as oito faces que ficaram opacas no encontro com o teto. A captura da entrada de Illustrash mostra as obras individuais no fundo da sala. O Hubs carregou as 83 obras sem canais alternativos, as oito faces inferiores remanescentes da parede e zero materiais com transmissão ativa. A navmesh foi preservada e o SHA-256 servido correspondeu ao GLB exportado. A cena `DCQxhny` ficou disponível para reversão.

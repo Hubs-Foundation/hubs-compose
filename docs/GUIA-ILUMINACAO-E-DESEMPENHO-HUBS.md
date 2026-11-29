@@ -1,0 +1,22 @@
+# Guia de iluminação e desempenho no Hubs
+
+Comece pela menor mudança que melhora a leitura do ambiente na câmera de jogo. No Data Center, ajustar os materiais dos racks trouxe o ganho visual mais perceptível. A versão publicada manteve a geometria e o conjunto de texturas dos racks e alterou nove materiais. [Experimentos e publicação](PLANO-ILUMINACAO-DATA-CENTER.md)
+
+## Escolher o tratamento visual
+
+- **Cor e emissão.** Separe visualmente superfícies vizinhas, como grafite e borracha. Use emissão onde o objeto representa uma fonte luminosa ou indicador. Aproveite os slots de material já existentes para LEDs, fibras e painéis. Para ampliar o efeito ao piso ou à parede, teste iluminação assada em uma alteração própria.
+- **Luz e oclusão assadas.** Comece com uma superfície ou uma fileira. Confira se ela é a superfície que aparece na câmera, se o segundo UV chega ao renderer e se o mapa está ligado ao material em uso. Compare ligado e desligado com a cena residente e o mesmo enquadramento. No piloto, o lightmap do piso custou cerca de 159 KB na base e quase não alterou a imagem. A oclusão de contato adicionou 32,6 KB e teve efeito discreto mesmo de perto. Avalie também as dimensões e a memória da textura decodificada. [Bake e oclusão no Data Center](PLANO-ILUMINACAO-DATA-CENTER.md#bake-do-piso)
+- **Rugosidade e reflexo.** Varie a rugosidade em um material antes de criar um mapa por pixel. Confira se o metal tem um ambiente para refletir e se o efeito aparece à distância normal de navegação. No gabinete CDN, o reflexo diferenciou as faixas metálicas. A chamada de captura no cliente levou cerca de 3 s, incluindo espera síncrona. Para um efeito estático aprovado, prepare o mapa fora do jogo e meça o carregamento e o primeiro uso. [Teste do gabinete CDN](PLANO-ILUMINACAO-DATA-CENTER.md#rugosidade-e-reflexo-no-gabinete-cdn)
+- **Shader customizado.** Use quando houver um efeito específico, como pulsar uma máscara emissiva. Limite a alteração ao material que precisa dela. Teste a compilação inicial, a qualidade gráfica usada nos dispositivos-alvo e o custo com a cena residente. Emissão estática e ajustes de cor podem usar os materiais existentes.
+
+## Medir antes de promover
+
+1. **Fixe a referência.** Registre sala, revisão da cena, bundle, hashes dos GLBs, qualidade gráfica, resolução, navegador e GPU. Verifique a distribuição de luzes e mapas no GLB publicado. O arquivo Blender pode conter luminárias que chegaram ao GLB apenas como nós de posição.
+2. **Defina o que deve melhorar.** Escolha uma vista de navegação e uma vista próxima quando o detalhe justificar. Capture as duas versões da mesma câmera e defina o orçamento de tempo de quadro e carregamento a partir do dispositivo-alvo. Verifique se o resultado é perceptível nessas vistas antes de ampliar o alcance do efeito.
+3. **Controle a comparação.** Alterne referência e candidata na mesma build e pela mesma rota de entrega. Mantenha geometria, pacote de zona e demais efeitos iguais quando a mudança for de material. Faça pelo menos três passagens por condição como rodada inicial. Aumente a amostra quando a oscilação entre rodadas puder mudar a decisão.
+4. **Meça a entrada e a cena residente.** Use FPS a partir da contagem de quadros e do tempo observado, p95 e p99 dos intervalos e contagens do renderer. Na entrada, marque quando o pacote aparece em relação à posição do avatar. Em câmera fixa, alterne apenas a propriedade ou o mapa em teste na mesma sessão. Quando a entrada piorar, verifique transferência, decodificação, preparação de shaders e primeiro desenho antes de atribuir a diferença ao material. [Perfil de carregamento e GPU dos racks](PERFIL-RACKS-DATA-CENTER-2026-11-27.md)
+5. **Valide os dispositivos de destino.** Repita a entrada e a vista residente em celular físico quando ele fizer parte do público. Registre modelo, sistema, navegador e qualidade do Hubs. Confira também a legibilidade dos painéis e LEDs e se as interações da zona continuam funcionando.
+
+## Publicar e verificar
+
+Publique apenas os ativos que passaram na comparação visual e nas condições de desempenho definidas para a entrega. Em cenas por zonas, altere a referência do pacote correspondente no manifesto. Guarde o GLB e a revisão anterior para reversão. Verifique o SHA-256 dos bytes servidos e faça uma entrada real na sala, sem redirecionamento de teste, para confirmar que o cliente carrega o ativo certo no trecho esperado. [Publicação do piloto local](PLANO-ILUMINACAO-DATA-CENTER.md#publicação-no-piloto-local)
