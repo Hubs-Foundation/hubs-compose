@@ -35,7 +35,7 @@ A postura lateral e a preparação reaproveitam as poses de repouso e agachament
 2. Adicionar contato dianteiro e traseiro com as rampas, orientar a prancha pela inclinação, preservar a inércia e detectar perda e retomada de contato. Validar descida, subida, travessia e aterrissagem nas rampas.
 3. Implementar um stall sobre o coping como estados de aproximação, subida, apoio do truck, sustentação comandada pelo jogador e reentrada. A seguir, testar aéreos com prancha em rotação independente.
 4. Sincronizar posse e posição da prancha estacionada por sessão. Testar dois participantes, desmontagem por desconexão e carregamento seletivo para quem está perto.
-5. O placar local e o visor já medem ollie, shove-it e borda. A evolução de conta, placar da sala e padrões de trajetória está em [PLANO-PLACAR-SKATE.md](PLANO-PLACAR-SKATE.md).
+5. O visor pessoal mede a manobra na hora. O ranking do muro, com os cinco melhores de cada manobra, está em [PLANO-PLACAR-SKATE.md](PLANO-PLACAR-SKATE.md).
 
 ## Arquivos
 

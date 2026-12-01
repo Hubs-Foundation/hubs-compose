@@ -23,7 +23,7 @@ Os padrões estão em [xepa-skate-score.js](../services/hubs/src/utils/xepa-skat
 ## O que o core ainda não sustenta
 
 1. **A nota é local.** O Hubs não tem um campo de perfil para precisão, badges ou nível. Outro aparelho, ou outra pessoa na sala, não vê essa evolução. O próximo passo é gravar o resumo na conta e republicar o badge no avatar.
-2. **Não existe placar da sala.** O painel é um visor de quem está andando. Um objeto na pista, visível para todo mundo, pede um estado de sala no Reticulum e um dono para a melhor volta.
+2. **O muro da pista tem o ranking.** Ollie, shove-it, borda e pico mostram os cinco melhores, um por conta. Nota igual fica com quem fez por último. O letreiro só existe dentro do terreno da Galeria Objectos do Olhar e some junto com o skate. A carreira pessoal continua no visor e na conta.
 3. **O padrão ainda é escalar.** A nota olha números da decolagem e do contato com o chão. Não compara a curva do corpo, o ponto de aterrissagem nem uma trajetória de referência. Isso fica possível quando cada manobra expuser as fases de aproximação, perda de contato e retomada.
 4. **Stall, grind e flip ainda não têm estado.** O placar só pontua ollie, shove-it e o impulso da borda, que são as manobras que a sessão já reconhece. As próximas manobras do plano do skate entram aqui assim que tiverem início e fim.
 5. **O visor é uma camada da tela.** Ele não está preso à câmera nem aparece no VR. Quando o skate sair do desktop, os painéis precisam acompanhar o olhar.
