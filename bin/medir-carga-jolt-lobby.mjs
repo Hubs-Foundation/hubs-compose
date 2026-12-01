@@ -34,7 +34,7 @@ const routes =
         },
         {
           name: "Pista de skate",
-          position: [-125, 0.57, 0],
+          position: [-116, 0.57, 28],
           keys: ["w", "e+Space", "a", "d"],
         },
       ]
