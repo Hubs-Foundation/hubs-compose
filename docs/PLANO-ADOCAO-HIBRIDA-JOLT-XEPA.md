@@ -4,6 +4,8 @@
 
 O Hubs usa Ammo para os corpos rígidos gerais e a malha de navegação para a locomoção a pé. A Xepa pode usar Jolt localmente em experiências com um benefício verificável. A escolha é feita pela experiência, com referência reproduzível e reversão disponível.
 
+[Arquitetura vigente e casos validados](FISICA-HIBRIDA-XEPA.md)
+
 ## 1. Skate
 
 - Usar Jolt por padrão nos contatos de piso, rodas, rampas e muros enquanto o jogador estiver montado. As regras de aceleração, gravidade e manobras continuam sob o controle do skate. O cliente inicia o carregamento do WASM ao preparar a sessão perto da pista e libera os colisores ao desmontar.
