@@ -1,5 +1,7 @@
 # Experimento de FPS com Jolt Physics
 
+A decisão atual está no [plano de adoção híbrida](PLANO-ADOCAO-HIBRIDA-JOLT-XEPA.md).
+
 **1 de dezembro de 2026**
 
 O chat “Comparar Jolt Physics FPS” propõe comparar motores com uma carga controlada. O Hubs da Xepa já usa Ammo/Bullet via `three-ammo` em Worker. A primeira comparação será entre Ammo e Jolt single-thread, ambos em Workers, para medir o motor e o custo de sincronizar os corpos em condições equivalentes.

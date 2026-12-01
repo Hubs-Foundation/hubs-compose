@@ -5,6 +5,7 @@ const require = createRequire(import.meta.url);
 const { chromium } = require(process.env.XEPA_PLAYWRIGHT || "playwright");
 const room = process.argv[2] || "https://hubs.local:4000/mGXpv4X/xepa-piloto-de-entrada-e-passeio";
 const output = process.argv[3] || "docs/resultados/skate-jolt-local.json";
+const testFallback = process.env.XEPA_SKATE_FALLBACK === "1";
 const browser = await chromium.launch({
   executablePath: process.env.XEPA_TEST_CHROME || "C:/Program Files/Google/Chrome/Application/chrome.exe",
   headless: true,
@@ -19,8 +20,16 @@ const results = [];
 async function enter(engine) {
   const page = await browser.newPage({ ignoreHTTPSErrors: true, viewport: { width: 1280, height: 720 } });
   const url = new URL(room);
-  if (engine === "jolt") url.searchParams.set("xepaSkate", "jolt");
+  if (engine === "three") url.searchParams.set("xepaSkate", "three");
+  else url.searchParams.delete("xepaSkate");
   const assets = [];
+  const blocked = [];
+  if (engine === "fallback") {
+    await page.route(/\/[^/]*jolt-physics[^/]*\.wasm(?:\?|$)/, async route => {
+      blocked.push(route.request().url());
+      await route.abort();
+    });
+  }
   page.on("response", response => {
     if (response.url().includes("jolt-physics")) assets.push({ url: response.url(), status: response.status() });
   });
@@ -34,7 +43,7 @@ async function enter(engine) {
     await page.getByRole("button", { name: "Aceitar", exact: true }).click();
   }
   await page.waitForFunction(() => document.querySelector("a-scene")?.is("entered"));
-  return { page, assets };
+  return { page, assets, blocked };
 }
 
 async function teleport(page, coords) {
@@ -74,10 +83,10 @@ async function trick(page, steer) {
 }
 
 try {
-  for (let repetition = 1; repetition <= 3; repetition++) {
-    for (const engine of repetition % 2 ? ["three", "jolt"] : ["jolt", "three"]) {
+  for (let repetition = 1; repetition <= (testFallback ? 1 : 3); repetition++) {
+    for (const engine of testFallback ? ["fallback"] : repetition % 2 ? ["three", "jolt"] : ["jolt", "three"]) {
       if (!pages.has(engine)) pages.set(engine, await enter(engine));
-      const { page, assets } = pages.get(engine);
+      const { page, assets, blocked } = pages.get(engine);
       await page.bringToFront();
       if (repetition > 1) {
         await teleport(page, [-108, 1, 74]);
@@ -86,10 +95,11 @@ try {
       await teleport(page, [-116, 0.57, 28]);
       const button = page.getByText("Montar no skate", { exact: true });
       await button.waitFor({ timeout: 15000 });
-      const mounted = page.locator(`[data-physics="${engine}"]`);
+      const mounted = page.locator(`[data-physics="${engine === "fallback" ? "three" : engine}"]`);
       const start = Date.now();
       await button.click();
       await mounted.waitFor({ timeout: 20000 });
+      if (engine === "fallback" && !blocked.length) throw new Error("O teste não bloqueou o WASM do Jolt.");
       const mountMs = Date.now() - start;
       await page.evaluate(() => {
         const samples = { frames: [], poses: [], actions: [], tricks: [] };
@@ -136,7 +146,7 @@ try {
           build: [...document.scripts].map(script => script.src).find(src => /\/hub-[a-f0-9]+\.js$/.test(src))
         };
       });
-      results.push({ engine, repetition, mountMs, assets, metadata, ...samples });
+      results.push({ engine, repetition, mountMs, assets, blocked, metadata, ...samples });
       await writeFile(output, JSON.stringify({ room, browser: browser.version(), results }));
       console.log(engine, repetition, "montagem", mountMs, "ms", samples.actions.length, "saltos", samples.tricks);
     }
