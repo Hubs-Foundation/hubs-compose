@@ -13,6 +13,7 @@ O estudo “Comparar Jolt Physics FPS” convergiu para uma arquitetura híbrida
 - **Colisores por zona.** `node bin/testar-fisica-xepa.mjs colisores-por-zona <arquivo.json>` compara zonas residentes e ativação seletiva, com mundos separados e compartilhados. Valida a disponibilidade do contato durante a troca e a remoção dos colisores. [Primeiro ensaio](resultados/colisores-por-zona-2026-12-01.md)
 - **Ativação em lotes.** `node bin/testar-fisica-xepa.mjs colisores-em-lotes <arquivo.json>` compara montar uma zona inteira na passagem e preparar cinco lotes de 50 colisores antes dela. Verifica que a zona atual continua consultável durante cada lote.
 - **Transições reais.** `node bin/testar-fisica-xepa.mjs transicoes-reais <arquivo.json>` registra posições, intervalos de quadro, visibilidade de zonas, recursos do renderizador e contagem de corpos registrados pelo Hubs nas passagens da OmniCloud e Gallery.
+- **Reentrada na portaria.** `node bin/testar-fisica-xepa.mjs omni-reentrada <arquivo.json>` alterna recarga e reutilização do pacote visual em passagens reais. Confere que a zona some na saída, reaparece em retorno rápido e é carregada novamente após expirar. `?xepaOmniReuse=0` seleciona a referência.
 
 ## Operação
 

@@ -12,6 +12,11 @@ const suites = {
     description: "Compara ativação imediata e antecipação em lotes no mesmo mundo Jolt."
   },
   "transicoes-reais": { script: "bin/medir-transicoes-fisica-xepa.mjs", description: "Mede o streaming atual em passagens na OmniCloud e Gallery." },
+  "omni-reentrada": {
+    script: "bin/medir-transicoes-fisica-xepa.mjs",
+    env: { XEPA_OMNI_REENTRY: "1" },
+    description: "Compara reutilização temporária e recarga da portaria da OmniCloud."
+  },
   "corpos-rigidos": { script: "services/hubs/scripts/jolt-lab/serve.mjs", description: "Abre o comparador Ammo e Jolt no navegador." },
   "objetos-renderizados": { script: "bin/medir-objetos-renderizados-xepa.mjs", description: "Compara criação, simulação e remoção de caixas visíveis em uma sala." },
   "objetos-no-cenario": {
