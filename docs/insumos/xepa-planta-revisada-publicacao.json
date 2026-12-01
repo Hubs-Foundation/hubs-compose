@@ -1,0 +1,14 @@
+{
+  "url": "https://hubs.local:4000/jppNfDz/xepa-world",
+  "sha256": "f0b8d6686343e39d8a89936e384e398c8282d96afbe69813f1d095fe281415c9",
+  "scene": "K6FXxSu",
+  "previous_scene": "MacQUPS",
+  "previous_model": "4a40cfdf-8d62-486b-9477-365d52b51555",
+  "model": "9ac8a881-2bb8-4480-a0c8-491e7d2d59b9",
+  "hub": "jppNfDz",
+  "verificacao": {
+    "http": 200,
+    "bytes": 165463352,
+    "sha256_confere": true
+  }
+}

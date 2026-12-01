@@ -12,3 +12,4 @@ Estes GLBs passam de 45 MB. O Git recusa arquivos perto de 100 MB, então eles n
 | xepa-passarela-festival-unificada-nav.glb | 162661328 |
 | xepa-passarela-festival-unificada.glb | 162661508 |
 | xepa-objectos-pista-revisada.glb | 162733300 |
+| xepa-objectos-pista-uv0.glb | 162733208 |

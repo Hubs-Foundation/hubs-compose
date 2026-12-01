@@ -1,0 +1,12 @@
+---
+description: Contrato da Xepa para coletar, salvar e verificar medições de desempenho no profiler e em docs
+alwaysApply: false
+---
+
+# Medições de desempenho da Xepa
+
+Para medir desempenho, comparar versões, investigar regressões ou reprocessar testes anteriores, siga o contrato `docs/CONTRATO-MEDICOES-PROFILER-XEPA.md`.
+
+- Identifique sala, build, protocolo, cenário, dispositivo, resolução, cache e condição antes da coleta.
+- Salve as capturas no Admin → Desempenho e confirme a reabertura da análise. Registre descobertas e referências em `docs/resultados/`.
+- Preserve a granularidade da fonte. Resumos históricos mantêm os valores publicados e as lacunas. Capturas curtas de verificação são identificadas no relatório como verificações de fluxo.

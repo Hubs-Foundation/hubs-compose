@@ -22,7 +22,7 @@ Os padrões estão em [xepa-skate-score.js](../services/hubs/src/utils/xepa-skat
 
 ## O que o core ainda não sustenta
 
-1. **A nota é local.** O Hubs não tem um campo de perfil para precisão, badges ou nível. Outro aparelho, ou outra pessoa na sala, não vê essa evolução. O próximo passo é gravar o resumo na conta e republicar o badge no avatar.
+1. **A nota da conta já existe.** Com a sessão do e-mail aberta, o resumo sobe para `xepa_player_gameplay`. A skill é a média acumulada de preparação, controle e chegada, com a soma e a quantidade de amostras. O histórico guarda só as 10 últimas manobras. O menu M, na aba Skate, mostra os ponteiros e essa lista. Sem conta, o mesmo painel lê o navegador. Republicar o emblema no avatar ainda não acontece.
 2. **O muro da pista tem o ranking.** Ollie, shove-it, borda e pico mostram os cinco melhores, um por conta. Nota igual fica com quem fez por último. O letreiro só existe dentro do terreno da Galeria Objectos do Olhar e some junto com o skate. A carreira pessoal continua no visor e na conta.
 3. **O padrão ainda é escalar.** A nota olha números da decolagem e do contato com o chão. Não compara a curva do corpo, o ponto de aterrissagem nem uma trajetória de referência. Isso fica possível quando cada manobra expuser as fases de aproximação, perda de contato e retomada.
 4. **Stall, grind e flip ainda não têm estado.** O placar só pontua ollie, shove-it e o impulso da borda, que são as manobras que a sessão já reconhece. As próximas manobras do plano do skate entram aqui assim que tiverem início e fim.

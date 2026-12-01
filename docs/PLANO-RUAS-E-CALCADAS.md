@@ -32,3 +32,36 @@ O Edge abriu o GLB e renderizou o cruzamento oeste em altura de rua. A [captura 
 ## Revisão independente do primeiro piloto
 
 O analista confirmou a eliminação das áreas duplicadas nos tampos. As faces laterais e inferiores das peças ainda interpenetram nos encontros. Para fechar o piloto, o analista pediu a geração das laterais apenas no contorno da junção, com a transição explícita das diferenças de altura de 5 e 10 mm. Pediu também capturas rasantes dos três encontros e travessia em ambos os sentidos com avatar. A mudança passou de 12 para 24 triângulos em uma primitiva do passeio. A análise do filtro de paredes indicou que, pelas cotas baixas, as faces não devem bloquear o avatar. Confirmar isso no Hubs antes da publicação.
+
+## Candidato MacQUPS
+
+A referência desta revisão é o GLB local de Objectos do Olhar publicado como `MacQUPS`. O exportador verifica o SHA-256 antes de abrir a cena. Artefatos do candidato ficam em `docs/insumos/xepa-via-urbana-candidata.glb` e `docs/insumos/xepa-via-urbana-candidata.mapa.json`.
+
+### Seção, cruzamentos e acessos
+
+- **Rua.** Pista em asfalto grafite, separada por área do passeio e do terreno. O traçado V12 da Cidade X foi reaproveitado. A exportação recorta o piso de base sob as intervenções do corredor.
+- **Passeio.** O corredor cultural é mineral, com cinco travessias identificáveis pela mudança de material e por rampas nas aproximações. Os tampos usam bordas comuns e a mesma altura em cada encontro interno. As laterais do corredor ficam no seu contorno externo.
+- **Terreno.** As reservas históricas R01–R34 entram no cadastro como polígonos individuais. Uma linha de cadastro não representa uma restrição de movimento. Para fechar uma divisa em uma revisão futura, alinhar o limite navegável ao muro, guia ou ressalto visível. O filtro de paredes do Hubs ignora guias baixas em condições normais e não deve ser usado como prova de bloqueio.
+- **Acessos.** O passeio termina na borda comum das chegadas de Objectos, Gallery, Praça Tropical e Festival. A boca de Objectos foi trazida para z=98 m, em vez de avançar 4 m para dentro do passeio. As guias de neon que cruzavam o corredor foram retiradas nesse trecho. A rampa da Praça parte da transição existente em y=1,87 m.
+
+### Mapa e implantação
+
+O GLB carrega o cadastro X/Z em metadados versionados. No cliente desktop, M abre o Menu Xepa. A opção Mapa da Xepa abre a planta, mostra a posição do avatar e permite consultar as 34 reservas e cinco marcos XY 01–XY 05. Os IDs de terreno são independentes dos IDs dos marcos. Cada reserva começa com posse e conteúdo a definir. Os terrenos cadastrados são as reservas nomeadas da implantação, além das áreas de terreno desenhadas na camada de fundo.
+
+A base viária usa cores de material sem novas texturas. O candidato mantém a navegação residente. O carregador por zonas do Hubs permite colocar detalhes de pavimentação em pacotes visuais futuros, mantendo a base cartográfica e a circulação durante descarga ou falha. Os pacotes viários por proximidade ainda não foram exportados. Qualquer comparação com o controle segue o contrato de medições e exige registro no Admin.
+
+### Validação e liberação
+
+A validação automatizada cobre interseções XZ, identidade da navmesh, nove trajetos a cada 10 cm e a ligação dos 34 centros de reserva à mesma componente do corredor. Para aprovar a publicação, percorrer as rotas nos dois sentidos com o avatar em uma sala experimental e conferir que os bloqueios encontrados têm uma leitura física coerente. Incluir tentativas de aproximação lateral nas divisas e a verificação visual das soleiras em altura de rua.
+
+PowerShell para reproduzir na bancada local, a partir da raiz de hubs
+
+```powershell
+$env:PYTHONPATH = (Resolve-Path ../../../.tools/geometry).Path
+$fonte = 'docs/insumos/xepa-objectos-pista-uv0.glb'
+$candidato = 'docs/insumos/xepa-via-urbana-candidata.glb'
+python bin/reprojetar-via-xepa.py $fonte $candidato
+python bin/testar-via-xepa.py $fonte $candidato
+python bin/testar-cartografia-xepa.py
+python bin/testar-menu-m-xepa.py docs/insumos/xepa-via-urbana-candidata.mapa.json
+```

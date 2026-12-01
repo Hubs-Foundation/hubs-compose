@@ -1,4 +1,5 @@
 /services/
+/docs/insumos/*.glb
 
 /files/xepa-local.key.pem
 

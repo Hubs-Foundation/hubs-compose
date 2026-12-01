@@ -1,0 +1,185 @@
+{
+  "room": "https://hubs.local:4000/nmSKpn8/xepa-piloto-data-center-v4",
+  "runs": [
+    {
+      "label": "1-caminhada",
+      "approach": {
+        "fps": 36.5,
+        "frames": 171,
+        "p95": 50,
+        "p99": 50.1
+      },
+      "threshold": {
+        "fps": 29.7,
+        "frames": 47,
+        "p95": 50.5,
+        "p99": 149.9
+      },
+      "interior": {
+        "fps": 31.5,
+        "frames": 63,
+        "p95": 50,
+        "p99": 116.7
+      },
+      "revealZ": 155.01,
+      "end": {
+        "x": 344,
+        "z": 166.4,
+        "calls": 933,
+        "triangles": 451021,
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 650 (0x00000FC6) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "bundle": "https://hubs.local:8080/assets/js/hub-54c2113b0c4d0afb4e59.js"
+    },
+    {
+      "label": "1-corrida",
+      "approach": {
+        "fps": 58.7,
+        "frames": 138,
+        "p95": 16.8,
+        "p99": 33.3
+      },
+      "threshold": {
+        "fps": 54.9,
+        "frames": 43,
+        "p95": 33.3,
+        "p99": 33.4
+      },
+      "interior": {
+        "fps": 58,
+        "frames": 59,
+        "p95": 17.1,
+        "p99": 33.3
+      },
+      "revealZ": 156.75,
+      "end": {
+        "x": 344,
+        "z": 166.46,
+        "calls": 932,
+        "triangles": 452629,
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 650 (0x00000FC6) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "bundle": "https://hubs.local:8080/assets/js/hub-54c2113b0c4d0afb4e59.js"
+    },
+    {
+      "label": "2-caminhada",
+      "approach": {
+        "fps": 59.4,
+        "frames": 278,
+        "p95": 16.8,
+        "p99": 33.2
+      },
+      "threshold": {
+        "fps": 56.2,
+        "frames": 88,
+        "p95": 16.8,
+        "p99": 100
+      },
+      "interior": {
+        "fps": 60,
+        "frames": 121,
+        "p95": 16.8,
+        "p99": 16.8
+      },
+      "revealZ": 155.38,
+      "end": {
+        "x": 344,
+        "z": 166.42,
+        "calls": 933,
+        "triangles": 452269,
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 650 (0x00000FC6) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "bundle": "https://hubs.local:8080/assets/js/hub-54c2113b0c4d0afb4e59.js"
+    },
+    {
+      "label": "2-corrida",
+      "approach": {
+        "fps": 58.3,
+        "frames": 137,
+        "p95": 16.8,
+        "p99": 33.4
+      },
+      "threshold": {
+        "fps": 57.4,
+        "frames": 44,
+        "p95": 16.8,
+        "p99": 33.3
+      },
+      "interior": {
+        "fps": 58.1,
+        "frames": 60,
+        "p95": 16.8,
+        "p99": 33.5
+      },
+      "revealZ": 157.53,
+      "end": {
+        "x": 344,
+        "z": 166.49,
+        "calls": 932,
+        "triangles": 452533,
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 650 (0x00000FC6) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "bundle": "https://hubs.local:8080/assets/js/hub-54c2113b0c4d0afb4e59.js"
+    },
+    {
+      "label": "3-caminhada",
+      "approach": {
+        "fps": 50.1,
+        "frames": 233,
+        "p95": 33.4,
+        "p99": 50.1
+      },
+      "threshold": {
+        "fps": 30.6,
+        "frames": 49,
+        "p95": 50.1,
+        "p99": 133.3
+      },
+      "interior": {
+        "fps": 33.2,
+        "frames": 67,
+        "p95": 50.1,
+        "p99": 100
+      },
+      "revealZ": 156.12,
+      "end": {
+        "x": 344,
+        "z": 166.41,
+        "calls": 933,
+        "triangles": 453325,
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 650 (0x00000FC6) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "bundle": "https://hubs.local:8080/assets/js/hub-54c2113b0c4d0afb4e59.js"
+    },
+    {
+      "label": "3-corrida",
+      "approach": {
+        "fps": 42.1,
+        "frames": 99,
+        "p95": 33.9,
+        "p99": 50
+      },
+      "threshold": {
+        "fps": 36.5,
+        "frames": 28,
+        "p95": 49.1,
+        "p99": 99.5
+      },
+      "interior": {
+        "fps": 32.9,
+        "frames": 34,
+        "p95": 50,
+        "p99": 133.7
+      },
+      "revealZ": 157.34,
+      "end": {
+        "x": 344,
+        "z": 166.49,
+        "calls": 932,
+        "triangles": 454741,
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 650 (0x00000FC6) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "bundle": "https://hubs.local:8080/assets/js/hub-54c2113b0c4d0afb4e59.js"
+    }
+  ]
+}

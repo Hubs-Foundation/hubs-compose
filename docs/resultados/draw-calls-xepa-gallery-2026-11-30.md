@@ -1,0 +1,19 @@
+# Draw calls e atualização das obras da Xepa Gallery
+
+30/11/2026 · Auditoria estática do GLB local da revisão K6FXxSu, SHA-256 f0b8d6686343e39d8a89936e384e398c8282d96afbe69813f1d095fe281415c9, conferido com o registro de publicação. Referência de runtime em [Admin da cidade](https://hubs.local:4000/admin#/performance?room=jppNfDz), build hub-068cacd85dfcc8589948. Nesta auditoria não houve nova captura. O hash do arquivo servido durante o benchmark anterior não foi confirmado.
+
+## Origem do trabalho
+
+- Na aproximação à escultura, a mediana foi de 1.004 draw calls e o P95 do render chegou a 23,1 ms em CPU e 24,2 ms em GPU. Na vista fixa interior usada no A/B, a mediana foi de 1.046 chamadas. Reduzir 44% dos pixels manteve o P95 de quadro em 33,4 ms. O contador agrega o trabalho do renderer da sala e não discrimina objetos, passes ou materiais. [Diagnóstico anterior](diagnostico-gallery-omnicloud-2026-11-30.md).
+- Os três atlas de obras estáticas já são compartilhados. O material opaco de cada atlas aparece em 27, 27 e 29 primitivas, cada uma em seu nó. São 83 submissões potenciais se todas entrarem no mesmo passe. Um lote por atlas e por sala poderia reduzir isso preservando a possibilidade de descartar salas fora de vista. Manter UVs, transformações e superfícies com interações separadas. Conferir o draw efetivo no Hubs antes e depois.
+- O objeto ORIG__Rainbow-passion tem 26 primitivas triangulares indexadas com o mesmo material opaco e os mesmos atributos POSITION, NORMAL e TEXCOORD_0. É o primeiro candidato para um merge localizado. Uma primitiva única economizaria até 25 submissões no mesmo passe se todas forem desenhadas separadamente na base. Checar largura dos índices, manter todos os triângulos e UVs e validar a mesma imagem.
+- A escultura Baytola tem quatro malhas com o mesmo material e layout de atributos, filhas do mesmo pivô de rotação. É candidata a consolidar quatro primitivas em uma, preservando o pivô animado. O custo de GPU na aproximação pode envolver o efeito visual; a redução de três submissões por passe não quantifica esse custo. Validar com A/B da camada visual no mesmo enquadramento.
+- O GLB não declara transmissão. A maior repetição aparente no arquivo, de 672 nós de pulso, pertence ao Data Center. A raiz tem o componente instanced-pulses, que consolida o desenho num lote e atualiza as matrizes das instâncias. A contagem do arquivo, de 1.898 ocorrências de primitivas alcançáveis na cena por nó, não equivale ao contador de runtime. Para fechar a atribuição, registrar por passe a identidade, material e ancestral de cada objeto desenhado nas vistas críticas, com um frame instrumentado separado da coleta de timing. Conferir a soma contra renderer.info e incluir os objetos fora da Gallery desenhados nessas vistas.
+
+## Regra de atualização de 1 Hz
+
+O ensaio R02 reduziu a frequência com que o canvas das telas era marcado para upload. A textura continuou sendo desenhada enquanto visível. Essa regra só tem efeito em conteúdo que atualiza pixels em runtime. Os três atlas da Gallery são imagens estáticas. O GLB lista duas animações da Gallery, do cubo e da escultura, ambas de rotação. Limitar a 1 Hz a rotação degradaria a fluidez e não eliminaria as chamadas. Se houver obra de vídeo ou canvas adicionada à sala via Hubs, inventariá-la separadamente, medir eventos de atualização e testar pausa fora de vista ou atualização sob demanda conforme a obra. [Ensaio R02](decisao-desempenho-monitores-r02.md).
+
+## Ordem de validação
+
+Medir um frame de atribuição na aproximação, soleira e vista interior de 1.046 chamadas. Testar Rainbow-passion em bancada como primeiro merge. Testar em seguida um lote de obras por sala e atlas na vista que mais as submete. Comparar chamadas, CPU de render e P95/P99 de quadro, e conferir visual e interação. Reabrir capturas no Admin para cada condição e registrar horários e build conforme o [contrato](../CONTRATO-MEDICOES-PROFILER-XEPA.md).

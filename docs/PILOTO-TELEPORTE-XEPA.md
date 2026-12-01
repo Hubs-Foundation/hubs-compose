@@ -24,6 +24,8 @@ O piloto cobre os deslocamentos longos dentro da cidade. Há uma estação na Xe
 
 Os pés dos totens foram posicionados no piso visível do GLB local publicado na revisão `S2XJHr3`. Os pontos de chegada foram conferidos na navmesh do mesmo arquivo. Em outra revisão, confira a base visual, o espaço ao redor da chegada e o nível correto da navmesh, principalmente sob o edifício da OmniCloud.
 
+Na revisão `K6FXxSu`, a exportação viária substituiu o nó de chegada da Gallery usado na identificação da cidade. O cliente agora aceita o cadastro `xepa_city_map` versão 1 e conserva o reconhecimento pelos três marcos nos GLBs anteriores. A inicialização roda nos dois caminhos de carregamento do Hubs. A inspeção de `navMesh_V15` da revisão encontrou cobertura na altura esperada para as cinco estações e as cinco chegadas.
+
 No Chrome desktop, o teste passou pela Xepa Gallery, OmniCloud, Festival, Rainha da Paz e Galeria Objectos, com retorno à Xepa Gallery. Conferiu os cinco totens carregados, a exclusão da estação atual no menu, o fechamento por Escape, a proximidade e as chegadas com tolerância horizontal de 0,5 m.
 
 O piloto usa um menu HTML para o modo convencional. A experiência em VR fica fora deste ensaio. Antes de ampliar o uso, vale observar se usuários encontram o primeiro totem sem instruções, cronometrar o percurso a pé e via estação e conferir a chegada simultânea de dois avatares.
