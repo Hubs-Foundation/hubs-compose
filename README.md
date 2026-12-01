@@ -8,6 +8,10 @@ services used by Hubs for local development. It runs on Windows, MacOS or Linux.
 security or scalability.  Additionally the permissions files were generated for
 development purposes only.
 
+## Xepa World
+
+A Xepa usa Ammo/Bullet para a física geral do Hubs, a malha de navegação para o avatar a pé e Jolt para os contatos do skate enquanto o jogador está montado. O Jolt vem com o cliente em WebAssembly local. Veja os casos de uso validados e os limites de adoção na [arquitetura de física da Xepa](docs/FISICA-HIBRIDA-XEPA.md).
+
 ## Prerequisites
 * [Docker](https://docs.docker.com/engine/install/binaries/) (Linux note: it is expected that you add your user to the `docker` group and that you don't run the commands with sudo)
 * [Docker Compose](https://docs.docker.com/compose/install)
