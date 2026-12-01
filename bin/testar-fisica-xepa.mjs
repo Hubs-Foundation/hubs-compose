@@ -13,6 +13,7 @@ const suites = {
   },
   "transicoes-reais": { script: "bin/medir-transicoes-fisica-xepa.mjs", description: "Mede o streaming atual em passagens na OmniCloud e Gallery." },
   "corpos-rigidos": { script: "services/hubs/scripts/jolt-lab/serve.mjs", description: "Abre o comparador Ammo e Jolt no navegador." },
+  "objetos-renderizados": { script: "bin/medir-objetos-renderizados-xepa.mjs", description: "Compara criação, simulação e remoção de caixas visíveis em uma sala." },
   "carga-na-sala": {
     script: "bin/medir-carga-jolt-lobby.mjs",
     env: { XEPA_JOLT_ROUTES: "1" },
