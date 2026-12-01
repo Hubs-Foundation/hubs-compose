@@ -6,6 +6,12 @@ const suites = {
   "skate-contatos": { script: "services/hubs/scripts/test-xepa-skate-jolt.mjs", description: "Valida o WASM local, piso, rampa, muro e remontagem." },
   "skate-na-sala": { script: "bin/medir-skate-jolt.mjs", description: "Compara montagem e comandos do skate em uma sala da Xepa." },
   "colisores-por-zona": { script: "services/hubs/scripts/measure-xepa-zone-colliders.mjs", description: "Compara colisores residentes e ativação por zona no Jolt." },
+  "colisores-em-lotes": {
+    script: "services/hubs/scripts/measure-xepa-zone-colliders.mjs",
+    env: { XEPA_ZONE_STAGING: "1" },
+    description: "Compara ativação imediata e antecipação em lotes no mesmo mundo Jolt."
+  },
+  "transicoes-reais": { script: "bin/medir-transicoes-fisica-xepa.mjs", description: "Mede o streaming atual em passagens na OmniCloud e Gallery." },
   "corpos-rigidos": { script: "services/hubs/scripts/jolt-lab/serve.mjs", description: "Abre o comparador Ammo e Jolt no navegador." },
   "carga-na-sala": {
     script: "bin/medir-carga-jolt-lobby.mjs",
